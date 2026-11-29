@@ -1,5 +1,5 @@
 {
-  "title": "9pm ET, November 27 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, November 28 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-11-28T02:41:55.266679+00:00",
+  "generated_at": "2026-11-29T01:16:48.634252+00:00",
   "episode": {
-    "id": "01e54168-1c2f-4df6-b063-345bc713b340",
-    "title": "9pm ET, November 27 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/e6290d7bf29207b717e5b1b5e75c06bc2e049596ec29e466013b50bacd35848e.mp3",
-    "date": "2026-11-28T02:09:34+00:00",
+    "id": "286fbe36-43e8-46a0-ad3f-ff55439c893d",
+    "title": "8pm ET, November 28 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/2ea12af912f48a0bc50a986a83560892807312f5812290a984d89c3d3a8e414c.mp3",
+    "date": "2026-11-29T01:09:26+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/74f3ded7-2f39-4e9f-8f2d-c6e877ba904e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=74f3ded7-2f39-4e9f-8f2d-c6e877ba904e&feed=O9WlY7a5&t=podcast&e=nx-s1-20261127-2100-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "e6290d7bf29207b717e5b1b5e75c06bc2e049596ec29e466013b50bacd35848e"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/faff1dcb-ebc4-4c2f-aeaa-b773677f3188/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=faff1dcb-ebc4-4c2f-aeaa-b773677f3188&feed=O9WlY7a5&t=podcast&e=nx-s1-20261128-2000-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "2ea12af912f48a0bc50a986a83560892807312f5812290a984d89c3d3a8e414c"
   },
   "items": [
     {
-      "sentence": "aircraft fired, quote, precision munitions at a ____ attempting to leave an",
+      "sentence": "Lawmakers will investigate if Huang complied with ____ to keep NVIDIA's chips",
       "meaning_context": {
-        "start": 14.12,
-        "end": 54.94,
-        "text": "ship in the Gulf of Oman as it attempted to break the U.S. blockade of Iranian ports. The strike comes as the Trump administration has been non-committal on its next move, nine months into the U.S. war in Iran, NPR's Kat Lonsdorf has more. U.S. Central Command says a military aircraft fired, quote, precision munitions at a merchant vessel attempting to leave an Iranian port. CENTCOM said in a statement that the civilian crew of the ship was unharmed. The U.S. military has been blocking Iranian ports since April. It temporarily lifted the blockade over the summer during talks with Tehran, but resumed it in July. This strike was the 15th ship the U.S. has disclosed disabling during its blockade, including at least",
+        "start": 33.6,
+        "end": 74.37,
+        "text": "there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. Intelligence officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 31.36,
-      "context_end": 35.7,
-      "answer": "merchant vessel",
-      "hint": "해당 음성 구간의 표현 · M… V… (2단어)",
+      "context_start": 51.06,
+      "context_end": 55.52,
+      "answer": "laws meant",
+      "hint": "해당 음성 구간의 표현 · L… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 34.2,
-      "end": 34.78
+      "start": 53.56,
+      "end": 54.28
     },
     {
-      "sentence": "that have resulted in the killing of ____ members.",
+      "sentence": "News. The Supreme Court is preparing to ____ over the",
       "meaning_context": {
-        "start": 37.1,
-        "end": 77.62,
-        "text": "CENTCOM said in a statement that the civilian crew of the ship was unharmed. The U.S. military has been blocking Iranian ports since April. It temporarily lifted the blockade over the summer during talks with Tehran, but resumed it in July. This strike was the 15th ship the U.S. has disclosed disabling during its blockade, including at least two strikes that have resulted in the killing of multiple crew members. President Trump has wavered on what to do next in Iran, suggesting on Thanksgiving Day that the end of the war will be, quote, whenever he decides. Kat Lonsdorf, NPR News, Washington. In Israel, political opposition leaders are making progress toward forming a new government that would unseat Prime Minister Benjamin Netanyahu. NPR's Daniel",
+        "start": 55.28,
+        "end": 96.67,
+        "text": "chips away from China. There will be a lot of focus on one of the women Wang had an affair with. Intelligence officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 55.54,
-      "context_end": 57.76,
-      "answer": "multiple crew",
-      "hint": "해당 음성 구간의 표현 · M… C… (2단어)",
+      "context_start": 73.17,
+      "context_end": 76.83,
+      "answer": "hear arguments",
+      "hint": "해당 음성 구간의 표현 · H… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 56.76,
-      "end": 57.4
+      "start": 75.43,
+      "end": 76.25
     },
     {
-      "sentence": "of a moderate Arab Islamist party. Opposition ____ rushing to announce a",
+      "sentence": "migrants are long-time residents, with no ____ and that they face",
       "meaning_context": {
-        "start": 95.6,
-        "end": 136.74,
-        "text": "professor at Hebrew University. They're all over the map politically. The only thing that keeps them together is that they are opposed to Netanyahu and they want to remove him from office. A new government could include one of Netanyahu's traditional allies, an ultra-Orthodox Jewish party. And it could rely on the support of a moderate Arab Islamist party. Opposition leaders are rushing to announce a government soon. They're worried Netanyahu could spark a new war with Iran, which could complicate efforts to remove him from power. Daniel Estrin, NPR News, Tel Aviv. The powerful coastal storm that ran up the East Coast yesterday is winding down, and power is slowly being restored to the hundreds of thousands",
+        "start": 87.69,
+        "end": 128.91,
+        "text": "deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. Lawyers fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 112.28,
-      "context_end": 117.56,
-      "answer": "leaders are",
-      "hint": "지도자들 관련 표현 · L… A… (2단어)",
+      "context_start": 105.57,
+      "context_end": 110.15,
+      "answer": "criminal history",
+      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 115.8,
-      "end": 116.5
+      "start": 108.03,
+      "end": 108.87
     },
     {
-      "sentence": "holiday. We did Thanksgiving at candlelight. We ____ over. We kept",
+      "sentence": "highest number since the Department of Education ____ the data in 2004.",
       "meaning_context": {
-        "start": 133.9,
-        "end": 174.88,
-        "text": "is slowly being restored to the hundreds of thousands of customers who lost it during those storms. In Baltimore, Magdalena Stellalesco says it was a different kind of a holiday, a day that was also her 11-year-old son's birthday as they lost power yesterday on the holiday. We did Thanksgiving at candlelight. We had guests over. We kept on going. Celebrated his birthday as well at candlelight. So it was, yeah, something different. The weather also led travel disruptions down trees and water rescues from Virginia to New York City where the annual Macy's Thanksgiving Day Parade was postponed because of high winds",
+        "start": 128.47,
+        "end": 169.71,
+        "text": "News. More public school students are experiencing homelessness today than in any recorded year before, and PR Sequoia Carillo reports on the recently released federal data. More than 1.5 million students experienced homelessness in the 2024-2025 school year, the highest number since the Department of Education started recording the data in 2004. Even as overall public school enrollment declined, the number of homeless students has gone up 12% from pre-pandemic levels. While issues like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 150.0,
-      "context_end": 155.96,
-      "answer": "had guests",
-      "hint": "해당 음성 구간의 표현 · H… G… (2단어)",
+      "context_start": 146.93,
+      "context_end": 151.35,
+      "answer": "started recording",
+      "hint": "해당 음성 구간의 표현 · S… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 154.22,
-      "end": 154.74
+      "start": 148.83,
+      "end": 149.69
     },
     {
-      "sentence": "where the annual Macy's Thanksgiving Day Parade ____ because of high winds",
+      "sentence": "controlled detonation of roughly five tons of ____ chemicals earlier",
       "meaning_context": {
-        "start": 152.32,
-        "end": 193.9,
-        "text": "Thanksgiving at candlelight. We had guests over. We kept on going. Celebrated his birthday as well at candlelight. So it was, yeah, something different. The weather also led travel disruptions down trees and water rescues from Virginia to New York City where the annual Macy's Thanksgiving Day Parade was postponed because of high winds for the first time and will be held tomorrow. But the delay left performers and marching bands scrambling to find ways to stay in New York to perform on the new parade date. You're listening to NPR News. The United Nations Food Agency's Say Hunger is expected to get worse in 16 countries over the next six months",
+        "start": 160.41,
+        "end": 202.25,
+        "text": "like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia Carillo and Pernes. The EPA says initial testing results show no rise in lead contamination in Iowa after the military's controlled detonation of roughly five tons of degraded explosive chemicals earlier this week. This is NPR News. We've been marking the 100th anniversary of Route 66, the most famous highway in America in what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 169.96,
-      "context_end": 174.88,
-      "answer": "was postponed",
-      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
+      "context_start": 177.79,
+      "context_end": 182.93,
+      "answer": "degraded explosive",
+      "hint": "해당 음성 구간의 표현 · D… E… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 172.84,
-      "end": 173.6
+      "start": 180.65,
+      "end": 181.85
     },
     {
-      "sentence": "Sudan, Yemen, Somalia, and northern Nigeria. All ____ on the list for",
+      "sentence": "Albuquerque's Indian Pueblo Kitchen, they're made by ____ Rita Toledo,",
       "meaning_context": {
-        "start": 182.56,
-        "end": 223.32,
-        "text": "perform on the new parade date. You're listening to NPR News. The United Nations Food Agency's Say Hunger is expected to get worse in 16 countries over the next six months with five countries at the greatest risk, war-torn Sudan and South Sudan, Yemen, Somalia, and northern Nigeria. All five appeared on the list for the past four years. The Palestinian territory was moved down a level following the October 2025 ceasefire in Gaza, but 67 percent of Gaza's population still faces crisis-level hunger. The blue wave of this year's midterms has implications for the 2028 presidential election as",
+        "start": 193.13,
+        "end": 233.73,
+        "text": "what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's Anastasia Socas. Biscochitos are fragrant, meltingly soft cookies spiced with anise and rolled in cinnamon sugar. At Albuquerque's Indian Pueblo Kitchen, they're made by star baker Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 198.72,
-      "context_end": 203.84,
-      "answer": "five appeared",
-      "hint": "해당 음성 구간의 표현 · F… A… (2단어)",
+      "context_start": 210.37,
+      "context_end": 214.83,
+      "answer": "star baker",
+      "hint": "해당 음성 구간의 표현 · S… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 202.68,
-      "end": 203.2
+      "start": 213.23,
+      "end": 213.99
     },
     {
-      "sentence": "year's midterms has implications for the 2028 ____ as well.",
+      "sentence": "more than a museum cafe, though. It's ____ locals and tourists alike.",
       "meaning_context": {
-        "start": 201.32,
-        "end": 243.42,
-        "text": "Nigeria. All five appeared on the list for the past four years. The Palestinian territory was moved down a level following the October 2025 ceasefire in Gaza, but 67 percent of Gaza's population still faces crisis-level hunger. The blue wave of this year's midterms has implications for the 2028 presidential election as well. Having swept competitive Secretary of State races this year, Democrats will oversee the voting process in virtually every swing state. NPR's Miles Parks has more. If President Trump is hoping to change how people vote in the 2028 election, he will have few allies at the state level. Democrats will oversee the voting process for every presidential battleground",
+        "start": 213.99,
+        "end": 254.87,
+        "text": "Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though. It's packed with locals and tourists alike. Anastasia Tsilikas and PR News. In the heart of New York City's west side today, the Macy's 100th Thanksgiving Day Parade and its signature balloons finally got off the ground. After a heavy weather scratch Thursday, it was a bit of a logistical challenge.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 219.02,
-      "context_end": 223.62,
-      "answer": "presidential election",
-      "hint": "선거 관련 표현 · P… E… (2단어)",
+      "context_start": 231.85,
+      "context_end": 236.49,
+      "answer": "packed with",
+      "hint": "해당 음성 구간의 표현 · P… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 221.98,
-      "end": 223.14
+      "start": 234.33,
+      "end": 234.81
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.84,
-    "end": 110.24,
-    "transcript": "The U.S. says it's disabled a commercial ship in the Gulf of Oman as it attempted to break the U.S. blockade of Iranian ports. The strike comes as the Trump administration has been non-committal on its next move, nine months into the U.S. war in Iran, NPR's Kat Lonsdorf has more. U.S. Command says a military aircraft fired, quote, precision munitions at a merchant vessel attempting to leave an Iranian port. CENTCOM said in a statement that the civilian crew of the ship was unharmed. The U.S. has been blocking Iranian ports since April. It temporarily lifted the blockade over the summer during talks with Tehran, but resumed it in July. This strike was the 15th ship the U.S. has disclosed disabling during its blockade, including at least two strikes that have resulted in the killing of multiple crew members. President Trump has wavered on what to do next in Iran, suggesting on Thanksgiving Day that the end of the war will be, quote, whenever he decides. Kat Lonsdorf, NPR News, Washington. In Israel, political opposition leaders are making progress toward forming a new government that would unseat Prime Minister Benjamin Netanyahu. NPR's Daniel Estrin has more from Tel Aviv. One Israeli opposition leader says a new government could be formed next week, with centrist Gadi Eisenkot as prime minister. Eisenhower is expected to form a diverse coalition, from left-wing to center-right to hard-right parties. Reuven Khazan, politics professor at Hebrew University. They're all over the map politically. The only thing that keeps them together is that they are opposed to Netanyahu and they want to remove him from office. A new government could include one of Netanyahu's traditional allies, an ultra-Orthodox Jewish party.",
+    "start": 11.0,
+    "end": 73.61,
+    "transcript": "Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,27 +157,46 @@
         ]
       },
       {
-        "label": "president · 대통령",
+        "label": "china · 중국",
         "terms": [
-          "president",
-          "대통령"
+          "china",
+          "chinese",
+          "중국"
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "nvidia · 엔비디아",
         "terms": [
-          "government",
-          "정부"
+          "nvidia",
+          "엔비디아"
         ]
       },
       {
-        "label": "military · 군사",
+        "label": "resigned · 사임",
         "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
+          "resign",
+          "resigned",
+          "resignation",
+          "사임",
+          "사퇴"
+        ]
+      },
+      {
+        "label": "relationship · 관계",
+        "terms": [
+          "relationship",
+          "affair",
+          "관계",
+          "불륜"
+        ]
+      },
+      {
+        "label": "investigation · 조사",
+        "terms": [
+          "investigation",
+          "investigating",
+          "조사",
+          "수사"
         ]
       }
     ],
@@ -187,9 +206,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.84,
-      "end": 110.24,
-      "transcript": "The U.S. says it's disabled a commercial ship in the Gulf of Oman as it attempted to break the U.S. blockade of Iranian ports. The strike comes as the Trump administration has been non-committal on its next move, nine months into the U.S. war in Iran, NPR's Kat Lonsdorf has more. U.S. Command says a military aircraft fired, quote, precision munitions at a merchant vessel attempting to leave an Iranian port. CENTCOM said in a statement that the civilian crew of the ship was unharmed. The U.S. has been blocking Iranian ports since April. It temporarily lifted the blockade over the summer during talks with Tehran, but resumed it in July. This strike was the 15th ship the U.S. has disclosed disabling during its blockade, including at least two strikes that have resulted in the killing of multiple crew members. President Trump has wavered on what to do next in Iran, suggesting on Thanksgiving Day that the end of the war will be, quote, whenever he decides. Kat Lonsdorf, NPR News, Washington. In Israel, political opposition leaders are making progress toward forming a new government that would unseat Prime Minister Benjamin Netanyahu. NPR's Daniel Estrin has more from Tel Aviv. One Israeli opposition leader says a new government could be formed next week, with centrist Gadi Eisenkot as prime minister. Eisenhower is expected to form a diverse coalition, from left-wing to center-right to hard-right parties. Reuven Khazan, politics professor at Hebrew University. They're all over the map politically. The only thing that keeps them together is that they are opposed to Netanyahu and they want to remove him from office. A new government could include one of Netanyahu's traditional allies, an ultra-Orthodox Jewish party.",
+      "start": 11.0,
+      "end": 73.61,
+      "transcript": "Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -199,27 +218,46 @@
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "china · 중국",
           "terms": [
-            "president",
-            "대통령"
+            "china",
+            "chinese",
+            "중국"
           ]
         },
         {
-          "label": "government · 정부",
+          "label": "nvidia · 엔비디아",
           "terms": [
-            "government",
-            "정부"
+            "nvidia",
+            "엔비디아"
           ]
         },
         {
-          "label": "military · 군사",
+          "label": "resigned · 사임",
           "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "resign",
+            "resigned",
+            "resignation",
+            "사임",
+            "사퇴"
+          ]
+        },
+        {
+          "label": "relationship · 관계",
+          "terms": [
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
+        {
+          "label": "investigation · 조사",
+          "terms": [
+            "investigation",
+            "investigating",
+            "조사",
+            "수사"
           ]
         }
       ],
@@ -228,23 +266,15 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 186.9,
-      "end": 284.74,
-      "transcript": "The United Nations Food Agency's Say Hunger is expected to get worse in 16 countries over the next six months with five countries at the greatest risk, war-torn Sudan and South Sudan, Yemen, Somalia, and northern Nigeria. All five appeared on the list for the past four years. The Palestinian territory was moved down a level following the October 2025 ceasefire in Gaza, but 67 percent of Gaza's population still faces crisis-level hunger. The blue wave of this year's midterms has implications for the 2028 presidential election as well. Having swept competitive Secretary of State races this year, will oversee the voting process in virtually every swing state. NPR's Miles Parks has more. If President Trump is hoping to change how people vote in the 2028 election, he will have few allies at the state level. will oversee the voting process for every presidential battleground state except for North Carolina, after Democrats flipped the office of Secretary of State in Georgia and Ohio and took the governor's mansion in Texas. Incumbent Democrats in Arizona and Nevada fended off challenges from Republicans who falsely claimed that the 2020 election was stolen from Trump. That was another trend in this year's midterms. According to national tracking by the advocacy group States United Action, will be fewer election-denying politicians in office next year. Miles Parks, NPR News, Washington. Budget Airlines' North Atlantic Airways has filed for bankruptcy protection a day after stopping flights and ticket sales. The Norwegian airline was founded in 2021 and offered cheap flights from Europe to Asia, South Africa, and the US. You're listening to NPR News.",
+      "start": 74.01,
+      "end": 128.91,
+      "transcript": "The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "asia · 아시아",
-          "terms": [
-            "asia",
-            "asian",
-            "아시아"
           ]
         },
         {
@@ -255,10 +285,12 @@
           ]
         },
         {
-          "label": "election · 선거",
+          "label": "court · 법원",
           "terms": [
-            "election",
-            "선거"
+            "court",
+            "judge",
+            "법원",
+            "판사"
           ]
         }
       ],
@@ -266,9 +298,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Janine Herbst. The U.S. says it's disabled a commercial ship in the Gulf of Oman as it attempted to break the U.S. blockade of Iranian ports. The strike comes as the Trump administration has been non-committal on its next move, nine months into the U.S. war in Iran, NPR's Kat Lonsdorf has more. U.S. Command says a military aircraft fired, quote, precision munitions at a merchant vessel attempting to leave an Iranian port. CENTCOM said in a statement that the civilian crew of the ship was unharmed. The U.S. has been blocking Iranian ports since April. It temporarily lifted the blockade over the summer during talks with Tehran, but resumed it in July. This strike was the 15th ship the U.S. has disclosed disabling during its blockade, including at least two strikes that have resulted in the killing of multiple crew members. President Trump has wavered on what to do next in Iran, suggesting on Thanksgiving Day that the end of the war will be, quote, whenever he decides. Kat Lonsdorf, NPR News, Washington. In Israel, political opposition leaders are making progress toward forming a new government that would unseat Prime Minister Benjamin Netanyahu. NPR's Daniel Estrin has more from Tel Aviv. One Israeli opposition leader says a new government could be formed next week, with centrist Gadi Eisenkot as prime minister. Eisenhower is expected to form a diverse coalition, from left-wing to center-right to hard-right parties. Reuven Khazan, politics professor at Hebrew University. They're all over the map politically. The only thing that keeps them together is that they are opposed to Netanyahu and they want to remove him from office. A new government could include one of Netanyahu's traditional allies, an ultra-Orthodox Jewish party. And it could rely on the support of a moderate Arab Islamist party. Opposition leaders are rushing to announce a government soon. They're worried Netanyahu could spark a new war with Iran, which could complicate efforts to remove him from power. Daniel Estrin, NPR News, Tel Aviv. The powerful coastal storm that ran up the East Coast yesterday is winding down, and power is slowly being restored to the hundreds of thousands of customers who lost it during those storms. In Baltimore, Magdalena Stellalesco says it was a different kind of a holiday, a day that was also her 11-year-old son's birthday as they lost power yesterday on the holiday. did Thanksgiving at candlelight. We had guests over. We kept on going. Celebrated his birthday as well at candlelight. So it was, yeah, something different. The weather also led travel disruptions down trees and water rescues from Virginia to New York City where the annual Macy's Thanksgiving Day Parade was postponed because of high winds for the first time and will be held tomorrow. But the delay left performers and marching bands scrambling to find ways to stay in New York to perform on the new parade date. You're listening to NPR News. The United Nations Food Agency's Say Hunger is expected to get worse in 16 countries over the next six months with five countries at the greatest risk, war-torn Sudan and South Sudan, Yemen, Somalia, and northern Nigeria. All five appeared on the list for the past four years. The Palestinian territory was moved down a level following the October 2025 ceasefire in Gaza, but 67 percent of Gaza's population still faces crisis-level hunger. The blue wave of this year's midterms has implications for the 2028 presidential election as well. Having swept competitive Secretary of State races this year, will oversee the voting process in virtually every swing state. NPR's Miles Parks has more. If President Trump is hoping to change how people vote in the 2028 election, he will have few allies at the state level. will oversee the voting process for every presidential battleground state except for North Carolina, after Democrats flipped the office of Secretary of State in Georgia and Ohio and took the governor's mansion in Texas. Incumbent Democrats in Arizona and Nevada fended off challenges from Republicans who falsely claimed that the 2020 election was stolen from Trump. That was another trend in this year's midterms. According to national tracking by the advocacy group States United Action, will be fewer election-denying politicians in office next year. Miles Parks, NPR News, Washington. Budget Airlines' North Atlantic Airways has filed for bankruptcy protection a day after stopping flights and ticket sales. The Norwegian airline was founded in 2021 and offered cheap flights from Europe to Asia, South Africa, and the US. You're listening to NPR News. This message comes from Squarespace. A beautifully designed Squarespace website is the difference between thinking about photography school and selling your portraits online. It's the difference between giving away cookies for free and running your cookie empire. A beautifully designed Squarespace website is the difference between having a movie reviewing hobby and a movie reviewing career. Squarespace, because no matter what you're into, a website makes it real. Use offer code DIFFERENCE for 50% off select plans, terms and conditions apply.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. From NPR News in Washington, I'm Louise Schiavone. Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News. More public school students are experiencing homelessness today than in any recorded year before, and PR Sequoia Carillo reports on the recently released federal data. More than 1.5 million students experienced homelessness in the 2024-2025 school year, the highest number since the Department of Education started recording the data in 2004. Even as overall public school enrollment declined, the number of homeless students has gone up 12% from pre-pandemic levels. While issues like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia Carillo and Pernes. The EPA says initial testing results show no rise in lead contamination in Iowa after the military's controlled detonation of roughly five tons of degraded explosive chemicals earlier this week. This is NPR News. We've been marking the 100th of Route 66, the most famous highway in America in what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's Anastasia Socas. Biscochitos are fragrant, meltingly soft cookies spiced with anise and rolled in cinnamon sugar. At Albuquerque's Indian Pueblo Kitchen, they're made by star baker Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though. It's packed with locals and tourists alike. Anastasia Tsilikas and PR News. In the heart of New York City's west side today, the Macy's 100th Thanksgiving Day Parade and its signature balloons finally got off the ground. After a heavy weather scratch Thursday, was a bit of a logistical challenge. Like many others, Laurie and Marissa Young from Oxford, Mississippi worked around it. came in Wednesday, we just came in for the parade and of course it was postponed, so we had to stay until Saturday. We were definitely disappointed when we saw that it was postponed. We were in our show for Aladdin when we found out, but we immediately booked the flight and got to stay. This was the first time in its history that the parade had been held back. I'm Louise Schiavone, NPR News, Washington.",
     "start": 0.0,
-    "end": 315.2,
+    "end": 285.93,
     "kind": "full_broadcast"
   }
 }
