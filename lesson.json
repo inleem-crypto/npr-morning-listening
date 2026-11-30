@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, November 28 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, November 29 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,158 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-11-29T01:16:48.634252+00:00",
+  "generated_at": "2026-11-30T01:58:10.829419+00:00",
   "episode": {
-    "id": "286fbe36-43e8-46a0-ad3f-ff55439c893d",
-    "title": "8pm ET, November 28 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/2ea12af912f48a0bc50a986a83560892807312f5812290a984d89c3d3a8e414c.mp3",
-    "date": "2026-11-29T01:09:26+00:00",
+    "id": "ddebe448-cd78-4271-85f9-ea9a66e30f7b",
+    "title": "8pm ET, November 29 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/60c80e578d9843fe9576ff2d1e4a0fee9bdd3888621cc4f4224405856eae1099.mp3",
+    "date": "2026-11-30T01:09:27+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/faff1dcb-ebc4-4c2f-aeaa-b773677f3188/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=faff1dcb-ebc4-4c2f-aeaa-b773677f3188&feed=O9WlY7a5&t=podcast&e=nx-s1-20261128-2000-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "2ea12af912f48a0bc50a986a83560892807312f5812290a984d89c3d3a8e414c"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-2000-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "60c80e578d9843fe9576ff2d1e4a0fee9bdd3888621cc4f4224405856eae1099"
   },
   "items": [
     {
-      "sentence": "Lawmakers will investigate if Huang complied with ____ to keep NVIDIA's chips",
+      "sentence": "for the president, it's almost as if ____ changed.",
       "meaning_context": {
-        "start": 33.6,
-        "end": 74.37,
-        "text": "there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. Intelligence officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme",
+        "start": 8.44,
+        "end": 49.12,
+        "text": "News in Washington, I'm Dan Roman. President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. I think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 51.06,
-      "context_end": 55.52,
-      "answer": "laws meant",
-      "hint": "해당 음성 구간의 표현 · L… M… (2단어)",
+      "context_start": 27.04,
+      "context_end": 29.82,
+      "answer": "nothing has",
+      "hint": "해당 음성 구간의 표현 · N… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 53.56,
-      "end": 54.28
+      "start": 28.76,
+      "end": 29.38
     },
     {
-      "sentence": "News. The Supreme Court is preparing to ____ over the",
+      "sentence": "And now ____ lining up to grill",
       "meaning_context": {
-        "start": 55.28,
-        "end": 96.67,
-        "text": "chips away from China. There will be a lot of focus on one of the women Wang had an affair with. Intelligence officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations,",
+        "start": 30.34,
+        "end": 71.2,
+        "text": "if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of congressional hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. Travel will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 73.17,
-      "context_end": 76.83,
-      "answer": "hear arguments",
-      "hint": "해당 음성 구간의 표현 · H… A… (2단어)",
+      "context_start": 50.04,
+      "context_end": 51.84,
+      "answer": "lawmakers are",
+      "hint": "해당 음성 구간의 표현 · L… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 75.43,
-      "end": 76.25
+      "start": 50.34,
+      "end": 51.02
     },
     {
-      "sentence": "migrants are long-time residents, with no ____ and that they face",
+      "sentence": "Pittsburgh, Washington, Baltimore sort of seeing ____ towards midnight",
       "meaning_context": {
-        "start": 87.69,
-        "end": 128.91,
-        "text": "deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. Lawyers fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News.",
+        "start": 70.82,
+        "end": 112.88,
+        "text": "the weather. The National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Pittsburgh, Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. And when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Transportation Secretary",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 105.57,
-      "context_end": 110.15,
-      "answer": "criminal history",
-      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
+      "context_start": 86.98,
+      "context_end": 93.48,
+      "answer": "deteriorating conditions",
+      "hint": "해당 음성 구간의 표현 · D… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 108.03,
-      "end": 108.87
+      "start": 90.84,
+      "end": 92.52
     },
     {
-      "sentence": "highest number since the Department of Education ____ the data in 2004.",
+      "sentence": "Coast will also bring rain, mountain snow, ____ and coastal flooding.",
       "meaning_context": {
-        "start": 128.47,
-        "end": 169.71,
-        "text": "News. More public school students are experiencing homelessness today than in any recorded year before, and PR Sequoia Carillo reports on the recently released federal data. More than 1.5 million students experienced homelessness in the 2024-2025 school year, the highest number since the Department of Education started recording the data in 2004. Even as overall public school enrollment declined, the number of homeless students has gone up 12% from pre-pandemic levels. While issues like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia",
+        "start": 89.0,
+        "end": 130.5,
+        "text": "sort of seeing deteriorating conditions towards midnight with that rain moving through. And when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Transportation Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 146.93,
-      "context_end": 151.35,
-      "answer": "started recording",
-      "hint": "해당 음성 구간의 표현 · S… R… (2단어)",
+      "context_start": 107.32,
+      "context_end": 111.36,
+      "answer": "gusty winds",
+      "hint": "해당 음성 구간의 표현 · G… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 148.83,
-      "end": 149.69
+      "start": 109.8,
+      "end": 110.38
     },
     {
-      "sentence": "controlled detonation of roughly five tons of ____ chemicals earlier",
+      "sentence": "it more difficult for the agency to ____ legal responsibilities.",
       "meaning_context": {
-        "start": 160.41,
-        "end": 202.25,
-        "text": "like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia Carillo and Pernes. The EPA says initial testing results show no rise in lead contamination in Iowa after the military's controlled detonation of roughly five tons of degraded explosive chemicals earlier this week. This is NPR News. We've been marking the 100th anniversary of Route 66, the most famous highway in America in what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's",
+        "start": 109.8,
+        "end": 151.0,
+        "text": "gusty winds, and coastal flooding. Transportation Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 177.79,
-      "context_end": 182.93,
-      "answer": "degraded explosive",
-      "hint": "해당 음성 구간의 표현 · D… E… (2단어)",
+      "context_start": 127.8,
+      "context_end": 131.92,
+      "answer": "make its",
+      "hint": "해당 음성 구간의 표현 · M… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 180.65,
-      "end": 181.85
+      "start": 130.02,
+      "end": 130.5
     },
     {
-      "sentence": "Albuquerque's Indian Pueblo Kitchen, they're made by ____ Rita Toledo,",
+      "sentence": "the Trump administration's breaking up of the ____ involved scattering",
       "meaning_context": {
-        "start": 193.13,
-        "end": 233.73,
-        "text": "what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's Anastasia Socas. Biscochitos are fragrant, meltingly soft cookies spiced with anise and rolled in cinnamon sugar. At Albuquerque's Indian Pueblo Kitchen, they're made by star baker Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though.",
+        "start": 128.3,
+        "end": 169.26,
+        "text": "difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 210.37,
-      "context_end": 214.83,
-      "answer": "star baker",
-      "hint": "해당 음성 구간의 표현 · S… B… (2단어)",
+      "context_start": 146.64,
+      "context_end": 150.04,
+      "answer": "department has",
+      "hint": "해당 음성 구간의 표현 · D… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 213.23,
-      "end": 213.99
+      "start": 148.44,
+      "end": 149.0
     },
     {
-      "sentence": "more than a museum cafe, though. It's ____ locals and tourists alike.",
+      "sentence": "these actions, but many of the more ____ will be hard to",
       "meaning_context": {
-        "start": 213.99,
-        "end": 254.87,
-        "text": "Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though. It's packed with locals and tourists alike. Anastasia Tsilikas and PR News. In the heart of New York City's west side today, the Macy's 100th Thanksgiving Day Parade and its signature balloons finally got off the ground. After a heavy weather scratch Thursday, it was a bit of a logistical challenge.",
+        "start": 157.9,
+        "end": 198.54,
+        "text": "expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News. And from Washington, you're listening to NPR News. In California, the King Tides destroyed a portion of Pacifica's iconic L-shaped pier last week. This weekend, the enormous waves continued to attract onlookers.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 231.85,
-      "context_end": 236.49,
-      "answer": "packed with",
-      "hint": "해당 음성 구간의 표현 · P… W… (2단어)",
+      "context_start": 176.24,
+      "context_end": 179.6,
+      "answer": "drastic changes",
+      "hint": "변화 관련 표현 · D… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 234.33,
-      "end": 234.81
+      "start": 177.96,
+      "end": 178.86
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.0,
-    "end": 73.61,
-    "transcript": "Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News.",
+    "start": 11.4,
+    "end": 111.36,
+    "transcript": "President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "china · 중국",
-        "terms": [
-          "china",
-          "chinese",
-          "중국"
         ]
       },
       {
@@ -172,31 +164,35 @@
         ]
       },
       {
-        "label": "resigned · 사임",
+        "label": "return · 복귀",
         "terms": [
-          "resign",
-          "resigned",
-          "resignation",
-          "사임",
-          "사퇴"
+          "return",
+          "returning",
+          "복귀",
+          "돌아"
         ]
       },
       {
-        "label": "relationship · 관계",
+        "label": "president · 대통령",
         "terms": [
-          "relationship",
-          "affair",
-          "관계",
-          "불륜"
+          "president",
+          "대통령"
         ]
       },
       {
-        "label": "investigation · 조사",
+        "label": "government · 정부",
         "terms": [
-          "investigation",
-          "investigating",
-          "조사",
-          "수사"
+          "government",
+          "정부"
+        ]
+      },
+      {
+        "label": "company · 기업",
+        "terms": [
+          "company",
+          "companies",
+          "기업",
+          "회사"
         ]
       }
     ],
@@ -206,23 +202,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.0,
-      "end": 73.61,
-      "transcript": "Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News.",
+      "start": 11.4,
+      "end": 111.36,
+      "transcript": "President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "china · 중국",
-          "terms": [
-            "china",
-            "chinese",
-            "중국"
           ]
         },
         {
@@ -233,48 +221,12 @@
           ]
         },
         {
-          "label": "resigned · 사임",
+          "label": "return · 복귀",
           "terms": [
-            "resign",
-            "resigned",
-            "resignation",
-            "사임",
-            "사퇴"
-          ]
-        },
-        {
-          "label": "relationship · 관계",
-          "terms": [
-            "relationship",
-            "affair",
-            "관계",
-            "불륜"
-          ]
-        },
-        {
-          "label": "investigation · 조사",
-          "terms": [
-            "investigation",
-            "investigating",
-            "조사",
-            "수사"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 74.01,
-      "end": 128.91,
-      "transcript": "The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News.",
-      "keywords": [
-        {
-          "label": "trump · 트럼프",
-          "terms": [
-            "trump",
-            "트럼프"
+            "return",
+            "returning",
+            "복귀",
+            "돌아"
           ]
         },
         {
@@ -285,12 +237,36 @@
           ]
         },
         {
-          "label": "court · 법원",
+          "label": "government · 정부",
           "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
+            "government",
+            "정부"
+          ]
+        },
+        {
+          "label": "company · 기업",
+          "terms": [
+            "company",
+            "companies",
+            "기업",
+            "회사"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 120.04,
+      "end": 181.92,
+      "transcript": "The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News.",
+      "keywords": [
+        {
+          "label": "trump · 트럼프",
+          "terms": [
+            "trump",
+            "트럼프"
           ]
         }
       ],
@@ -298,9 +274,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. From NPR News in Washington, I'm Louise Schiavone. Jensen Wong, the newly reinstated CEO of NVIDIA, will be facing tough questions from lawmakers of both parties next week. Congress is investigating allegations that one of the women with whom he was involved had contact with Chinese intelligence. NPR's Maham Javed has the story. When Jensen Huang resigned from the tech giant NVIDIA about two weeks ago, there were outstanding questions about his behavior posing a risk to U.S. national security. The Trump administration and NVIDIA did not answer those questions before bringing Huang back. After Thanksgiving break, Huang will separately appear in front of House panels and the Senate Banking Committee. Lawmakers will investigate if Huang complied with laws meant to keep NVIDIA's chips away from China. There will be a lot of focus on one of the women Wang had an affair with. officials say there is no evidence that she's a spy, but her husband and or business partner has ties to China's Ministry of State Security. Maham Javed, NPR News. The Supreme Court is preparing to hear arguments over the Trump administration's use of third-country deportations. NPR's Franco Ordonez reports. Since taking office, President Trump has expanded the controversial practice of deporting thousands of people to countries where they have no ties. Earlier this year, the Supreme Court said Trump can temporarily resume the deportations, which had been blocked by a lower court, and scheduled oral arguments for next month. fighting the program argue that many of these migrants are long-time residents, with no criminal history, and that they face significant harm being sent to third countries, countries, some that have records of torture and persecution. The case carries significant implications not only for Trump's immigration agenda, but also for the broader scope of presidential power. Franco Oradonez, NPR News. More public school students are experiencing homelessness today than in any recorded year before, and PR Sequoia Carillo reports on the recently released federal data. More than 1.5 million students experienced homelessness in the 2024-2025 school year, the highest number since the Department of Education started recording the data in 2004. Even as overall public school enrollment declined, the number of homeless students has gone up 12% from pre-pandemic levels. While issues like chronic absenteeism declined and graduation rates rose, students experiencing homelessness still lagged behind other low-income students. Sequoia Carillo and Pernes. The EPA says initial testing results show no rise in lead contamination in Iowa after the military's controlled detonation of roughly five tons of degraded explosive chemicals earlier this week. This is NPR News. We've been marking the 100th of Route 66, the most famous highway in America in what's a road trip without food. there's a place just off the highway in Albuquerque, New Mexico that serves Native American dishes. Here's NPR's Anastasia Socas. Biscochitos are fragrant, meltingly soft cookies spiced with anise and rolled in cinnamon sugar. At Albuquerque's Indian Pueblo Kitchen, they're made by star baker Rita Toledo, who comes from Jemez Pueblo. The menu is all Native American and Southwestern-inspired. Indian Pueblo Kitchen is attached to the Indian Pueblo Cultural Center, a museum founded and run by the 19 Pueblo tribes of New Mexico. The restaurant is so much more than a museum cafe, though. It's packed with locals and tourists alike. Anastasia Tsilikas and PR News. In the heart of New York City's west side today, the Macy's 100th Thanksgiving Day Parade and its signature balloons finally got off the ground. After a heavy weather scratch Thursday, was a bit of a logistical challenge. Like many others, Laurie and Marissa Young from Oxford, Mississippi worked around it. came in Wednesday, we just came in for the parade and of course it was postponed, so we had to stay until Saturday. We were definitely disappointed when we saw that it was postponed. We were in our show for Aladdin when we found out, but we immediately booked the flight and got to stay. This was the first time in its history that the parade had been held back. I'm Louise Schiavone, NPR News, Washington.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dan Roman. President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News. And from Washington, you're listening to NPR News. In California, King Tides destroyed a portion of Pacifica's iconic L-shaped pier last week. This weekend, the enormous waves continued to attract onlookers. Yvette Fernandez reports. They may no longer be considered King Tide waves, but their overwhelming size and sound continue to attract crowds. Andrea Edmond took a detour from her holiday road trip home to experience the waves. I think we need to respect it and take care of the environment and but enjoy it at the same time. Karen Gaskis, who lives about an hour away, says the ocean is a powerful force with an equally powerful message. We are actually watching our climate shift. Cranes, trucks and bulldozers are already cleaning up. Rebuilding may be further delayed with another storm expected in the coming days. For NPR News, I'm Yvette Fernandez in Pacifica, California. That's the sound of cheering in Madrid, Spain, as one of Europe's most prominent left-wing leaders, Prime Minister Pedro Sanchez, was defeated in Sunday's election. Sanchez had been in office for eight years. The vote is a win for Spain's right-wing political parties, who are expected to pick prime minister to lead the country. That includes the Vox party, which is expected to form a coalition government with the far-right popular party and have a majority in the parliament. I'm Dan Ronan, NPR News. Support for NPR.",
     "start": 0.0,
-    "end": 285.93,
+    "end": 286.48,
     "kind": "full_broadcast"
   }
 }
