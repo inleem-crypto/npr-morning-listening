@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, November 29 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "4am ET, December 01 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-11-30T01:58:10.829419+00:00",
+  "generated_at": "2026-12-01T09:24:41.331252+00:00",
   "episode": {
-    "id": "ddebe448-cd78-4271-85f9-ea9a66e30f7b",
-    "title": "8pm ET, November 29 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/60c80e578d9843fe9576ff2d1e4a0fee9bdd3888621cc4f4224405856eae1099.mp3",
-    "date": "2026-11-30T01:09:27+00:00",
+    "id": "6f672f95-2f49-419c-983a-4ee440ba819a",
+    "title": "4am ET, December 01 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/bd87bf0633310b1f78bf226568f81bf68e0b77063b97a1187f2ed7037c630d75.mp3",
+    "date": "2026-12-01T09:09:33+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=3e2fad70-b6a1-45ed-9c9d-3eba7bf35e41&feed=O9WlY7a5&t=podcast&e=nx-s1-20261129-2000-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "60c80e578d9843fe9576ff2d1e4a0fee9bdd3888621cc4f4224405856eae1099"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/14d58ec6-a593-4fc1-94ba-b33872f992ff/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=14d58ec6-a593-4fc1-94ba-b33872f992ff&feed=O9WlY7a5&t=podcast&e=nx-s1-20261201-0400-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "bd87bf0633310b1f78bf226568f81bf68e0b77063b97a1187f2ed7037c630d75"
   },
   "items": [
     {
-      "sentence": "for the president, it's almost as if ____ changed.",
+      "sentence": "to China since he took power 15 ____",
       "meaning_context": {
-        "start": 8.44,
-        "end": 49.12,
-        "text": "News in Washington, I'm Dan Roman. President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. I think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did.",
+        "start": 4.78,
+        "end": 46.32,
+        "text": "headlines every hour. Live from NPR News, I'm Charles Snyder. North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 27.04,
-      "context_end": 29.82,
-      "answer": "nothing has",
-      "hint": "해당 음성 구간의 표현 · N… H… (2단어)",
+      "context_start": 23.06,
+      "context_end": 26.02,
+      "answer": "years ago",
+      "hint": "해당 음성 구간의 표현 · Y… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 28.76,
-      "end": 29.38
+      "start": 25.1,
+      "end": 26.02
     },
     {
-      "sentence": "And now ____ lining up to grill",
+      "sentence": "Analysts expect Xi to brief Kim on ____ trilateral summit with President",
       "meaning_context": {
-        "start": 30.34,
-        "end": 71.2,
-        "text": "if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of congressional hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. Travel will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather.",
+        "start": 28.8,
+        "end": 69.9,
+        "text": "in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 50.04,
-      "context_end": 51.84,
-      "answer": "lawmakers are",
-      "hint": "해당 음성 구간의 표현 · L… A… (2단어)",
+      "context_start": 47.08,
+      "context_end": 51.02,
+      "answer": "his recent",
+      "hint": "해당 음성 구간의 표현 · H… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 50.34,
-      "end": 51.02
+      "start": 48.98,
+      "end": 49.44
     },
     {
-      "sentence": "Pittsburgh, Washington, Baltimore sort of seeing ____ towards midnight",
+      "sentence": "Capitol Hill later today. He is to ____ a closed-door transcribed",
       "meaning_context": {
-        "start": 70.82,
-        "end": 112.88,
-        "text": "the weather. The National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Pittsburgh, Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. And when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Transportation Secretary",
+        "start": 53.92,
+        "end": 95.2,
+        "text": "possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 86.98,
-      "context_end": 93.48,
-      "answer": "deteriorating conditions",
-      "hint": "해당 음성 구간의 표현 · D… C… (2단어)",
+      "context_start": 71.72,
+      "context_end": 76.74,
+      "answer": "appear for",
+      "hint": "해당 음성 구간의 표현 · A… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 90.84,
-      "end": 92.52
+      "start": 74.28,
+      "end": 74.92
     },
     {
-      "sentence": "Coast will also bring rain, mountain snow, ____ and coastal flooding.",
+      "sentence": "a Senate hearing on Thursday. President Trump ____ members of his Board",
       "meaning_context": {
-        "start": 89.0,
-        "end": 130.5,
-        "text": "sort of seeing deteriorating conditions towards midnight with that rain moving through. And when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Transportation Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its",
+        "start": 76.74,
+        "end": 117.48,
+        "text": "interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 107.32,
-      "context_end": 111.36,
-      "answer": "gusty winds",
-      "hint": "해당 음성 구간의 표현 · G… W… (2단어)",
+      "context_start": 94.12,
+      "context_end": 98.58,
+      "answer": "met with",
+      "hint": "해당 음성 구간의 표현 · M… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 109.8,
-      "end": 110.38
+      "start": 97.04,
+      "end": 97.46
     },
     {
-      "sentence": "it more difficult for the agency to ____ legal responsibilities.",
+      "sentence": "includes Trump's son-in-law Jared Kushner, ____ more than two dozen",
       "meaning_context": {
-        "start": 109.8,
-        "end": 151.0,
-        "text": "gusty winds, and coastal flooding. Transportation Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff",
+        "start": 103.34,
+        "end": 143.84,
+        "text": "of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the president brokering what he says was a ceasefire last year. The Board of Peace includes Trump's son-in-law Jared Kushner, along with more than two dozen member states. The group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 127.8,
-      "context_end": 131.92,
-      "answer": "make its",
-      "hint": "해당 음성 구간의 표현 · M… I… (2단어)",
+      "context_start": 121.3,
+      "context_end": 124.6,
+      "answer": "along with",
+      "hint": "해당 음성 구간의 표현 · A… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 130.02,
-      "end": 130.5
+      "start": 123.38,
+      "end": 123.66
     },
     {
-      "sentence": "the Trump administration's breaking up of the ____ involved scattering",
+      "sentence": "meteorologist Arielle Cohen says the uncertainty about ____ on its way to",
       "meaning_context": {
-        "start": 128.3,
-        "end": 169.26,
-        "text": "difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of",
+        "start": 125.58,
+        "end": 167.16,
+        "text": "group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle Cohen says the uncertainty about dangerous weather on its way to Southern California is not that it will occur, but where the worst impacts will develop. Some areas may experience moderate rain and relatively minor impacts, but other areas may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 146.64,
-      "context_end": 150.04,
-      "answer": "department has",
-      "hint": "해당 음성 구간의 표현 · D… H… (2단어)",
+      "context_start": 142.52,
+      "context_end": 147.3,
+      "answer": "dangerous weather",
+      "hint": "날씨 관련 표현 · D… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 148.44,
-      "end": 149.0
+      "start": 145.6,
+      "end": 146.52
     },
     {
-      "sentence": "these actions, but many of the more ____ will be hard to",
+      "sentence": "have already been ordered to evacuate others ____",
       "meaning_context": {
-        "start": 157.9,
-        "end": 198.54,
-        "text": "expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News. And from Washington, you're listening to NPR News. In California, the King Tides destroyed a portion of Pacifica's iconic L-shaped pier last week. This weekend, the enormous waves continued to attract onlookers.",
+        "start": 157.16,
+        "end": 198.46,
+        "text": "may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes. Heavy rains in the forecast are out today, today a few hundred homeowners and neighborhoods hit by wildfires last January have already been ordered to evacuate others being told to be ready to leave at a moment's notice. And you're listening to NPR News. The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 176.24,
-      "context_end": 179.6,
-      "answer": "drastic changes",
-      "hint": "변화 관련 표현 · D… C… (2단어)",
+      "context_start": 174.74,
+      "context_end": 178.22,
+      "answer": "being told",
+      "hint": "해당 음성 구간의 표현 · B… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 177.96,
-      "end": 178.86
+      "start": 177.54,
+      "end": 178.22
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.4,
-    "end": 111.36,
-    "transcript": "President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding.",
+    "start": 11.08,
+    "end": 110.92,
+    "transcript": "North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,19 +157,39 @@
         ]
       },
       {
-        "label": "nvidia · 엔비디아",
+        "label": "summit · 정상회담",
         "terms": [
-          "nvidia",
-          "엔비디아"
+          "summit",
+          "summits",
+          "정상회담",
+          "정상 회담",
+          "정상회의",
+          "정상 회의"
         ]
       },
       {
-        "label": "return · 복귀",
+        "label": "china · 중국",
         "terms": [
-          "return",
-          "returning",
-          "복귀",
-          "돌아"
+          "china",
+          "chinese",
+          "중국"
+        ]
+      },
+      {
+        "label": "russia · 러시아",
+        "terms": [
+          "russia",
+          "russian",
+          "러시아"
+        ]
+      },
+      {
+        "label": "relationship · 관계",
+        "terms": [
+          "relationship",
+          "affair",
+          "관계",
+          "불륜"
         ]
       },
       {
@@ -177,22 +197,6 @@
         "terms": [
           "president",
           "대통령"
-        ]
-      },
-      {
-        "label": "government · 정부",
-        "terms": [
-          "government",
-          "정부"
-        ]
-      },
-      {
-        "label": "company · 기업",
-        "terms": [
-          "company",
-          "companies",
-          "기업",
-          "회사"
         ]
       }
     ],
@@ -202,9 +206,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.4,
-      "end": 111.36,
-      "transcript": "President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding.",
+      "start": 11.08,
+      "end": 110.92,
+      "transcript": "North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -214,12 +218,58 @@
           ]
         },
         {
-          "label": "nvidia · 엔비디아",
+          "label": "summit · 정상회담",
           "terms": [
-            "nvidia",
-            "엔비디아"
+            "summit",
+            "summits",
+            "정상회담",
+            "정상 회담",
+            "정상회의",
+            "정상 회의"
           ]
         },
+        {
+          "label": "china · 중국",
+          "terms": [
+            "china",
+            "chinese",
+            "중국"
+          ]
+        },
+        {
+          "label": "russia · 러시아",
+          "terms": [
+            "russia",
+            "russian",
+            "러시아"
+          ]
+        },
+        {
+          "label": "relationship · 관계",
+          "terms": [
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 187.1,
+      "end": 285.72,
+      "transcript": "The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came just as the DOJ and the Alabama Department of Corrections were about to begin a trial that was expected to last over a month. The settlement resolves claims that Alabama failed to protect inmates from violence and sexual abuse, excessive force by correctional officers, and unsafe prison conditions. Under the proposal, the state would oversee reforms through a phased compliance plan And subject to regular DOJ monitoring and inspection, charges made by federal officials followed an investigation that began in 2016 and resulted in a lawsuit filed four years later. The settlement still requires approval from a federal judge in Alabama. For NPR News, I'm Richard Banks in Birmingham. Major League Baseball seems headed toward its second lockout in five years. A five-year collective bargaining agreement expires tonight, and management is expected to lock out players in a dispute over whether to implement baseball's first salary cap. Owners are demanding a cap. say they will never accept it. The government says the number of air travelers on Sunday dropped three million for the first time since last November. The Transportation Security Administration says it screened three million 40,000 passengers As travelers return from the Thanksgiving holiday, told, the agency says it screened nearly 18 million passengers during the Thanksgiving travel period. I'm Jyle Snyder, NPR News.",
+      "keywords": [
         {
           "label": "return · 복귀",
           "terms": [
@@ -230,13 +280,6 @@
           ]
         },
         {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
           "label": "government · 정부",
           "terms": [
             "government",
@@ -244,29 +287,41 @@
           ]
         },
         {
-          "label": "company · 기업",
+          "label": "court · 법원",
           "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
+            "court",
+            "judge",
+            "법원",
+            "판사"
           ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 120.04,
-      "end": 181.92,
-      "transcript": "The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News.",
-      "keywords": [
+        },
         {
-          "label": "trump · 트럼프",
+          "label": "agreement · 합의",
           "terms": [
-            "trump",
-            "트럼프"
+            "agreement",
+            "deal",
+            "deals",
+            "합의",
+            "협정",
+            "거래",
+            "계약"
+          ]
+        },
+        {
+          "label": "investigation · 조사",
+          "terms": [
+            "investigation",
+            "investigating",
+            "조사",
+            "수사"
+          ]
+        },
+        {
+          "label": "security · 안보",
+          "terms": [
+            "security",
+            "안보",
+            "보안"
           ]
         }
       ],
@@ -274,9 +329,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dan Roman. President Trump is pressing ahead with his agenda in the final weeks of this Congress. NPR's Mara Vyasin looks at Trump's approach as Democrats prepare to take control of Congress. There is a new balance of power coming to Washington in January, And for the president, it's almost as if nothing has changed. think if there's a theme here, it's doubling down. More praise for Putin, more tariffs, more government intervention in private companies. He went to bat for the CEO of NVIDIA, Jensen Wong, despite serious national security concerns. He personally urged the board of NVIDIA to reinstate Wong, which they did. And now lawmakers are lining up to grill Wong when he appears in front of hearings this week. The hearings will include a closed house session Tuesday and a public hearing of the Senate Banking Committee Thursday. will be a headache for millions of Americans returning home from Thanksgiving. NPR's Shonda Lee Stuster has more on the weather. National Weather Service Weather Prediction Center says rain is expected to stretch across the eastern U.S. while parts of the south could see thunderstorms. National Weather Service meteorologist Brian Hurley says rain, lower ceilings and lower visibilities could cause flight disruptions. Washington, Baltimore sort of seeing deteriorating conditions towards midnight with that rain moving through. when you're looking at the major hubs there, Newark, LaGuardia and JFK, you know, you're looking after midnight into Monday morning as far as that rain moving through. Storms on the West Coast will also bring rain, mountain snow, gusty winds, and coastal flooding. Secretary Sean Duffy says weather conditions have caused a majority of delays during the holiday period. Chantalice Duster, NPR News. The Education Department's own watchdog is warning that the Trump administration's massive cuts to that agency are making it more difficult for the agency to make its legal responsibilities. We get more on this story from NPR's Johnaki Mehta. The Office of the Inspector General says in a new report that the Ed Department's sweeping cuts have made it harder for the agency to track its billions of dollars in education spending. Part of the Trump administration's breaking up of the department has involved scattering education staff across several other agencies and buildings. The report raises questions about whether those agencies have the expertise they need to handle legally required functions, like monitoring federal education grants, student loans and education data. It also found that the Ed Department is doing less monitoring of states who receive federal grant money. The incoming Democratic-controlled Congress may be able to take some steps to reverse some of these actions, but many of the more drastic changes will be hard to undo. Janaki Mehta, NPR News. And from Washington, you're listening to NPR News. In California, King Tides destroyed a portion of Pacifica's iconic L-shaped pier last week. This weekend, the enormous waves continued to attract onlookers. Yvette Fernandez reports. They may no longer be considered King Tide waves, but their overwhelming size and sound continue to attract crowds. Andrea Edmond took a detour from her holiday road trip home to experience the waves. I think we need to respect it and take care of the environment and but enjoy it at the same time. Karen Gaskis, who lives about an hour away, says the ocean is a powerful force with an equally powerful message. We are actually watching our climate shift. Cranes, trucks and bulldozers are already cleaning up. Rebuilding may be further delayed with another storm expected in the coming days. For NPR News, I'm Yvette Fernandez in Pacifica, California. That's the sound of cheering in Madrid, Spain, as one of Europe's most prominent left-wing leaders, Prime Minister Pedro Sanchez, was defeated in Sunday's election. Sanchez had been in office for eight years. The vote is a win for Spain's right-wing political parties, who are expected to pick prime minister to lead the country. That includes the Vox party, which is expected to form a coalition government with the far-right popular party and have a majority in the parliament. I'm Dan Ronan, NPR News. Support for NPR.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Charles Snyder. North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the president brokering what he says was a ceasefire last year. The Board of Peace includes Trump's son-in-law Jared Kushner, along with more than two dozen member states. The group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle Cohen says the uncertainty about dangerous weather on its way to Southern California is not that it will occur, but where the worst impacts will develop. Some areas may experience moderate rain and relatively minor impacts, but other areas may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes. Heavy rains in the forecast are out today, a few hundred homeowners and neighborhoods hit by wildfires last January have already been ordered to evacuate others being told to be ready to leave at a moment's notice. And you're listening to NPR News. The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came just as the DOJ and the Alabama Department of Corrections were about to begin a trial that was expected to last over a month. The settlement resolves claims that Alabama failed to protect inmates from violence and sexual abuse, excessive force by correctional officers, and unsafe prison conditions. Under the proposal, the state would oversee reforms through a phased compliance plan And subject to regular DOJ monitoring and inspection, charges made by federal officials followed an investigation that began in 2016 and resulted in a lawsuit filed four years later. The settlement still requires approval from a federal judge in Alabama. For NPR News, I'm Richard Banks in Birmingham. Major League Baseball seems headed toward its second lockout in five years. A five-year collective bargaining agreement expires tonight, and management is expected to lock out players in a dispute over whether to implement baseball's first salary cap. Owners are demanding a cap. say they will never accept it. The government says the number of air travelers on Sunday dropped three million for the first time since last November. The Transportation Security Administration says it screened three million 40,000 passengers As travelers return from the Thanksgiving holiday, told, the agency says it screened nearly 18 million passengers during the Thanksgiving travel period. I'm Jyle Snyder, NPR News.",
     "start": 0.0,
-    "end": 286.48,
+    "end": 285.72,
     "kind": "full_broadcast"
   }
 }
