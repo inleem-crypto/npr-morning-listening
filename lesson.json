@@ -1,5 +1,5 @@
 {
-  "title": "4am ET, December 01 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "10am ET, December 02 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,193 +10,168 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-01T09:24:41.331252+00:00",
+  "generated_at": "2026-12-02T16:08:13.986794+00:00",
   "episode": {
-    "id": "6f672f95-2f49-419c-983a-4ee440ba819a",
-    "title": "4am ET, December 01 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/bd87bf0633310b1f78bf226568f81bf68e0b77063b97a1187f2ed7037c630d75.mp3",
-    "date": "2026-12-01T09:09:33+00:00",
+    "id": "1463f38d-1526-4132-a0b9-8c68d2a29607",
+    "title": "10am ET, December 02 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/90525a2cd12509456c227cb383c458352a664c608c1abcea911dc529aea946e7.mp3",
+    "date": "2026-12-02T15:09:39+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/14d58ec6-a593-4fc1-94ba-b33872f992ff/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=14d58ec6-a593-4fc1-94ba-b33872f992ff&feed=O9WlY7a5&t=podcast&e=nx-s1-20261201-0400-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "bd87bf0633310b1f78bf226568f81bf68e0b77063b97a1187f2ed7037c630d75"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6fd73d0c-ddaf-468b-8bbf-14f656b3bc28/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6fd73d0c-ddaf-468b-8bbf-14f656b3bc28&feed=O9WlY7a5&t=podcast&e=nx-s1-20261202-1000-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "90525a2cd12509456c227cb383c458352a664c608c1abcea911dc529aea946e7"
   },
   "items": [
     {
-      "sentence": "to China since he took power 15 ____",
+      "sentence": "Buffett, who died Tuesday at age 96, ____ Berkshire Hathaway company into",
       "meaning_context": {
-        "start": 4.78,
+        "start": 5.34,
         "end": 46.32,
-        "text": "headlines every hour. Live from NPR News, I'm Charles Snyder. North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square.",
+        "text": "every hour. Live from NPR News in Washington, I'm Louise Schiavone. Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. Buffett stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 23.06,
-      "context_end": 26.02,
-      "answer": "years ago",
-      "hint": "해당 음성 구간의 표현 · Y… A… (2단어)",
+      "context_start": 23.4,
+      "context_end": 27.58,
+      "answer": "built his",
+      "hint": "해당 음성 구간의 표현 · B… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.1,
-      "end": 26.02
+      "start": 25.7,
+      "end": 26.18
     },
     {
-      "sentence": "Analysts expect Xi to brief Kim on ____ trilateral summit with President",
+      "sentence": "oil prices are higher. AAA says the ____ of regular gasoline in",
       "meaning_context": {
-        "start": 28.8,
-        "end": 69.9,
-        "text": "in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO",
+        "start": 30.2,
+        "end": 71.38,
+        "text": "investing in well-run businesses and sometimes being bold when other investors were skittish. Buffett stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a gallon overnight. Stock in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 47.08,
-      "context_end": 51.02,
-      "answer": "his recent",
-      "hint": "해당 음성 구간의 표현 · H… R… (2단어)",
+      "context_start": 48.62,
+      "context_end": 52.42,
+      "answer": "average price",
+      "hint": "가격 관련 표현 · A… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 48.98,
-      "end": 49.44
+      "start": 50.82,
+      "end": 51.34
     },
     {
-      "sentence": "Capitol Hill later today. He is to ____ a closed-door transcribed",
+      "sentence": "Karen Bass says trees important in the ____",
       "meaning_context": {
-        "start": 53.92,
-        "end": 95.2,
-        "text": "possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on",
+        "start": 71.38,
+        "end": 112.74,
+        "text": "13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. And so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. We have had trees fall on cars.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 71.72,
-      "context_end": 76.74,
-      "answer": "appear for",
-      "hint": "해당 음성 구간의 표현 · A… F… (2단어)",
+      "context_start": 89.54,
+      "context_end": 92.58,
+      "answer": "fight against",
+      "hint": "해당 음성 구간의 표현 · F… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 74.28,
-      "end": 74.92
+      "start": 92.06,
+      "end": 92.58
     },
     {
-      "sentence": "a Senate hearing on Thursday. President Trump ____ members of his Board",
+      "sentence": "I am aware, at this moment, there ____ no casualties from that",
       "meaning_context": {
-        "start": 76.74,
-        "end": 117.48,
-        "text": "interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the",
+        "start": 95.92,
+        "end": 137.02,
+        "text": "rain. There have been downed trees because in addition to severe rain, there's also heavy winds. And so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. We have had trees fall on cars. Fortunately, as far as I am aware, at this moment, there have been no casualties from that either. But we're trying to weather this. It should be over by tomorrow, but it is still very, very heavy weighing now. Los Angeles Mayor Karen Bass. In wildfire-damaged Pacific Palisades in Altadena, there are worries about mudslides as mud, boulders,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 94.12,
-      "context_end": 98.58,
-      "answer": "met with",
-      "hint": "해당 음성 구간의 표현 · M… W… (2단어)",
+      "context_start": 114.3,
+      "context_end": 118.18,
+      "answer": "have been",
+      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 97.04,
-      "end": 97.46
+      "start": 116.26,
+      "end": 116.66
     },
     {
-      "sentence": "includes Trump's son-in-law Jared Kushner, ____ more than two dozen",
+      "sentence": "military blockade on Iran's ports. While Iran's ____ sets a much lower",
       "meaning_context": {
-        "start": 103.34,
-        "end": 143.84,
-        "text": "of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the president brokering what he says was a ceasefire last year. The Board of Peace includes Trump's son-in-law Jared Kushner, along with more than two dozen member states. The group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle",
+        "start": 137.9,
+        "end": 179.24,
+        "text": "flowed onto the Pacific Coast Highway. Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 121.3,
-      "context_end": 124.6,
-      "answer": "along with",
-      "hint": "해당 음성 구간의 표현 · A… W… (2단어)",
+      "context_start": 155.62,
+      "context_end": 160.16,
+      "answer": "central bank",
+      "hint": "해당 음성 구간의 표현 · C… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 123.38,
-      "end": 123.66
+      "start": 158.58,
+      "end": 159.18
     },
     {
-      "sentence": "meteorologist Arielle Cohen says the uncertainty about ____ on its way to",
+      "sentence": "On an ____ the House yesterday passed",
       "meaning_context": {
-        "start": 125.58,
-        "end": 167.16,
-        "text": "group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle Cohen says the uncertainty about dangerous weather on its way to Southern California is not that it will occur, but where the worst impacts will develop. Some areas may experience moderate rain and relatively minor impacts, but other areas may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes.",
+        "start": 167.88,
+        "end": 208.94,
+        "text": "economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 142.52,
-      "context_end": 147.3,
-      "answer": "dangerous weather",
-      "hint": "날씨 관련 표현 · D… W… (2단어)",
+      "context_start": 187.66,
+      "context_end": 190.04,
+      "answer": "overwhelming vote",
+      "hint": "투표 관련 표현 · O… V… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 145.6,
-      "end": 146.52
+      "start": 188.06,
+      "end": 188.86
     },
     {
-      "sentence": "have already been ordered to evacuate others ____",
+      "sentence": "As NPR's Maria Godoy reports, the CDC ____ and were more than",
       "meaning_context": {
-        "start": 157.16,
-        "end": 198.46,
-        "text": "may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes. Heavy rains in the forecast are out today, today a few hundred homeowners and neighborhoods hit by wildfires last January have already been ordered to evacuate others being told to be ready to leave at a moment's notice. And you're listening to NPR News. The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came",
+        "start": 193.0,
+        "end": 234.2,
+        "text": "Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some point in their lives. As NPR's Maria Godoy reports, the CDC finds men and were more than twice as likely as women to be diagnosed during childhood. ADHD often looks different in women, who are more likely to be distracted or disorganized rather than the hyperactive behavior typically associated with the condition. That's one big reason why women are much more likely to have their diagnosis missed until adulthood.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 174.74,
-      "context_end": 178.22,
-      "answer": "being told",
-      "hint": "해당 음성 구간의 표현 · B… T… (2단어)",
+      "context_start": 210.56,
+      "context_end": 216.14,
+      "answer": "finds men",
+      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 177.54,
-      "end": 178.22
+      "start": 213.34,
+      "end": 214.4
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.08,
-    "end": 110.92,
-    "transcript": "North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House.",
+    "start": 11.6,
+    "end": 110.0,
+    "transcript": "Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that.",
     "keywords": [
       {
-        "label": "trump · 트럼프",
+        "label": "nvidia · 엔비디아",
         "terms": [
-          "trump",
-          "트럼프"
+          "nvidia",
+          "엔비디아"
         ]
       },
       {
-        "label": "summit · 정상회담",
+        "label": "company · 기업",
         "terms": [
-          "summit",
-          "summits",
-          "정상회담",
-          "정상 회담",
-          "정상회의",
-          "정상 회의"
+          "company",
+          "companies",
+          "기업",
+          "회사"
         ]
       },
       {
-        "label": "china · 중국",
+        "label": "prices · 물가",
         "terms": [
-          "china",
-          "chinese",
-          "중국"
-        ]
-      },
-      {
-        "label": "russia · 러시아",
-        "terms": [
-          "russia",
-          "russian",
-          "러시아"
-        ]
-      },
-      {
-        "label": "relationship · 관계",
-        "terms": [
-          "relationship",
-          "affair",
-          "관계",
-          "불륜"
-        ]
-      },
-      {
-        "label": "president · 대통령",
-        "terms": [
-          "president",
-          "대통령"
+          "prices",
+          "price",
+          "물가",
+          "가격"
         ]
       }
     ],
@@ -206,58 +181,33 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.08,
-      "end": 110.92,
-      "transcript": "North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House.",
+      "start": 11.6,
+      "end": 110.0,
+      "transcript": "Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "nvidia · 엔비디아",
           "terms": [
-            "trump",
-            "트럼프"
+            "nvidia",
+            "엔비디아"
           ]
         },
         {
-          "label": "summit · 정상회담",
+          "label": "company · 기업",
           "terms": [
-            "summit",
-            "summits",
-            "정상회담",
-            "정상 회담",
-            "정상회의",
-            "정상 회의"
+            "company",
+            "companies",
+            "기업",
+            "회사"
           ]
         },
         {
-          "label": "china · 중국",
+          "label": "prices · 물가",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
-          ]
-        },
-        {
-          "label": "russia · 러시아",
-          "terms": [
-            "russia",
-            "russian",
-            "러시아"
-          ]
-        },
-        {
-          "label": "relationship · 관계",
-          "terms": [
-            "relationship",
-            "affair",
-            "관계",
-            "불륜"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
+            "prices",
+            "price",
+            "물가",
+            "가격"
           ]
         }
       ],
@@ -266,17 +216,15 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 187.1,
-      "end": 285.72,
-      "transcript": "The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came just as the DOJ and the Alabama Department of Corrections were about to begin a trial that was expected to last over a month. The settlement resolves claims that Alabama failed to protect inmates from violence and sexual abuse, excessive force by correctional officers, and unsafe prison conditions. Under the proposal, the state would oversee reforms through a phased compliance plan And subject to regular DOJ monitoring and inspection, charges made by federal officials followed an investigation that began in 2016 and resulted in a lawsuit filed four years later. The settlement still requires approval from a federal judge in Alabama. For NPR News, I'm Richard Banks in Birmingham. Major League Baseball seems headed toward its second lockout in five years. A five-year collective bargaining agreement expires tonight, and management is expected to lock out players in a dispute over whether to implement baseball's first salary cap. Owners are demanding a cap. say they will never accept it. The government says the number of air travelers on Sunday dropped three million for the first time since last November. The Transportation Security Administration says it screened three million 40,000 passengers As travelers return from the Thanksgiving holiday, told, the agency says it screened nearly 18 million passengers during the Thanksgiving travel period. I'm Jyle Snyder, NPR News.",
+      "start": 141.64,
+      "end": 206.14,
+      "transcript": "Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S.",
       "keywords": [
         {
-          "label": "return · 복귀",
+          "label": "president · 대통령",
           "terms": [
-            "return",
-            "returning",
-            "복귀",
-            "돌아"
+            "president",
+            "대통령"
           ]
         },
         {
@@ -287,41 +235,21 @@
           ]
         },
         {
-          "label": "court · 법원",
+          "label": "military · 군사",
           "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         },
         {
-          "label": "agreement · 합의",
+          "label": "inflation · 인플레이션",
           "terms": [
-            "agreement",
-            "deal",
-            "deals",
-            "합의",
-            "협정",
-            "거래",
-            "계약"
-          ]
-        },
-        {
-          "label": "investigation · 조사",
-          "terms": [
-            "investigation",
-            "investigating",
-            "조사",
-            "수사"
-          ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
+            "inflation",
+            "인플레이션",
+            "물가상승"
           ]
         }
       ],
@@ -329,9 +257,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Charles Snyder. North Korean leader Kim Jong-un has arrived in the Chinese capital his second trip to China in two months. NPR's Anthony Kuhn reports from Seoul that it's also Kim's first official state visit to China since he took power 15 years ago. China's Xinhua news agency reports that Kim arrived in Beijing at the invitation of Chinese leader Xi Jinping. No North Korean leader has made a state visit to China since Kim Jong-un's grandfather Kim Il-sung in 1982. Kim Jong-un is expected to get the full state visit treatment, including an honor guard and 21-gun salute in Beijing's Tiananmen Square. Analysts expect Xi to brief Kim on his recent trilateral summit with President Trump and Russian President Putin and discuss a possible summit between Kim and President Trump. Kim and Putin signed a mutual defense pact in 2024, and Kim appears eager to demonstrate the ties with Beijing are also still a top priority. Anthony Kuhn in PR News, Seoul. Invidia CEO Jensen Huang is to be on Capitol Hill later today. He is to appear for a closed-door transcribed interview with members of at least two House committees. He is expected to be questioned about his relationship with a woman linked to Chinese intelligence and allegations that Nvidia's advanced computer chips were diverted to China in violation of U.S. law. Huang is to testify publicly at a Senate hearing on Thursday. President Trump met with members of his Board of Peace Monday, the group that was established earlier this year, to facilitate the rebuilding of Gaza. Trump has turned more of his focus toward foreign policy as he enters the second half of his term in the White House. Here's NPR's Deepa Shivram reporting. Trump has said little about Israel's continued attacks in Gaza, despite the president brokering what he says was a ceasefire last year. The Board of Peace includes Trump's son-in-law Jared Kushner, along with more than two dozen member states. The group was formed to help the reconstruction of Gaza, but few goals have actually been reached. Israeli troops were supposed to pull back from Gaza, and Hamas was supposed to disarm. But each side has accused the other of not following the protocols laid out in the ceasefire agreement. Deepa Shavaram, NPR News, The White House. National Weather Service meteorologist Arielle Cohen says the uncertainty about dangerous weather on its way to Southern California is not that it will occur, but where the worst impacts will develop. Some areas may experience moderate rain and relatively minor impacts, but other areas may experience flash flooding, mudslides, debris flows, downed trees, power outages, damaging winds, and even possibly tornadoes. Heavy rains in the forecast are out today, a few hundred homeowners and neighborhoods hit by wildfires last January have already been ordered to evacuate others being told to be ready to leave at a moment's notice. And you're listening to NPR News. The state of Alabama and the Justice Department have reached a settlement over prison reforms from Member Station WBHM, Richard Banks reports. The agreement came just as the DOJ and the Alabama Department of Corrections were about to begin a trial that was expected to last over a month. The settlement resolves claims that Alabama failed to protect inmates from violence and sexual abuse, excessive force by correctional officers, and unsafe prison conditions. Under the proposal, the state would oversee reforms through a phased compliance plan And subject to regular DOJ monitoring and inspection, charges made by federal officials followed an investigation that began in 2016 and resulted in a lawsuit filed four years later. The settlement still requires approval from a federal judge in Alabama. For NPR News, I'm Richard Banks in Birmingham. Major League Baseball seems headed toward its second lockout in five years. A five-year collective bargaining agreement expires tonight, and management is expected to lock out players in a dispute over whether to implement baseball's first salary cap. Owners are demanding a cap. say they will never accept it. The government says the number of air travelers on Sunday dropped three million for the first time since last November. The Transportation Security Administration says it screened three million 40,000 passengers As travelers return from the Thanksgiving holiday, told, the agency says it screened nearly 18 million passengers during the Thanksgiving travel period. I'm Jyle Snyder, NPR News.",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Louise Schiavone. Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. have had trees fall on cars. Fortunately, as far as I am aware, at this moment, there have been no casualties from that either. But we're trying to weather this. It should be over by tomorrow, but it is still very, very heavy weighing now. Los Angeles Mayor Karen Bass. In wildfire-damaged Pacific Palisades in Altadena, there are worries about mudslides as mud, boulders, and debris flowed onto the Pacific Coast Highway. Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some point in their lives. As NPR's Maria Godoy reports, the CDC finds men and were more than twice as likely as women to be diagnosed during childhood. ADHD often looks different in women, who are more likely to be distracted or disorganized rather than the hyperactive behavior typically associated with the condition. That's one big reason why women are much more likely to have their diagnosis missed until adulthood. The new data from CDC find adult women are also more likely to have taken medication or received counseling, therapy, or behavioral treatment for their ADHD compared to men. Historically, ADHD has been more prevalent in men, but the CDC says these differences in diagnosis by gender have decreased over time. Maria Godoy, NPR News. In Southern California, airport long named for actor John Wayne is reverting to its original name Orange County Airport. The locality's board of supervisors voted 3-2 to make the change decades after the Hollywood star's 1971 interview with Playboy magazine and racist comments about Black people, Native Americans, and negative statements about the LGBTQ community. The Dow is up 481. I'm Louise Schiavone and PR News, Washington. This message comes from Midi Health. Most women never get real answers about their hormonal health. Midi is changing that, with virtual care covered by most major insurances. Understand your hormones. Visit JoinMIDI.com to book your first visit today.",
     "start": 0.0,
-    "end": 285.72,
+    "end": 302.24,
     "kind": "full_broadcast"
   }
 }
