@@ -1,5 +1,5 @@
 {
-  "title": "10am ET, December 02 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "3pm ET, December 03 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,150 +10,158 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-02T16:08:13.986794+00:00",
+  "generated_at": "2026-12-03T20:36:18.327227+00:00",
   "episode": {
-    "id": "1463f38d-1526-4132-a0b9-8c68d2a29607",
-    "title": "10am ET, December 02 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/90525a2cd12509456c227cb383c458352a664c608c1abcea911dc529aea946e7.mp3",
-    "date": "2026-12-02T15:09:39+00:00",
+    "id": "170c33a7-7942-4626-b6bb-6a51449ff825",
+    "title": "3pm ET, December 03 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/71d26707819c1306f7a8941728b818679186d2a07f2bca2f1afbff31b87818ff.mp3",
+    "date": "2026-12-03T20:09:45+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6fd73d0c-ddaf-468b-8bbf-14f656b3bc28/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6fd73d0c-ddaf-468b-8bbf-14f656b3bc28&feed=O9WlY7a5&t=podcast&e=nx-s1-20261202-1000-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "90525a2cd12509456c227cb383c458352a664c608c1abcea911dc529aea946e7"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/a7e12548-8e02-43d0-9945-582d20d3c30d/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=a7e12548-8e02-43d0-9945-582d20d3c30d&feed=O9WlY7a5&t=podcast&e=nx-s1-20261203-1500-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "71d26707819c1306f7a8941728b818679186d2a07f2bca2f1afbff31b87818ff"
   },
   "items": [
     {
-      "sentence": "Buffett, who died Tuesday at age 96, ____ Berkshire Hathaway company into",
+      "sentence": "Microsoft were just a few of the ____ called for the nation",
       "meaning_context": {
-        "start": 5.34,
-        "end": 46.32,
-        "text": "every hour. Live from NPR News in Washington, I'm Louise Schiavone. Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. Buffett stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as",
+        "start": 5.32,
+        "end": 46.98,
+        "text": "every hour. Live from NPR News, I'm Lakshmi Singh. Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 23.4,
-      "context_end": 27.58,
-      "answer": "built his",
-      "hint": "해당 음성 구간의 표현 · B… H… (2단어)",
+      "context_start": 24.38,
+      "context_end": 27.34,
+      "answer": "companies who",
+      "hint": "기업들 관련 표현 · C… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.7,
-      "end": 26.18
+      "start": 25.92,
+      "end": 26.5
     },
     {
-      "sentence": "oil prices are higher. AAA says the ____ of regular gasoline in",
+      "sentence": "of the more standard cryptography that we've ____",
       "meaning_context": {
-        "start": 30.2,
-        "end": 71.38,
-        "text": "investing in well-run businesses and sometimes being bold when other investors were skittish. Buffett stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a gallon overnight. Stock in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November",
+        "start": 31.12,
+        "end": 71.34,
+        "text": "The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 48.62,
-      "context_end": 52.42,
-      "answer": "average price",
-      "hint": "가격 관련 표현 · A… P… (2단어)",
+      "context_start": 48.82,
+      "context_end": 51.22,
+      "answer": "been using",
+      "hint": "해당 음성 구간의 표현 · B… U… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 50.82,
-      "end": 51.34
+      "start": 50.8,
+      "end": 51.22
     },
     {
-      "sentence": "Karen Bass says trees important in the ____",
+      "sentence": "NVIDIA CEO Jensen Wong ____ bipartisan grilling from senators",
       "meaning_context": {
-        "start": 71.38,
-        "end": 112.74,
-        "text": "13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. And so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. We have had trees fall on cars.",
+        "start": 49.3,
+        "end": 90.78,
+        "text": "standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Emily Feng has the latest. Trump wrote on social media site True Social that there is, quote, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 89.54,
-      "context_end": 92.58,
-      "answer": "fight against",
-      "hint": "해당 음성 구간의 표현 · F… A… (2단어)",
+      "context_start": 67.92,
+      "context_end": 72.44,
+      "answer": "faced rigorous",
+      "hint": "해당 음성 구간의 표현 · F… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 92.06,
-      "end": 92.58
+      "start": 69.56,
+      "end": 70.56
     },
     {
-      "sentence": "I am aware, at this moment, there ____ no casualties from that",
+      "sentence": "to suggest any possible trade-offs in ____ were worth an advantage",
       "meaning_context": {
-        "start": 95.92,
-        "end": 137.02,
-        "text": "rain. There have been downed trees because in addition to severe rain, there's also heavy winds. And so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. We have had trees fall on cars. Fortunately, as far as I am aware, at this moment, there have been no casualties from that either. But we're trying to weather this. It should be over by tomorrow, but it is still very, very heavy weighing now. Los Angeles Mayor Karen Bass. In wildfire-damaged Pacific Palisades in Altadena, there are worries about mudslides as mud, boulders,",
+        "start": 72.12,
+        "end": 113.36,
+        "text": "senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Emily Feng has the latest. Trump wrote on social media site True Social that there is, quote, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, the envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 114.3,
-      "context_end": 118.18,
-      "answer": "have been",
-      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
+      "context_start": 90.18,
+      "context_end": 94.72,
+      "answer": "national security",
+      "hint": "국가의 관련 표현 · N… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 116.26,
-      "end": 116.66
+      "start": 92.34,
+      "end": 93.28
     },
     {
-      "sentence": "military blockade on Iran's ports. While Iran's ____ sets a much lower",
+      "sentence": "Kim's just concluded state visit to China ____ way to do it.",
       "meaning_context": {
-        "start": 137.9,
-        "end": 179.24,
-        "text": "flowed onto the Pacific Coast Highway. Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran,",
+        "start": 114.52,
+        "end": 156.02,
+        "text": "who headed up a company accused of smuggling blacklisted chips to Chinese projects. Emily Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit. This",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 155.62,
-      "context_end": 160.16,
-      "answer": "central bank",
-      "hint": "해당 음성 구간의 표현 · C… B… (2단어)",
+      "context_start": 132.66,
+      "context_end": 136.4,
+      "answer": "was one",
+      "hint": "해당 음성 구간의 표현 · W… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 158.58,
-      "end": 159.18
+      "start": 134.96,
+      "end": 135.8
     },
     {
-      "sentence": "On an ____ the House yesterday passed",
+      "sentence": "Kuhn. Kim and Chinese leader Xi Jinping ____ speak publicly about North",
       "meaning_context": {
-        "start": 167.88,
-        "end": 208.94,
-        "text": "economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some",
+        "start": 153.92,
+        "end": 195.04,
+        "text": "honors of a state visit. This shows that both sides felt it was time to kick bilateral relations up a notch, Partially because of the international situation, particularly the intensifying rivalry between U.S. and China. NPR's Anthony Kuhn. Kim and Chinese leader Xi Jinping did not speak publicly about North Korea's nuclear ambitions, which was unsettling for U.S. allies, particularly South Korea and Japan. This is NPR News. This hour, a NASA spacecraft headed for one of Jupiter's moons will fly just 2",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.66,
-      "context_end": 190.04,
-      "answer": "overwhelming vote",
-      "hint": "투표 관련 표현 · O… V… (2단어)",
+      "context_start": 171.04,
+      "context_end": 176.08,
+      "answer": "did not",
+      "hint": "해당 음성 구간의 표현 · D… N… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 188.06,
-      "end": 188.86
+      "start": 173.98,
+      "end": 174.62
     },
     {
-      "sentence": "As NPR's Maria Godoy reports, the CDC ____ and were more than",
+      "sentence": "600 miles of Mars to get a ____ that planet's gravity.",
       "meaning_context": {
-        "start": 193.0,
-        "end": 234.2,
-        "text": "Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some point in their lives. As NPR's Maria Godoy reports, the CDC finds men and were more than twice as likely as women to be diagnosed during childhood. ADHD often looks different in women, who are more likely to be distracted or disorganized rather than the hyperactive behavior typically associated with the condition. That's one big reason why women are much more likely to have their diagnosis missed until adulthood.",
+        "start": 201.32,
+        "end": 242.38,
+        "text": "the interplanetary journey. The mission is called Europa Clipper, named for the moon it's heading to. It left Earth in 2004. It takes a lot of energy to send a spacecraft to an outer planet in our solar system, so So to save propellant, the probe is getting a gravity boost from Earth. Last year it flew within 600 miles of Mars to get a boost from that planet's gravity. It now heads for Jupiter, where it will arrive in 2030. Europa is an ice-covered moon with a subsurface ocean. The plan is to fly as close as 16 miles above the moon's surface. The goal is to get a better understanding of whether the conditions on Europa could allow some form of life to exist there. For",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 210.56,
-      "context_end": 216.14,
-      "answer": "finds men",
-      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
+      "context_start": 219.66,
+      "context_end": 222.88,
+      "answer": "boost from",
+      "hint": "해당 음성 구간의 표현 · B… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 213.34,
-      "end": 214.4
+      "start": 221.34,
+      "end": 221.82
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.6,
-    "end": 110.0,
-    "transcript": "Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that.",
+    "start": 12.12,
+    "end": 67.1,
+    "transcript": "Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News.",
     "keywords": [
       {
-        "label": "nvidia · 엔비디아",
+        "label": "support · 지지",
         "terms": [
-          "nvidia",
-          "엔비디아"
+          "support",
+          "지지",
+          "지원"
+        ]
+      },
+      {
+        "label": "government · 정부",
+        "terms": [
+          "government",
+          "정부"
         ]
       },
       {
@@ -166,12 +174,11 @@
         ]
       },
       {
-        "label": "prices · 물가",
+        "label": "security · 안보",
         "terms": [
-          "prices",
-          "price",
-          "물가",
-          "가격"
+          "security",
+          "안보",
+          "보안"
         ]
       }
     ],
@@ -181,15 +188,23 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.6,
-      "end": 110.0,
-      "transcript": "Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that.",
+      "start": 12.12,
+      "end": 67.1,
+      "transcript": "Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News.",
       "keywords": [
         {
-          "label": "nvidia · 엔비디아",
+          "label": "support · 지지",
           "terms": [
-            "nvidia",
-            "엔비디아"
+            "support",
+            "지지",
+            "지원"
+          ]
+        },
+        {
+          "label": "government · 정부",
+          "terms": [
+            "government",
+            "정부"
           ]
         },
         {
@@ -202,12 +217,11 @@
           ]
         },
         {
-          "label": "prices · 물가",
+          "label": "security · 안보",
           "terms": [
-            "prices",
-            "price",
-            "물가",
-            "가격"
+            "security",
+            "안보",
+            "보안"
           ]
         }
       ],
@@ -216,40 +230,53 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 141.64,
-      "end": 206.14,
-      "transcript": "Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S.",
+      "start": 67.92,
+      "end": 155.24,
+      "transcript": "NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Feng has the latest. Trump wrote on social media site True Social that there is, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with the Chinese businesswoman who headed up a accused of smuggling blacklisted chips to Chinese projects. Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit.",
       "keywords": [
+        {
+          "label": "trump · 트럼프",
+          "terms": [
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "china · 중국",
+          "terms": [
+            "china",
+            "chinese",
+            "중국"
+          ]
+        },
+        {
+          "label": "trade · 무역",
+          "terms": [
+            "trade",
+            "무역"
+          ]
+        },
+        {
+          "label": "nvidia · 엔비디아",
+          "terms": [
+            "nvidia",
+            "엔비디아"
+          ]
+        },
+        {
+          "label": "relationship · 관계",
+          "terms": [
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
         {
           "label": "president · 대통령",
           "terms": [
             "president",
             "대통령"
-          ]
-        },
-        {
-          "label": "government · 정부",
-          "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
-          ]
-        },
-        {
-          "label": "inflation · 인플레이션",
-          "terms": [
-            "inflation",
-            "인플레이션",
-            "물가상승"
           ]
         }
       ],
@@ -257,9 +284,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Louise Schiavone. Stocks opened mix this morning as investors mourned the passing of capitalist icon Warren Buffett. NPR's Scott Horsley reports the Dow Jones industrial average rose about 200 points in early trading. Buffett, who died Tuesday at age 96, built his Berkshire Hathaway company into a trillion-dollar conglomerate by patiently investing in well-run businesses and sometimes being bold when other investors were skittish. stepped down as Berkshire CEO late last year and retired as chairman in September. The company says he'll be honored at the annual shareholders meeting in Omaha, a festive event known as Woodstock for capitalists. Crude oil prices are higher. AAA says the average price of regular gasoline in the U.S. inched up by about a penny a overnight. in NVIDIA opened lower following CEO Jensen Wong's testimony before a group of House lawmakers on Tuesday. Scott Horsley, NPR News, Washington. Secretary of Transportation Sean Duffy is slated to testify before the Senate Commerce Committee at this hour about the November 13th FAA-ordered air traffic ground stop that disrupted flights across the U.S. with over 12,000 cancellations and tens of thousands of delays. Unusually, heavy rain continues in Southern California, as multiple regions worry about mudslides. Los Angeles Mayor Karen Bass says trees important in the fight against erosion are in some jeopardy during this torrential rain. There have been downed trees because in addition to severe rain, there's also heavy winds. so earlier this morning, we had already lost about 200 trees. I'm sure that's a lot more than that. have had trees fall on cars. Fortunately, as far as I am aware, at this moment, there have been no casualties from that either. But we're trying to weather this. It should be over by tomorrow, but it is still very, very heavy weighing now. Los Angeles Mayor Karen Bass. In wildfire-damaged Pacific Palisades in Altadena, there are worries about mudslides as mud, boulders, and debris flowed onto the Pacific Coast Highway. Iran's currency plunged to a record low this week as the country continues to suffer from high inflation, and PR's Hadil al-Shawshi reports. Iran's currency hit a record low of three million rials to the U.S. dollar in exchange shops amid a U.S. military blockade on Iran's ports. While Iran's central bank sets a much lower official exchange rate of about 1.96 million, that steeper market rate is what Iranians actually have to pay. Iran's economy was suffering due to mismanagement and sanctions even before the U.S. war, which started in February. Inflation in Iran currently hovers at around 86 percent, according to the Central Bank of Iran, leaving people struggling to afford basic necessities. Hadil al-Shalci, NPR News, Istanbul. This is NPR. On an overwhelming vote, the House yesterday passed a bill to allow state attorneys general and victims of Jeffrey Epstein to sue the government for withholding Epstein-related records, the Senate would also have to pass the Epstein bill before it could be sent to the president. New data show nearly 8 percent of adults in the U.S. have received an ADHD diagnosis at some point in their lives. As NPR's Maria Godoy reports, the CDC finds men and were more than twice as likely as women to be diagnosed during childhood. ADHD often looks different in women, who are more likely to be distracted or disorganized rather than the hyperactive behavior typically associated with the condition. That's one big reason why women are much more likely to have their diagnosis missed until adulthood. The new data from CDC find adult women are also more likely to have taken medication or received counseling, therapy, or behavioral treatment for their ADHD compared to men. Historically, ADHD has been more prevalent in men, but the CDC says these differences in diagnosis by gender have decreased over time. Maria Godoy, NPR News. In Southern California, airport long named for actor John Wayne is reverting to its original name Orange County Airport. The locality's board of supervisors voted 3-2 to make the change decades after the Hollywood star's 1971 interview with Playboy magazine and racist comments about Black people, Native Americans, and negative statements about the LGBTQ community. The Dow is up 481. I'm Louise Schiavone and PR News, Washington. This message comes from Midi Health. Most women never get real answers about their hormonal health. Midi is changing that, with virtual care covered by most major insurances. Understand your hormones. Visit JoinMIDI.com to book your first visit today.",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News, I'm Lakshmi Singh. Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Feng has the latest. Trump wrote on social media site True Social that there is, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with the Chinese businesswoman who headed up a accused of smuggling blacklisted chips to Chinese projects. Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit. This shows that both sides felt it was time to kick bilateral relations up a Partially because of the international situation, particularly the intensifying rivalry between U.S. and China. NPR's Anthony Kuhn. Kim and Chinese leader Xi Jinping did not speak publicly about North Korea's nuclear ambitions, which was unsettling for U.S. allies, particularly South Korea and Japan. This is NPR News. This hour, NASA spacecraft headed for one of Jupiter's moons will fly just 2,000 miles from Earth. Joe Palka reports the close encounter was planned to save fuel for the interplanetary journey. The mission is called Europa Clipper, named for the moon it's heading to. It left Earth in 2004. It takes a lot of energy to send a spacecraft to an outer planet in our solar system, so So to save propellant, the probe is getting a gravity boost from Earth. Last year it flew within 600 miles of Mars to get a boost from that planet's gravity. It now heads for Jupiter, where it will arrive in 2030. Europa is an ice-covered moon with a subsurface ocean. The plan is to fly as close as 16 miles above the moon's surface. The goal is to get a better understanding of whether the conditions on Europa could allow some form of life to exist there. For NPR News, I'm Joe Palka. The planet's billionaire population is growing. The Swiss Bank, UBS, is out today with a new report that finds the number of people listed as the wealthiest expanded this year more than any other time in the last five years, a 13% jump to more than 3,300. hundred. Their collective wealth amounts to a record $19.7 trillion. The report finds that the majority of these billionaires say they want to invest in moonshot projects with far-reaching implications from AI technology to the climate. It's NPR. Want to hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News Now, sponsor free through Amazon Music. Or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
     "start": 0.0,
-    "end": 302.24,
+    "end": 304.06,
     "kind": "full_broadcast"
   }
 }
