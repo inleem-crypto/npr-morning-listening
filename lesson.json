@@ -1,5 +1,5 @@
 {
-  "title": "3pm ET, December 03 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "9pm ET, December 04 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,145 +10,152 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-03T20:36:18.327227+00:00",
+  "generated_at": "2026-12-05T02:27:03.565807+00:00",
   "episode": {
-    "id": "170c33a7-7942-4626-b6bb-6a51449ff825",
-    "title": "3pm ET, December 03 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/71d26707819c1306f7a8941728b818679186d2a07f2bca2f1afbff31b87818ff.mp3",
-    "date": "2026-12-03T20:09:45+00:00",
+    "id": "ca0f79ab-9576-42fc-b861-0e9569641c7d",
+    "title": "9pm ET, December 04 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/70de73c25711259910f53e2cd4f8db66b8e1168848fde30a0f3c888ccf3e79b5.mp3",
+    "date": "2026-12-05T02:09:44+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/a7e12548-8e02-43d0-9945-582d20d3c30d/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=a7e12548-8e02-43d0-9945-582d20d3c30d&feed=O9WlY7a5&t=podcast&e=nx-s1-20261203-1500-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "71d26707819c1306f7a8941728b818679186d2a07f2bca2f1afbff31b87818ff"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6d94f8e3-dae4-4592-bcad-0ed6d0178dcd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6d94f8e3-dae4-4592-bcad-0ed6d0178dcd&feed=O9WlY7a5&t=podcast&e=nx-s1-20261204-2100-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "70de73c25711259910f53e2cd4f8db66b8e1168848fde30a0f3c888ccf3e79b5"
   },
   "items": [
     {
-      "sentence": "Microsoft were just a few of the ____ called for the nation",
+      "sentence": "didn't want to do it, but I ____ I was right, and",
       "meaning_context": {
         "start": 5.32,
-        "end": 46.98,
-        "text": "every hour. Live from NPR News, I'm Lakshmi Singh. Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security",
+        "end": 45.96,
+        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. Others didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. Trump is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 24.38,
-      "context_end": 27.34,
-      "answer": "companies who",
-      "hint": "기업들 관련 표현 · C… W… (2단어)",
+      "context_start": 24.26,
+      "context_end": 27.16,
+      "answer": "did and",
+      "hint": "해당 음성 구간의 표현 · D… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.92,
-      "end": 26.5
+      "start": 25.76,
+      "end": 26.24
     },
     {
-      "sentence": "of the more standard cryptography that we've ____",
+      "sentence": "to support massive military spending increases during ____",
       "meaning_context": {
-        "start": 31.12,
-        "end": 71.34,
-        "text": "The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan",
+        "start": 24.26,
+        "end": 64.86,
+        "text": "Others didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. Trump is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 48.82,
-      "context_end": 51.22,
-      "answer": "been using",
-      "hint": "해당 음성 구간의 표현 · B… U… (2단어)",
+      "context_start": 40.78,
+      "context_end": 44.54,
+      "answer": "his speech",
+      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 50.8,
-      "end": 51.22
+      "start": 44.1,
+      "end": 44.54
     },
     {
-      "sentence": "NVIDIA CEO Jensen Wong ____ bipartisan grilling from senators",
+      "sentence": "Tamara Keith reports. According to MAGA Inc.'s ____ finance report, the super",
       "meaning_context": {
-        "start": 49.3,
-        "end": 90.78,
-        "text": "standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Emily Feng has the latest. Trump wrote on social media site True Social that there is, quote, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest",
+        "start": 64.86,
+        "end": 105.44,
+        "text": "the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s latest campaign finance report, the super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 67.92,
-      "context_end": 72.44,
-      "answer": "faced rigorous",
-      "hint": "해당 음성 구간의 표현 · F… R… (2단어)",
+      "context_start": 82.04,
+      "context_end": 86.74,
+      "answer": "latest campaign",
+      "hint": "최근의 관련 표현 · L… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 69.56,
-      "end": 70.56
+      "start": 85.02,
+      "end": 85.34
     },
     {
-      "sentence": "to suggest any possible trade-offs in ____ were worth an advantage",
+      "sentence": "fared poorly in last month's elections. Democrats ____ to have at",
       "meaning_context": {
-        "start": 72.12,
-        "end": 113.36,
-        "text": "senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Emily Feng has the latest. Trump wrote on social media site True Social that there is, quote, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, the envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with",
+        "start": 93.18,
+        "end": 134.06,
+        "text": "emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans to vote like he was on the ballot, but in the end, the candidates Trump backed fared poorly in last month's elections. Democrats are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 90.18,
-      "context_end": 94.72,
-      "answer": "national security",
-      "hint": "국가의 관련 표현 · N… S… (2단어)",
+      "context_start": 110.14,
+      "context_end": 114.66,
+      "answer": "are set",
+      "hint": "해당 음성 구간의 표현 · A… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 92.34,
-      "end": 93.28
+      "start": 113.36,
+      "end": 114.02
     },
     {
-      "sentence": "Kim's just concluded state visit to China ____ way to do it.",
+      "sentence": "federal housing agency says dorms catering to ____ could violate fair housing",
       "meaning_context": {
-        "start": 114.52,
-        "end": 156.02,
-        "text": "who headed up a company accused of smuggling blacklisted chips to Chinese projects. Emily Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit. This",
+        "start": 113.36,
+        "end": 154.48,
+        "text": "are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. Supporters say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 132.66,
-      "context_end": 136.4,
-      "answer": "was one",
-      "hint": "해당 음성 구간의 표현 · W… O… (2단어)",
+      "context_start": 130.96,
+      "context_end": 135.88,
+      "answer": "specific groups",
+      "hint": "해당 음성 구간의 표현 · S… G… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 134.96,
-      "end": 135.8
+      "start": 133.5,
+      "end": 134.46
     },
     {
-      "sentence": "Kuhn. Kim and Chinese leader Xi Jinping ____ speak publicly about North",
+      "sentence": "to unlawful discrimination on the basis of ____ it included a link",
       "meaning_context": {
-        "start": 153.92,
-        "end": 195.04,
-        "text": "honors of a state visit. This shows that both sides felt it was time to kick bilateral relations up a notch, Partially because of the international situation, particularly the intensifying rivalry between U.S. and China. NPR's Anthony Kuhn. Kim and Chinese leader Xi Jinping did not speak publicly about North Korea's nuclear ambitions, which was unsettling for U.S. allies, particularly South Korea and Japan. This is NPR News. This hour, a NASA spacecraft headed for one of Jupiter's moons will fly just 2",
+        "start": 132.08,
+        "end": 173.34,
+        "text": "says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. Supporters say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, Latinos, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 171.04,
-      "context_end": 176.08,
-      "answer": "did not",
-      "hint": "해당 음성 구간의 표현 · D… N… (2단어)",
+      "context_start": 149.62,
+      "context_end": 154.04,
+      "answer": "race and",
+      "hint": "해당 음성 구간의 표현 · R… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 173.98,
-      "end": 174.62
+      "start": 152.2,
+      "end": 153.12
     },
     {
-      "sentence": "600 miles of Mars to get a ____ that planet's gravity.",
+      "sentence": "of the Trump administration's sweeping crackdown on ____ and inclusion",
       "meaning_context": {
-        "start": 201.32,
-        "end": 242.38,
-        "text": "the interplanetary journey. The mission is called Europa Clipper, named for the moon it's heading to. It left Earth in 2004. It takes a lot of energy to send a spacecraft to an outer planet in our solar system, so So to save propellant, the probe is getting a gravity boost from Earth. Last year it flew within 600 miles of Mars to get a boost from that planet's gravity. It now heads for Jupiter, where it will arrive in 2030. Europa is an ice-covered moon with a subsurface ocean. The plan is to fly as close as 16 miles above the moon's surface. The goal is to get a better understanding of whether the conditions on Europa could allow some form of life to exist there. For",
+        "start": 156.02,
+        "end": 197.82,
+        "text": "advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, Latinos, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 219.66,
-      "context_end": 222.88,
-      "answer": "boost from",
-      "hint": "해당 음성 구간의 표현 · B… F… (2단어)",
+      "context_start": 173.84,
+      "context_end": 178.26,
+      "answer": "diversity equity",
+      "hint": "해당 음성 구간의 표현 · D… E… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 221.34,
-      "end": 221.82
+      "start": 176.5,
+      "end": 177.5
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 12.12,
-    "end": 67.1,
-    "transcript": "Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News.",
+    "start": 10.64,
+    "end": 103.62,
+    "transcript": "President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026.",
     "keywords": [
+      {
+        "label": "trump · 트럼프",
+        "terms": [
+          "trump",
+          "트럼프"
+        ]
+      },
       {
         "label": "support · 지지",
         "terms": [
@@ -158,27 +165,35 @@
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "financial · 재무",
         "terms": [
-          "government",
-          "정부"
+          "financial",
+          "finance",
+          "재무",
+          "금융"
         ]
       },
       {
-        "label": "company · 기업",
+        "label": "officer · 임원",
         "terms": [
-          "company",
-          "companies",
-          "기업",
-          "회사"
+          "officer",
+          "executive",
+          "임원",
+          "책임자"
         ]
       },
       {
-        "label": "security · 안보",
+        "label": "president · 대통령",
         "terms": [
-          "security",
-          "안보",
-          "보안"
+          "president",
+          "대통령"
+        ]
+      },
+      {
+        "label": "election · 선거",
+        "terms": [
+          "election",
+          "선거"
         ]
       }
     ],
@@ -188,51 +203,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 12.12,
-      "end": 67.1,
-      "transcript": "Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News.",
-      "keywords": [
-        {
-          "label": "support · 지지",
-          "terms": [
-            "support",
-            "지지",
-            "지원"
-          ]
-        },
-        {
-          "label": "government · 정부",
-          "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "company · 기업",
-          "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
-          ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 67.92,
-      "end": 155.24,
-      "transcript": "NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Feng has the latest. Trump wrote on social media site True Social that there is, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with the Chinese businesswoman who headed up a accused of smuggling blacklisted chips to Chinese projects. Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit.",
+      "start": 10.64,
+      "end": 103.62,
+      "transcript": "President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -242,34 +215,29 @@
           ]
         },
         {
-          "label": "china · 중국",
+          "label": "support · 지지",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
+            "support",
+            "지지",
+            "지원"
           ]
         },
         {
-          "label": "trade · 무역",
+          "label": "financial · 재무",
           "terms": [
-            "trade",
-            "무역"
+            "financial",
+            "finance",
+            "재무",
+            "금융"
           ]
         },
         {
-          "label": "nvidia · 엔비디아",
+          "label": "officer · 임원",
           "terms": [
-            "nvidia",
-            "엔비디아"
-          ]
-        },
-        {
-          "label": "relationship · 관계",
-          "terms": [
-            "relationship",
-            "affair",
-            "관계",
-            "불륜"
+            "officer",
+            "executive",
+            "임원",
+            "책임자"
           ]
         },
         {
@@ -278,15 +246,48 @@
             "president",
             "대통령"
           ]
+        },
+        {
+          "label": "election · 선거",
+          "terms": [
+            "election",
+            "선거"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 124.06,
+      "end": 223.02,
+      "transcript": "The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH News reports findings were published in the journal Cancer Immunology Research. Sandra McAllister with Mass General Brigham Cancer Institute and other researchers looked closely at immune cells in black and white women with high-risk lesions or aggressive early-stage breast cancer. They found certain immune cells in black women were aging faster, which affects inflammation and immune suppression.",
+      "keywords": [
+        {
+          "label": "trump · 트럼프",
+          "terms": [
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "investigation · 조사",
+          "terms": [
+            "investigation",
+            "investigating",
+            "조사",
+            "수사"
+          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News, I'm Lakshmi Singh. Tech companies are adding their support to a call to rapidly upgrade the nation's encryption. NPR's Jeff Brumfield reports the announcement follows a call by the U.S. government to move more quickly. Amazon, Google, Apple and Microsoft were just a few of the companies who called for the nation to upgrade its online security, quote, as soon as possible. The joint statement came after the National Security Agency urged a rapid switch to something called post-quantum cryptography. Chris Pichert is a cryptography expert at the University of Michigan. The post-quantum standards seem to have a higher security margin compared to some of the more standard cryptography that we've been using. That margin may now be necessary because AI is making discoveries at a breakneck pace in mathematics and encryption. While the government said the change should happen quickly, it emphasized there is no imminent threat to current security standards. Jeff Brumfield, NPR News. NVIDIA CEO Jensen Wong faced rigorous bipartisan grilling from senators today, this time in public. But President Trump continues to defend Wong despite concerns raised by members of his own party. NPR's Feng has the latest. Trump wrote on social media site True Social that there is, no one close to comparable to Nvidia's Jensen Huang, and he seemed to suggest any possible trade-offs in national security were worth an advantage in the race for artificial intelligence superiority, writing the US's, quote, envy of the world and that whoever wins the AI race wins, casting Huang as indispensable to that effort. But members of the Republican Party have diverged from Trump on this, and they are sharply criticizing Huang for his extramarital affair with the Chinese businesswoman who headed up a accused of smuggling blacklisted chips to Chinese projects. Fang and Pure News Washington. If North Korean leader Kim Jong-un is attempting to strengthen his negotiating hand in dealing with President Trump, some analysts tell NPR's Anthony Kuhn that Kim's just concluded state visit to China was one way to do it. Certainly it's significant that there hasn't been a state visit by a North Korean leader since Kim Jong-un's grandfather Kim Il-sung in 1982, when China was just starting to open up to the world. All of Kim Jong-un's six previous trips to China had been working visits, but this time was full honors of a state visit. This shows that both sides felt it was time to kick bilateral relations up a Partially because of the international situation, particularly the intensifying rivalry between U.S. and China. NPR's Anthony Kuhn. Kim and Chinese leader Xi Jinping did not speak publicly about North Korea's nuclear ambitions, which was unsettling for U.S. allies, particularly South Korea and Japan. This is NPR News. This hour, NASA spacecraft headed for one of Jupiter's moons will fly just 2,000 miles from Earth. Joe Palka reports the close encounter was planned to save fuel for the interplanetary journey. The mission is called Europa Clipper, named for the moon it's heading to. It left Earth in 2004. It takes a lot of energy to send a spacecraft to an outer planet in our solar system, so So to save propellant, the probe is getting a gravity boost from Earth. Last year it flew within 600 miles of Mars to get a boost from that planet's gravity. It now heads for Jupiter, where it will arrive in 2030. Europa is an ice-covered moon with a subsurface ocean. The plan is to fly as close as 16 miles above the moon's surface. The goal is to get a better understanding of whether the conditions on Europa could allow some form of life to exist there. For NPR News, I'm Joe Palka. The planet's billionaire population is growing. The Swiss Bank, UBS, is out today with a new report that finds the number of people listed as the wealthiest expanded this year more than any other time in the last five years, a 13% jump to more than 3,300. hundred. Their collective wealth amounts to a record $19.7 trillion. The report finds that the majority of these billionaires say they want to invest in moonshot projects with far-reaching implications from AI technology to the climate. It's NPR. Want to hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News Now, sponsor free through Amazon Music. Or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Rylan Barton. President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans to vote like he was on the ballot, but in the end, the candidates Trump backed fared poorly in last month's elections. are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH News reports findings were published in the journal Cancer Immunology Research. Sandra McAllister with Mass General Brigham Cancer Institute and other researchers looked closely at immune cells in black and white women with high-risk lesions or aggressive early-stage breast cancer. They found certain immune cells in black women were aging faster, which affects inflammation and immune suppression. inflammation can lead to many different types of cancers or even promote the growth of cancers. The immune suppression, we don't want to put the brakes on the immune system. We want that immune system revved up and ready to fight that cancer. McAllister believes their first-of-its-kind study could eventually lead to a blood test that would better predict women's risk for aggressive breast cancer. For NPR News, I'm Mark Hurs, in Boston. President Trump has awarded a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania. Holiday is broadly viewed as one of America's greatest jazz and swing artists of the 20th century, but she also struggled with drug addiction. The Justice Department said on its pardons website that the pardon was related to a 1947 case in the Eastern Pennsylvania District for which holiday was sentenced to one year and one day. I'm Rylan Barton this is NPR News from Washington",
     "start": 0.0,
-    "end": 304.06,
+    "end": 285.52,
     "kind": "full_broadcast"
   }
 }
