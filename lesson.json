@@ -1,5 +1,5 @@
 {
-  "title": "9pm ET, December 04 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, December 05 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,190 +10,174 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-05T02:27:03.565807+00:00",
+  "generated_at": "2026-12-06T01:41:32.254678+00:00",
   "episode": {
-    "id": "ca0f79ab-9576-42fc-b861-0e9569641c7d",
-    "title": "9pm ET, December 04 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/70de73c25711259910f53e2cd4f8db66b8e1168848fde30a0f3c888ccf3e79b5.mp3",
-    "date": "2026-12-05T02:09:44+00:00",
+    "id": "379625bd-8e00-4754-8ec2-0d9efae5261a",
+    "title": "8pm ET, December 05 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/41f0f8ef8bc4d165be87f48798337da14e11d3f0c35204de3d5c55b8eac98c4c.mp3",
+    "date": "2026-12-06T01:09:42+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/6d94f8e3-dae4-4592-bcad-0ed6d0178dcd/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=6d94f8e3-dae4-4592-bcad-0ed6d0178dcd&feed=O9WlY7a5&t=podcast&e=nx-s1-20261204-2100-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "70de73c25711259910f53e2cd4f8db66b8e1168848fde30a0f3c888ccf3e79b5"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9551f028-9eea-41ae-8f9a-36b4f0a57a13/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=9551f028-9eea-41ae-8f9a-36b4f0a57a13&feed=O9WlY7a5&t=podcast&e=nx-s1-20261205-2000-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "41f0f8ef8bc4d165be87f48798337da14e11d3f0c35204de3d5c55b8eac98c4c"
   },
   "items": [
     {
-      "sentence": "didn't want to do it, but I ____ I was right, and",
+      "sentence": "Texas in 2009, has been executed. He ____ to death by firing",
       "meaning_context": {
-        "start": 5.32,
-        "end": 45.96,
-        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. Others didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. Trump is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S.",
+        "start": 16.86,
+        "end": 57.28,
+        "text": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Hurst. Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 24.26,
-      "context_end": 27.16,
-      "answer": "did and",
-      "hint": "해당 음성 구간의 표현 · D… A… (2단어)",
+      "context_start": 33.28,
+      "context_end": 37.94,
+      "answer": "was put",
+      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.76,
-      "end": 26.24
+      "start": 36.8,
+      "end": 37.06
     },
     {
-      "sentence": "to support massive military spending increases during ____",
+      "sentence": "by a firing squad since 1945. Hassan's ____ sought to delay his",
       "meaning_context": {
-        "start": 24.26,
-        "end": 64.86,
-        "text": "Others didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. Trump is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop",
+        "start": 50.36,
+        "end": 90.56,
+        "text": "carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to journalists from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 40.78,
-      "context_end": 44.54,
-      "answer": "his speech",
-      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
+      "context_start": 66.86,
+      "context_end": 71.96,
+      "answer": "legal team",
+      "hint": "해당 음성 구간의 표현 · L… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 44.1,
-      "end": 44.54
+      "start": 70.54,
+      "end": 71.04
     },
     {
-      "sentence": "Tamara Keith reports. According to MAGA Inc.'s ____ finance report, the super",
+      "sentence": "Hassan's execution would be live streamed. That ____ later dropped.",
       "meaning_context": {
-        "start": 64.86,
-        "end": 105.44,
-        "text": "the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s latest campaign finance report, the super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans",
+        "start": 68.34,
+        "end": 110.02,
+        "text": "1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News. The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 82.04,
-      "context_end": 86.74,
-      "answer": "latest campaign",
-      "hint": "최근의 관련 표현 · L… C… (2단어)",
+      "context_start": 86.66,
+      "context_end": 90.56,
+      "answer": "plan was",
+      "hint": "해당 음성 구간의 표현 · P… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 85.02,
-      "end": 85.34
+      "start": 89.32,
+      "end": 89.84
     },
     {
-      "sentence": "fared poorly in last month's elections. Democrats ____ to have at",
+      "sentence": "she named Russia as one of the ____ responsible.",
       "meaning_context": {
-        "start": 93.18,
-        "end": 134.06,
-        "text": "emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans to vote like he was on the ballot, but in the end, the candidates Trump backed fared poorly in last month's elections. Democrats are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific",
+        "start": 93.4,
+        "end": 134.36,
+        "text": "The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, Russia is now mounting large-scale covert",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 110.14,
-      "context_end": 114.66,
-      "answer": "are set",
-      "hint": "해당 음성 구간의 표현 · A… S… (2단어)",
-      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 113.36,
-      "end": 114.02
-    },
-    {
-      "sentence": "federal housing agency says dorms catering to ____ could violate fair housing",
-      "meaning_context": {
-        "start": 113.36,
-        "end": 154.48,
-        "text": "are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. Supporters say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file",
-        "requested_padding_seconds": 20,
-        "source": "automatic_transcription"
-      },
-      "context_start": 130.96,
-      "context_end": 135.88,
-      "answer": "specific groups",
-      "hint": "해당 음성 구간의 표현 · S… G… (2단어)",
-      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 133.5,
-      "end": 134.46
-    },
-    {
-      "sentence": "to unlawful discrimination on the basis of ____ it included a link",
-      "meaning_context": {
-        "start": 132.08,
-        "end": 173.34,
-        "text": "says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. Supporters say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, Latinos, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations",
-        "requested_padding_seconds": 20,
-        "source": "automatic_transcription"
-      },
-      "context_start": 149.62,
-      "context_end": 154.04,
-      "answer": "race and",
+      "context_start": 111.92,
+      "context_end": 114.94,
+      "answer": "rogue actors",
       "hint": "해당 음성 구간의 표현 · R… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 152.2,
-      "end": 153.12
+      "start": 113.38,
+      "end": 114.12
     },
     {
-      "sentence": "of the Trump administration's sweeping crackdown on ____ and inclusion",
+      "sentence": "plotting nuclear war. She said Russia is ____ and using AI to",
       "meaning_context": {
-        "start": 156.02,
-        "end": 197.82,
-        "text": "advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, Latinos, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH",
+        "start": 126.48,
+        "end": 167.78,
+        "text": "estimates as 1.6 million casualties on the battlefield in Ukraine, Russia is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Lauren Freire, NPR News, London. Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 173.84,
-      "context_end": 178.26,
-      "answer": "diversity equity",
-      "hint": "해당 음성 구간의 표현 · D… E… (2단어)",
+      "context_start": 143.72,
+      "context_end": 149.28,
+      "answer": "using misinformation",
+      "hint": "해당 음성 구간의 표현 · U… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 176.5,
-      "end": 177.5
+      "start": 146.56,
+      "end": 147.48
+    },
+    {
+      "sentence": "in U.S. exchanges at normal hours ____ parts of the globe.",
+      "meaning_context": {
+        "start": 175.3,
+        "end": 216.16,
+        "text": "the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors. They'll now be able to trade in U.S. exchanges at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified",
+        "requested_padding_seconds": 20,
+        "source": "automatic_transcription"
+      },
+      "context_start": 193.72,
+      "context_end": 196.74,
+      "answer": "from their",
+      "hint": "해당 음성 구간의 표현 · F… T… (2단어)",
+      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
+      "start": 195.4,
+      "end": 195.86
+    },
+    {
+      "sentence": "his government pension and health benefits after ____ to sharing classified information",
+      "meaning_context": {
+        "start": 194.48,
+        "end": 235.46,
+        "text": "at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified information with relatives. Bolton served during President Trump's first term, but he later became an outspoken critic of Trump. The 78-year-old must report to prison in February. Boston is using an incident command system to prepare for steep cuts to Medicaid. Emperor Selina Simmons-Duffin reports on why health officials decided",
+        "requested_padding_seconds": 20,
+        "source": "automatic_transcription"
+      },
+      "context_start": 212.04,
+      "context_end": 216.66,
+      "answer": "pleading guilty",
+      "hint": "해당 음성 구간의 표현 · P… G… (2단어)",
+      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
+      "start": 214.54,
+      "end": 215.16
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.64,
-    "end": 103.62,
-    "transcript": "President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026.",
+    "start": 28.02,
+    "end": 92.66,
+    "transcript": "Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News.",
     "keywords": [
       {
-        "label": "trump · 트럼프",
+        "label": "court · 법원",
         "terms": [
-          "trump",
-          "트럼프"
+          "court",
+          "judge",
+          "법원",
+          "판사"
         ]
       },
       {
-        "label": "support · 지지",
+        "label": "military · 군사",
         "terms": [
-          "support",
-          "지지",
-          "지원"
+          "military",
+          "troops",
+          "군사",
+          "군대",
+          "군인"
         ]
       },
       {
-        "label": "financial · 재무",
+        "label": "killed · 사망",
         "terms": [
-          "financial",
-          "finance",
-          "재무",
-          "금융"
-        ]
-      },
-      {
-        "label": "officer · 임원",
-        "terms": [
-          "officer",
-          "executive",
-          "임원",
-          "책임자"
-        ]
-      },
-      {
-        "label": "president · 대통령",
-        "terms": [
-          "president",
-          "대통령"
-        ]
-      },
-      {
-        "label": "election · 선거",
-        "terms": [
-          "election",
-          "선거"
+          "killed",
+          "dead",
+          "death",
+          "deaths",
+          "사망",
+          "숨졌",
+          "사살"
         ]
       }
     ],
@@ -203,55 +187,39 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.64,
-      "end": 103.62,
-      "transcript": "President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026.",
+      "start": 28.02,
+      "end": 92.66,
+      "transcript": "Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "court · 법원",
           "terms": [
-            "trump",
-            "트럼프"
+            "court",
+            "judge",
+            "법원",
+            "판사"
           ]
         },
         {
-          "label": "support · 지지",
+          "label": "military · 군사",
           "terms": [
-            "support",
-            "지지",
-            "지원"
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         },
         {
-          "label": "financial · 재무",
+          "label": "killed · 사망",
           "terms": [
-            "financial",
-            "finance",
-            "재무",
-            "금융"
-          ]
-        },
-        {
-          "label": "officer · 임원",
-          "terms": [
-            "officer",
-            "executive",
-            "임원",
-            "책임자"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
-          "label": "election · 선거",
-          "terms": [
-            "election",
-            "선거"
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
           ]
         }
       ],
@@ -260,24 +228,49 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 124.06,
-      "end": 223.02,
-      "transcript": "The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH News reports findings were published in the journal Cancer Immunology Research. Sandra McAllister with Mass General Brigham Cancer Institute and other researchers looked closely at immune cells in black and white women with high-risk lesions or aggressive early-stage breast cancer. They found certain immune cells in black women were aging faster, which affects inflammation and immune suppression.",
+      "start": 93.4,
+      "end": 192.52,
+      "transcript": "The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Freire, NPR News, Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am on the east coast, closing bell at 4pm. Bells will still ring at those times, but they'll be mostly symbolic now. Exchanges like the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "russia · 러시아",
           "terms": [
-            "trump",
-            "트럼프"
+            "russia",
+            "russian",
+            "러시아"
           ]
         },
         {
-          "label": "investigation · 조사",
+          "label": "nuclear · 핵",
           "terms": [
-            "investigation",
-            "investigating",
-            "조사",
-            "수사"
+            "nuclear",
+            "arms",
+            "핵",
+            "군축",
+            "군비"
+          ]
+        },
+        {
+          "label": "trade · 무역",
+          "terms": [
+            "trade",
+            "무역"
+          ]
+        },
+        {
+          "label": "ukraine · 우크라이나",
+          "terms": [
+            "ukraine",
+            "우크라이나"
+          ]
+        },
+        {
+          "label": "attack · 공격",
+          "terms": [
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
           ]
         }
       ],
@@ -285,9 +278,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Rylan Barton. President Trump defended his own brand of peace through strength during a speech to the national security leaders at the Ronald Reagan Presidential Library in California today. It comes weeks after midterm elections that were seen as a rebuke of his war in Iran. didn't want to do it, but I did, and I was right, and I am so happy I made that decision. And so are most of you. And when they understand it, so is most of the country. is trying to pressure fellow Republicans to support massive military spending increases during his speech. Trump also said U.S. ambassador to the United Nations, Michael Walts, may be moving into another position without naming a job. Walts began Trump's second term as national security adviser. President Trump is renaming a national forest in California after actor John Wayne. He signed an executive order days after a Southern California county voted to drop the late movie star's name from its airport over his past racist comments. San Bernardino National Forest east of L.A. becomes the John Wayne National Forest under the order. President Trump's campaign super PAC spent hundreds of millions of dollars on the midterms and has very little to show for it, and Paris Tamara Keith reports. According to MAGA Inc.'s campaign finance report, super PAC had just under $4 million cash on hand as of late last month, meaning it pretty much emptied the tank heading into the midterms. The post-election report shows the Trump-aligned super PAC spent more than $470 million in 2026. Trump had asked Republicans to vote like he was on the ballot, but in the end, the candidates Trump backed fared poorly in last month's elections. are set to have at least 260 members and a sizable majority in the House of Representatives and gained nine seats in the U.S. Senate. Tamara Keith, NPR News. The Trump administration says it's investigating 28 colleges and universities over their housing programs. NPR's Jennifer Ludden reports the federal housing agency says dorms catering to specific groups could violate fair housing laws. Many colleges allow students who share an identity or language to live together. say it creates community and can boost academic success. But earlier this year, HUD issued guidance that said such housing could amount to unlawful discrimination on the basis of race, and it included a link to file complaints. A conservative advocacy group did file a complaint against the University of Minnesota, which now plans to shut down five residential communities, countries, including ones for black women, black men, and Hmong students. The university calls it a restructuring citing budget cuts. HUD's new investigations are part of the Trump administration's sweeping crackdown on diversity, equity, and inclusion initiatives. Jennifer Lutton, NPR News, Washington. A drop in AI stocks today wiped out Wall Street's gains for the week. This is NPR. Researchers are starting to understand why black women face a high risk of developing aggressive breast cancer more than 10 years earlier than white women, Mark Hersz with GBH News reports findings were published in the journal Cancer Immunology Research. Sandra McAllister with Mass General Brigham Cancer Institute and other researchers looked closely at immune cells in black and white women with high-risk lesions or aggressive early-stage breast cancer. They found certain immune cells in black women were aging faster, which affects inflammation and immune suppression. inflammation can lead to many different types of cancers or even promote the growth of cancers. The immune suppression, we don't want to put the brakes on the immune system. We want that immune system revved up and ready to fight that cancer. McAllister believes their first-of-its-kind study could eventually lead to a blood test that would better predict women's risk for aggressive breast cancer. For NPR News, I'm Mark Hurs, in Boston. President Trump has awarded a posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction in Pennsylvania. Holiday is broadly viewed as one of America's greatest jazz and swing artists of the 20th century, but she also struggled with drug addiction. The Justice Department said on its pardons website that the pardon was related to a 1947 case in the Eastern Pennsylvania District for which holiday was sentenced to one year and one day. I'm Rylan Barton this is NPR News from Washington",
+    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Hurst. Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News. The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Freire, NPR News, Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am on the east coast, closing bell at 4pm. Bells will still ring at those times, but they'll be mostly symbolic now. Exchanges like the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors. They'll now be able to trade in U.S. exchanges at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified information with relatives. served during President Trump's first term, but he later became an outspoken critic of Trump. The 78-year-old must report to prison in February. Boston is using an incident command system to prepare for steep cuts to Medicaid. Selina Simmons-Duffin reports on why health officials decided to take this unusual step. On January 1st, many Medicaid beneficiaries will have to prove that they're working or volunteering for 80 hours a month or that they're exempt from the new rules. Otherwise, they could lose their coverage. This is a huge change when it comes to Medicaid. Public Health Commissioner Benola Ojikutu in Boston was worried about residents being confused and losing coverage. We said, you know what, given the number of people who are at risk of losing benefits, let's work together to hopefully promote health and well-being even in light of these federal changes. she set up an incident command system in Boston. It's an emergency management tool usually used for disasters like wildfires or for large events. Selena Simmons-Duffin, NPR News. Around 150 Corgis and their human owners enjoyed a stroll through some of London's parks today wearing sweaters paying their annual Christmas homage to the late Queen Elizabeth. It's the ninth annual Christmas Jumper Corky Parade. You're listening to NPR News.",
     "start": 0.0,
-    "end": 285.52,
+    "end": 302.22,
     "kind": "full_broadcast"
   }
 }
