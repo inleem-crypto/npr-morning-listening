@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, December 05 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, December 06 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,152 +10,181 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-06T01:41:32.254678+00:00",
+  "generated_at": "2026-12-07T01:53:11.983300+00:00",
   "episode": {
-    "id": "379625bd-8e00-4754-8ec2-0d9efae5261a",
-    "title": "8pm ET, December 05 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/41f0f8ef8bc4d165be87f48798337da14e11d3f0c35204de3d5c55b8eac98c4c.mp3",
-    "date": "2026-12-06T01:09:42+00:00",
+    "id": "99495e91-66f6-4e4a-9aab-90887da9dc05",
+    "title": "8pm ET, December 06 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/0672cd6a11a4303deba36de37e825c541e9d296684e979bfe0c16d98f0c872f2.mp3",
+    "date": "2026-12-07T01:09:46+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9551f028-9eea-41ae-8f9a-36b4f0a57a13/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=9551f028-9eea-41ae-8f9a-36b4f0a57a13&feed=O9WlY7a5&t=podcast&e=nx-s1-20261205-2000-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "41f0f8ef8bc4d165be87f48798337da14e11d3f0c35204de3d5c55b8eac98c4c"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2f877ff4-8af7-47a6-8ae6-73a409d78e2b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2f877ff4-8af7-47a6-8ae6-73a409d78e2b&feed=O9WlY7a5&t=podcast&e=nx-s1-20261206-2000-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "0672cd6a11a4303deba36de37e825c541e9d296684e979bfe0c16d98f0c872f2"
   },
   "items": [
     {
-      "sentence": "Texas in 2009, has been executed. He ____ to death by firing",
+      "sentence": "Israel's parliament is expected to hold a ____ in the coming days.",
       "meaning_context": {
-        "start": 16.86,
-        "end": 57.28,
-        "text": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Hurst. Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to",
+        "start": 38.08,
+        "end": 79.26,
+        "text": "an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 33.28,
-      "context_end": 37.94,
-      "answer": "was put",
-      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
+      "context_start": 55.86,
+      "context_end": 60.04,
+      "answer": "confidence vote",
+      "hint": "투표 관련 표현 · C… V… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 36.8,
-      "end": 37.06
+      "start": 58.12,
+      "end": 59.0
     },
     {
-      "sentence": "by a firing squad since 1945. Hassan's ____ sought to delay his",
+      "sentence": "and the Trump administration makes him the ____ for this job.",
       "meaning_context": {
-        "start": 50.36,
-        "end": 90.56,
-        "text": "carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to journalists from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped.",
+        "start": 71.8,
+        "end": 112.84,
+        "text": "picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, Walt says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 66.86,
-      "context_end": 71.96,
-      "answer": "legal team",
-      "hint": "해당 음성 구간의 표현 · L… T… (2단어)",
+      "context_start": 90.02,
+      "context_end": 93.6,
+      "answer": "right person",
+      "hint": "해당 음성 구간의 표현 · R… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 70.54,
-      "end": 71.04
+      "start": 91.98,
+      "end": 92.66
     },
     {
-      "sentence": "Hassan's execution would be live streamed. That ____ later dropped.",
+      "sentence": "adding a journalist to a signal group ____ top administration officials",
       "meaning_context": {
-        "start": 68.34,
-        "end": 110.02,
-        "text": "1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News. The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from",
+        "start": 95.22,
+        "end": 136.42,
+        "text": "arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. military says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 86.66,
-      "context_end": 90.56,
-      "answer": "plan was",
-      "hint": "해당 음성 구간의 표현 · P… W… (2단어)",
+      "context_start": 113.78,
+      "context_end": 117.66,
+      "answer": "chat where",
+      "hint": "해당 음성 구간의 표현 · C… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 89.32,
-      "end": 89.84
+      "start": 115.88,
+      "end": 116.38
     },
     {
-      "sentence": "she named Russia as one of the ____ responsible.",
+      "sentence": "and closing bell. Those will be the ____ hours.",
       "meaning_context": {
-        "start": 93.4,
-        "end": 134.36,
-        "text": "The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, Russia is now mounting large-scale covert",
+        "start": 133.24,
+        "end": 174.78,
+        "text": "emergency ejection and was rescued. A big change is coming to stock markets next hour. Trading will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, virtually around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 111.92,
-      "context_end": 114.94,
-      "answer": "rogue actors",
-      "hint": "해당 음성 구간의 표현 · R… A… (2단어)",
+      "context_start": 150.62,
+      "context_end": 154.84,
+      "answer": "regular trading",
+      "hint": "해당 음성 구간의 표현 · R… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 113.38,
-      "end": 114.12
+      "start": 153.52,
+      "end": 154.4
     },
     {
-      "sentence": "plotting nuclear war. She said Russia is ____ and using AI to",
+      "sentence": "Wall Street companies don't plan to be ____ such a long period,",
       "meaning_context": {
-        "start": 126.48,
-        "end": 167.78,
-        "text": "estimates as 1.6 million casualties on the battlefield in Ukraine, Russia is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Lauren Freire, NPR News, London. Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am",
+        "start": 151.26,
+        "end": 192.4,
+        "text": "closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, virtually around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 143.72,
-      "context_end": 149.28,
-      "answer": "using misinformation",
-      "hint": "해당 음성 구간의 표현 · U… M… (2단어)",
+      "context_start": 169.72,
+      "context_end": 173.42,
+      "answer": "staffed for",
+      "hint": "해당 음성 구간의 표현 · S… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 146.56,
-      "end": 147.48
+      "start": 171.58,
+      "end": 172.32
     },
     {
-      "sentence": "in U.S. exchanges at normal hours ____ parts of the globe.",
+      "sentence": "pope from member station KOSU in Oklahoma ____ winds, heavy rain, and",
       "meaning_context": {
-        "start": 175.3,
-        "end": 216.16,
-        "text": "the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors. They'll now be able to trade in U.S. exchanges at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified",
+        "start": 172.96,
+        "end": 214.24,
+        "text": "period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 193.72,
-      "context_end": 196.74,
-      "answer": "from their",
-      "hint": "해당 음성 구간의 표현 · F… T… (2단어)",
+      "context_start": 190.5,
+      "context_end": 195.54,
+      "answer": "reports strong",
+      "hint": "해당 음성 구간의 표현 · R… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 195.4,
-      "end": 195.86
+      "start": 192.98,
+      "end": 194.02
     },
     {
-      "sentence": "his government pension and health benefits after ____ to sharing classified information",
+      "sentence": "Sarah Huckabee Sanders declared a state of ____ heavy",
       "meaning_context": {
-        "start": 194.48,
-        "end": 235.46,
-        "text": "at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified information with relatives. Bolton served during President Trump's first term, but he later became an outspoken critic of Trump. The 78-year-old must report to prison in February. Boston is using an incident command system to prepare for steep cuts to Medicaid. Emperor Selina Simmons-Duffin reports on why health officials decided",
+        "start": 191.54,
+        "end": 232.9,
+        "text": "KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in the city of Siloam Springs, which is on the state's northwestern border. Hail blanketed parts of central Oklahoma, with some residents seeing tennis ball-sized hail. Weather investigators are still assessing damage in the state. The storm system is moving to the northeast, covering much of the Midwest and southeast. For NPR News, I'm Anna Pope",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 212.04,
-      "context_end": 216.66,
-      "answer": "pleading guilty",
-      "hint": "해당 음성 구간의 표현 · P… G… (2단어)",
+      "context_start": 209.52,
+      "context_end": 213.12,
+      "answer": "emergency following",
+      "hint": "해당 음성 구간의 표현 · E… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 214.54,
-      "end": 215.16
+      "start": 211.7,
+      "end": 212.8
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 28.02,
-    "end": 92.66,
-    "transcript": "Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News.",
+    "start": 11.24,
+    "end": 78.22,
+    "transcript": "Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1.",
     "keywords": [
       {
-        "label": "court · 법원",
+        "label": "trump · 트럼프",
         "terms": [
-          "court",
-          "judge",
-          "법원",
-          "판사"
+          "trump",
+          "트럼프"
+        ]
+      },
+      {
+        "label": "support · 지지",
+        "terms": [
+          "support",
+          "지지",
+          "지원"
+        ]
+      },
+      {
+        "label": "confidence · 신뢰",
+        "terms": [
+          "confidence",
+          "trust",
+          "신뢰",
+          "믿음"
+        ]
+      },
+      {
+        "label": "president · 대통령",
+        "terms": [
+          "president",
+          "대통령"
+        ]
+      },
+      {
+        "label": "government · 정부",
+        "terms": [
+          "government",
+          "정부"
         ]
       },
       {
@@ -167,18 +196,6 @@
           "군대",
           "군인"
         ]
-      },
-      {
-        "label": "killed · 사망",
-        "terms": [
-          "killed",
-          "dead",
-          "death",
-          "deaths",
-          "사망",
-          "숨졌",
-          "사살"
-        ]
       }
     ],
     "boundary": "reporter_handoff_estimate"
@@ -187,17 +204,87 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 28.02,
-      "end": 92.66,
-      "transcript": "Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News.",
+      "start": 11.24,
+      "end": 78.22,
+      "transcript": "Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1.",
       "keywords": [
         {
-          "label": "court · 법원",
+          "label": "trump · 트럼프",
           "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "support · 지지",
+          "terms": [
+            "support",
+            "지지",
+            "지원"
+          ]
+        },
+        {
+          "label": "confidence · 신뢰",
+          "terms": [
+            "confidence",
+            "trust",
+            "신뢰",
+            "믿음"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        },
+        {
+          "label": "government · 정부",
+          "terms": [
+            "government",
+            "정부"
+          ]
+        },
+        {
+          "label": "military · 군사",
+          "terms": [
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 78.64,
+      "end": 175.48,
+      "transcript": "He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is coming to stock markets next hour. will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start.",
+      "keywords": [
+        {
+          "label": "trump · 트럼프",
+          "terms": [
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "trade · 무역",
+          "terms": [
+            "trade",
+            "무역"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
           ]
         },
         {
@@ -211,66 +298,20 @@
           ]
         },
         {
-          "label": "killed · 사망",
+          "label": "company · 기업",
           "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 93.4,
-      "end": 192.52,
-      "transcript": "The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Freire, NPR News, Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am on the east coast, closing bell at 4pm. Bells will still ring at those times, but they'll be mostly symbolic now. Exchanges like the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors.",
-      "keywords": [
-        {
-          "label": "russia · 러시아",
-          "terms": [
-            "russia",
-            "russian",
-            "러시아"
+            "company",
+            "companies",
+            "기업",
+            "회사"
           ]
         },
         {
-          "label": "nuclear · 핵",
+          "label": "security · 안보",
           "terms": [
-            "nuclear",
-            "arms",
-            "핵",
-            "군축",
-            "군비"
-          ]
-        },
-        {
-          "label": "trade · 무역",
-          "terms": [
-            "trade",
-            "무역"
-          ]
-        },
-        {
-          "label": "ukraine · 우크라이나",
-          "terms": [
-            "ukraine",
-            "우크라이나"
-          ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
+            "security",
+            "안보",
+            "보안"
           ]
         }
       ],
@@ -278,9 +319,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Hurst. Nidal Hassan, the former Army psychiatrist who killed 13 people at the Fort Hood Army Base in Texas in 2009, has been executed. He was put to death by firing squad earlier today, as NPR's Brian Mann reports. Hassan, then an Army major, murdered 13 people during a shooting rampage at Fort Hood that also left 32 people wounded. His execution was carried out by a 14-person firing squad. Hassan didn't speak. His head was covered with a black hood and then the order to fire was given. That's according to from Reuters and Fox News who served as witnesses. This was the first execution by the U.S. military since 1961 and the first by a firing squad since 1945. Hassan's legal team sought to delay his execution but the U.S. Supreme Court declined to intervene. In a post on ex-Saturday U.S. Defense Secretary Pete Hegseth described Hassan as a dead Islamist and added the word justice. Hegseth sparked controversy in October when he said Hassan's execution would be live streamed. That plan was later dropped. Brian Mann, NPR News. The head of Britain's overseas spy agency is accusing Russia of sabotage, assassinations, and cyber attacks in Europe. And here's Lauren Frayer-Hesmore. Blaise Metrowellie told an audience in Doha that the world should prepare for broad, complex cyber disruption from artificial intelligence. And she named Russia as one of the rogue actors responsible. By sowing fear and division, Russia hopes to weaken our collective resolve and make us doubt our ability to defend ourselves. Don't let it. The MI6 chief said after suffering what she estimates as 1.6 million casualties on the battlefield in Ukraine, is now mounting large-scale covert interference in Europe. Metra Welly decried as fake, a phone transcript published this week by Russian media, purportedly revealing British and French leaders plotting nuclear war. She said Russia is using misinformation and using AI to scale it up. Freire, NPR News, Starting tomorrow night, multiple stock exchanges on the New York Stock Exchange will trade 23 hours a weekday. And here's Stephen Vissaja-Hesmore. This is a big shift in the rhythm of Wall Street. The opening bells for the start of trading traditionally rang at 9.30am on the east coast, closing bell at 4pm. Bells will still ring at those times, but they'll be mostly symbolic now. Exchanges like the Nasdaq are moving not to 24.7 but to 23.5. There will be an evening break from 8-9. And the markets will still be closed on the weekends. They're making the change in part because non-traditional markets like crypto allow trading around the clock. This will also be a benefit for overseas investors. They'll now be able to trade in U.S. exchanges at normal hours from their parts of the globe. Stephen Besaha, NPR News. You're listening to NPR News from Washington. Former national security advisor John Bolton has been sentenced to six months in prison, a more than two million dollar fine and forfeiture of his government pension and health benefits after pleading guilty to sharing classified information with relatives. served during President Trump's first term, but he later became an outspoken critic of Trump. The 78-year-old must report to prison in February. Boston is using an incident command system to prepare for steep cuts to Medicaid. Selina Simmons-Duffin reports on why health officials decided to take this unusual step. On January 1st, many Medicaid beneficiaries will have to prove that they're working or volunteering for 80 hours a month or that they're exempt from the new rules. Otherwise, they could lose their coverage. This is a huge change when it comes to Medicaid. Public Health Commissioner Benola Ojikutu in Boston was worried about residents being confused and losing coverage. We said, you know what, given the number of people who are at risk of losing benefits, let's work together to hopefully promote health and well-being even in light of these federal changes. she set up an incident command system in Boston. It's an emergency management tool usually used for disasters like wildfires or for large events. Selena Simmons-Duffin, NPR News. Around 150 Corgis and their human owners enjoyed a stroll through some of London's parks today wearing sweaters paying their annual Christmas homage to the late Queen Elizabeth. It's the ninth annual Christmas Jumper Corky Parade. You're listening to NPR News.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Amy Held. Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is coming to stock markets next hour. will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in the city of Siloam Springs, which is on the state's northwestern border. blanketed parts of central Oklahoma, with some residents seeing tennis ball-sized hail. investigators are still assessing damage in the state. The storm system is moving to the northeast, covering much of the Midwest and southeast. For NPR News, I'm Anna Pope in Loyal, As Europe's power balance swings right, presidential hopeful Marine Le Pen met Italian Prime Minister Georgia Maloney in Rome today, both members of the far-right. Le Pen said if she is elected president, France and Italy should team up to give a new direction to Europe. Jennifer Hudson serenaded the Pope and thousands of people at the Vatican this weekend. At an annual event where people experiencing poverty and hardship are invited, said said she chose to sing respect for the women in the audience whose work goes unseen. That didn't stop Pope Leo, a professed music lover from lip-syncing, to Jennifer Hudson. He said he was happy to welcome a fellow Chicagoan to the Vatican. You're listening to NPR News.",
     "start": 0.0,
-    "end": 302.22,
+    "end": 285.3,
     "kind": "full_broadcast"
   }
 }
