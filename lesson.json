@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, December 06 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "1am ET, December 08 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,127 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-07T01:53:11.983300+00:00",
+  "generated_at": "2026-12-08T06:47:31.874986+00:00",
   "episode": {
-    "id": "99495e91-66f6-4e4a-9aab-90887da9dc05",
-    "title": "8pm ET, December 06 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/0672cd6a11a4303deba36de37e825c541e9d296684e979bfe0c16d98f0c872f2.mp3",
-    "date": "2026-12-07T01:09:46+00:00",
+    "id": "946e8fae-967e-48d4-bc27-09400d2199e1",
+    "title": "1am ET, December 08 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/0955e5e4840b90a328a03cb469e5c5de99a4e84476c09c4c857f6358e74b9080.mp3",
+    "date": "2026-12-08T06:09:42+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/2f877ff4-8af7-47a6-8ae6-73a409d78e2b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=2f877ff4-8af7-47a6-8ae6-73a409d78e2b&feed=O9WlY7a5&t=podcast&e=nx-s1-20261206-2000-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "0672cd6a11a4303deba36de37e825c541e9d296684e979bfe0c16d98f0c872f2"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/548858bc-70e1-4e9c-b8dd-23326d61e699/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=548858bc-70e1-4e9c-b8dd-23326d61e699&feed=O9WlY7a5&t=podcast&e=nx-s1-20261208-0100-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "0955e5e4840b90a328a03cb469e5c5de99a4e84476c09c4c857f6358e74b9080"
   },
   "items": [
     {
-      "sentence": "Israel's parliament is expected to hold a ____ in the coming days.",
+      "sentence": "place where we are. Trump spoke to ____ he was attending the",
       "meaning_context": {
-        "start": 38.08,
-        "end": 79.26,
-        "text": "an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also",
+        "start": 5.96,
+        "end": 46.98,
+        "text": "hour. Live from NPR News, I'm Giles Snyder. With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s Capital One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, a Senate working on",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 55.86,
-      "context_end": 60.04,
-      "answer": "confidence vote",
-      "hint": "투표 관련 표현 · C… V… (2단어)",
+      "context_start": 24.34,
+      "context_end": 27.82,
+      "answer": "reporters while",
+      "hint": "해당 음성 구간의 표현 · R… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 58.12,
-      "end": 59.0
+      "start": 26.08,
+      "end": 26.82
     },
     {
-      "sentence": "and the Trump administration makes him the ____ for this job.",
+      "sentence": "near Washington D.C. that killed 67 ____ two years ago.",
       "meaning_context": {
-        "start": 71.8,
-        "end": 112.84,
-        "text": "picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, Walt says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after",
+        "start": 37.98,
+        "end": 79.22,
+        "text": "government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, a Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. Democrats will have a solid majority",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 90.02,
-      "context_end": 93.6,
-      "answer": "right person",
-      "hint": "해당 음성 구간의 표현 · R… P… (2단어)",
+      "context_start": 55.68,
+      "context_end": 59.9,
+      "answer": "people nearly",
+      "hint": "해당 음성 구간의 표현 · P… N… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 91.98,
-      "end": 92.66
+      "start": 58.16,
+      "end": 58.96
     },
     {
-      "sentence": "adding a journalist to a signal group ____ top administration officials",
+      "sentence": "says Democrats will focus on what he ____ payment bills, like reversing",
       "meaning_context": {
-        "start": 95.22,
-        "end": 136.42,
-        "text": "arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. military says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is",
+        "start": 66.46,
+        "end": 107.58,
+        "text": "Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. Democrats will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. Early on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 113.78,
-      "context_end": 117.66,
-      "answer": "chat where",
-      "hint": "해당 음성 구간의 표현 · C… W… (2단어)",
+      "context_start": 84.88,
+      "context_end": 89.16,
+      "answer": "calls down",
+      "hint": "해당 음성 구간의 표현 · C… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 115.88,
-      "end": 116.38
+      "start": 86.78,
+      "end": 87.42
     },
     {
-      "sentence": "and closing bell. Those will be the ____ hours.",
+      "sentence": "side and who isn't. Schumer says that'll ____ to rewrite the tax",
       "meaning_context": {
-        "start": 133.24,
-        "end": 174.78,
-        "text": "emergency ejection and was rescued. A big change is coming to stock markets next hour. Trading will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, virtually around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not",
+        "start": 100.2,
+        "end": 141.8,
+        "text": "coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we We don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. Schumer says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington. Ukraine's President Volodymyr Zelensky in London, where he's been meeting with British Prime Minister Andy Burnham and Prince William. and as NPR's Fatima al-Qasab reports from London, Zelensky says Russia is targeting",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 150.62,
-      "context_end": 154.84,
-      "answer": "regular trading",
-      "hint": "해당 음성 구간의 표현 · R… T… (2단어)",
+      "context_start": 118.18,
+      "context_end": 122.3,
+      "answer": "include attempts",
+      "hint": "해당 음성 구간의 표현 · I… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 153.52,
-      "end": 154.4
+      "start": 120.66,
+      "end": 121.32
     },
     {
-      "sentence": "Wall Street companies don't plan to be ____ such a long period,",
+      "sentence": "Ukraine starting next month. Burnham said Ukraine ____ a remarkable job in",
       "meaning_context": {
-        "start": 151.26,
-        "end": 192.4,
-        "text": "closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, virtually around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU",
+        "start": 142.34,
+        "end": 183.22,
+        "text": "institutions. Speaking to lawmakers in London, President Zelensky warned that Russia was plotting more hybrid attacks against Britain. At 10 Downing Street, Prime Minister Andy Burnham welcomed Zelensky and announced Britain will provide more long-range missiles to Ukraine starting next month. Burnham said Ukraine was doing a remarkable job in its war against Russia. The resilience and the courage of the Ukrainian people inspires people in the United Kingdom and we want them to know that and we want them to stay strong. Burnham told Zelensky the UK would support Ukraine all the way from the front line to the negotiating table. Fatima Al-Qasab, NPR",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 169.72,
-      "context_end": 173.42,
-      "answer": "staffed for",
-      "hint": "해당 음성 구간의 표현 · S… F… (2단어)",
+      "context_start": 159.36,
+      "context_end": 164.6,
+      "answer": "was doing",
+      "hint": "해당 음성 구간의 표현 · W… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 171.58,
-      "end": 172.32
+      "start": 162.74,
+      "end": 163.12
     },
     {
-      "sentence": "pope from member station KOSU in Oklahoma ____ winds, heavy rain, and",
+      "sentence": "film La Bola Negra is also up ____ awards.",
       "meaning_context": {
-        "start": 172.96,
-        "end": 214.24,
-        "text": "period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in",
+        "start": 212.94,
+        "end": 252.7,
+        "text": "film nominations for Golden Globes this year, M.P.I.R.'s Mendeley Del Barco reports on the contenders announced Monday. Christopher Nolan's adaptation of Homer's 3,000-year-old poem has nine Golden Globe nominations. No one could stand between me and Homer. The Spanish film La Bola Negra is also up for multiple awards. It's the guitar number, the me? Also in the best drama category, Fjord, Club Kid, Possible Love, and All of a Sudden. Contending for a best comedy is Olivia Wilde's The Invite, about a married couple tempted by their upstairs neighbors. You, you, her,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 190.5,
-      "context_end": 195.54,
-      "answer": "reports strong",
-      "hint": "해당 음성 구간의 표현 · R… S… (2단어)",
+      "context_start": 231.3,
+      "context_end": 234.58,
+      "answer": "for multiple",
+      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 192.98,
-      "end": 194.02
-    },
-    {
-      "sentence": "Sarah Huckabee Sanders declared a state of ____ heavy",
-      "meaning_context": {
-        "start": 191.54,
-        "end": 232.9,
-        "text": "KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in the city of Siloam Springs, which is on the state's northwestern border. Hail blanketed parts of central Oklahoma, with some residents seeing tennis ball-sized hail. Weather investigators are still assessing damage in the state. The storm system is moving to the northeast, covering much of the Midwest and southeast. For NPR News, I'm Anna Pope",
-        "requested_padding_seconds": 20,
-        "source": "automatic_transcription"
-      },
-      "context_start": 209.52,
-      "context_end": 213.12,
-      "answer": "emergency following",
-      "hint": "해당 음성 구간의 표현 · E… F… (2단어)",
-      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 211.7,
-      "end": 212.8
+      "start": 233.26,
+      "end": 233.82
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.24,
-    "end": 78.22,
-    "transcript": "Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1.",
+    "start": 10.76,
+    "end": 77.0,
+    "transcript": "With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,20 +140,10 @@
         ]
       },
       {
-        "label": "support · 지지",
+        "label": "ukraine · 우크라이나",
         "terms": [
-          "support",
-          "지지",
-          "지원"
-        ]
-      },
-      {
-        "label": "confidence · 신뢰",
-        "terms": [
-          "confidence",
-          "trust",
-          "신뢰",
-          "믿음"
+          "ukraine",
+          "우크라이나"
         ]
       },
       {
@@ -188,13 +161,27 @@
         ]
       },
       {
-        "label": "military · 군사",
+        "label": "agreement · 합의",
         "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
+          "agreement",
+          "deal",
+          "deals",
+          "합의",
+          "협정",
+          "거래",
+          "계약"
+        ]
+      },
+      {
+        "label": "killed · 사망",
+        "terms": [
+          "killed",
+          "dead",
+          "death",
+          "deaths",
+          "사망",
+          "숨졌",
+          "사살"
         ]
       }
     ],
@@ -204,9 +191,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.24,
-      "end": 78.22,
-      "transcript": "Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1.",
+      "start": 10.76,
+      "end": 77.0,
+      "transcript": "With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -216,20 +203,10 @@
           ]
         },
         {
-          "label": "support · 지지",
+          "label": "ukraine · 우크라이나",
           "terms": [
-            "support",
-            "지지",
-            "지원"
-          ]
-        },
-        {
-          "label": "confidence · 신뢰",
-          "terms": [
-            "confidence",
-            "trust",
-            "신뢰",
-            "믿음"
+            "ukraine",
+            "우크라이나"
           ]
         },
         {
@@ -247,13 +224,27 @@
           ]
         },
         {
-          "label": "military · 군사",
+          "label": "agreement · 합의",
           "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "agreement",
+            "deal",
+            "deals",
+            "합의",
+            "협정",
+            "거래",
+            "계약"
+          ]
+        },
+        {
+          "label": "killed · 사망",
+          "terms": [
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
           ]
         }
       ],
@@ -262,9 +253,9 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 78.64,
-      "end": 175.48,
-      "transcript": "He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is coming to stock markets next hour. will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start.",
+      "start": 78.02,
+      "end": 128.96,
+      "transcript": "will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -274,44 +265,11 @@
           ]
         },
         {
-          "label": "trade · 무역",
+          "label": "health · 건강",
           "terms": [
-            "trade",
-            "무역"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
-          ]
-        },
-        {
-          "label": "company · 기업",
-          "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
-          ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
+            "health",
+            "건강",
+            "보건"
           ]
         }
       ],
@@ -319,9 +277,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Amy Held. Israel looks set for a leadership change. leader Gadi Isincote announced he has enough support to form a governing coalition. This paves the way for him to become the next prime minister. Itai Stern reports from Tel Aviv. In a video statement, Isincote said it was a time of emergency, suggesting Prime Minister Benjamin Netanyahu was pushing for a military strike on Iran to stay in power. Eisenhower says he is forming what he calls an emergency government, a narrow minority coalition made up of Jewish opposition parties. He hopes to bring in an ultra-autodox party and others. The Netanyahu's Likud party condemned Eisenhower, accusing him of forming a government with quote supporters of terrorism. Israel's parliament is expected to hold a confidence vote in the coming days. If the vote passes, Isincott will replace Netanyahu and become Israel's 15th prime minister. For NPR News, I'm Entai Stern in Tel Aviv. Mike Waltz, whom President Trump picked to reshape the U.N. as U.S. ambassador, is set to take over as White House press secretary January 1. He's also a former member of Congress and Greenberry soldier. NPR's Alaina Moore reports. In an interview with Fox News Sunday, says his experience across the military, Capitol Hill, and the Trump administration makes him the right person for this job. The president figured if I can arm wrestle with the Cubans and the North Koreans, the Iranians, and take on terrorists in combat, then maybe I can handle the media in the press briefing room. Walt initially left Congress in 2024 for to serve as Trump's national security advisor. He left that post in May of last year, weeks after admitting to accidentally adding a journalist to a signal group chat where top administration officials were discussing plans for a U.S. military strike in Yemen. Alina Moore, NPR News, the White House. The U.S. says the F-16 fighter jet that went down near the Strait of Hormuz Friday was incorrectly targeted by another U.S. aircraft. The pilot conducted an emergency ejection and was rescued. A big change is coming to stock markets next hour. will be open 23.5 or 23 hours a day, five days a week, Rafael Nam reports. The main trading window from 9.30 a.m. Eastern to 4 p.m. will remain the same with an opening and closing bell. Those will be the regular trading hours. But you will now also be able to trade stocks outside that window in what's called the off-market hours, around the clock for five days a week. Big exchanges like NASDAQ are promoting the change, but many of the top Wall Street companies don't plan to be staffed for such a long period, at least not at the start. It's expensive to do that, and not many traders really want to be tracking the markets all day, and then all night. Rafal Namm, NPR News. It's NPR. Severe weather is sweeping the southeast, and a pope from member station KOSU in Oklahoma reports strong winds, heavy rain, and tornadoes have hit several states. Residents across much of the southern U.S. saw severe storm damage Saturday night into Sunday morning. The National Weather Service shows reported tornadoes in Oklahoma, Arkansas, and Texas. Arkansas Governor Sarah Huckabee Sanders declared a state of emergency following heavy tornado damage in the city of Siloam Springs, which is on the state's northwestern border. blanketed parts of central Oklahoma, with some residents seeing tennis ball-sized hail. investigators are still assessing damage in the state. The storm system is moving to the northeast, covering much of the Midwest and southeast. For NPR News, I'm Anna Pope in Loyal, As Europe's power balance swings right, presidential hopeful Marine Le Pen met Italian Prime Minister Georgia Maloney in Rome today, both members of the far-right. Le Pen said if she is elected president, France and Italy should team up to give a new direction to Europe. Jennifer Hudson serenaded the Pope and thousands of people at the Vatican this weekend. At an annual event where people experiencing poverty and hardship are invited, said said she chose to sing respect for the women in the audience whose work goes unseen. That didn't stop Pope Leo, a professed music lover from lip-syncing, to Jennifer Hudson. He said he was happy to welcome a fellow Chicagoan to the Vatican. You're listening to NPR News.",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News, I'm Giles Snyder. With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington. Ukraine's President Volodymyr Zelensky in London, where he's been meeting with British Prime Minister Andy Burnham and Prince William. and as NPR's Fatima al-Qasab reports from London, Zelensky says Russia is targeting British institutions. Speaking to lawmakers in London, President Zelensky warned that Russia was plotting more hybrid attacks against Britain. At 10 Downing Street, Prime Minister Andy Burnham welcomed Zelensky and announced Britain will provide more long-range missiles to Ukraine starting next month. Burnham said Ukraine was doing a remarkable job in its war against Russia. The resilience and the courage of the Ukrainian people inspires people in the United Kingdom and we want them to know that and we want them to stay strong. Burnham told Zelensky the UK would support Ukraine all the way from the front line to the negotiating table. Fatima Al-Qasab, NPR News, London. This is NPR News. Two Major League Baseball pitchers are now facing prison time. A jury Monday found them guilty in a gambling scheme. say Cleveland Guardians pitchers Emmanuel Closay and Luis Ortiz betrayed the league and fans by compromising the game's integrity. The verdict capped a one-month trial as sports betting has exploded in the U.S. The Odyssey has the most First film nominations for Golden Globes this year, M.P.I.R.'s Mendeley Del Barco reports on the contenders announced Monday. Christopher Nolan's adaptation of Homer's 3,000-year-old poem has nine Golden Globe nominations. No one could stand between me and Homer. The Spanish film La Bola Negra is also up for multiple awards. It's the guitar number, the me? Also in the best drama category, Fjord, Club Kid, Possible Love, and All of a Sudden. Contending for a best comedy is Olivia Wilde's The Invite, about a married couple tempted by their upstairs neighbors. You, you, her, and me. Yes. Me too. Yes, also you. Other nominees in the comedy category are The Debut, Obsession, I Play Rocky, Project Hail Mary, and Wild Horse 9. Mindalit del Barco, NPR News.",
     "start": 0.0,
-    "end": 285.3,
+    "end": 267.18,
     "kind": "full_broadcast"
   }
 }
