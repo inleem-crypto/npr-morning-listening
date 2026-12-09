@@ -1,5 +1,5 @@
 {
-  "title": "1am ET, December 08 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "11pm ET, December 08 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,147 +10,184 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-08T06:47:31.874986+00:00",
+  "generated_at": "2026-12-09T04:48:57.239762+00:00",
   "episode": {
-    "id": "946e8fae-967e-48d4-bc27-09400d2199e1",
-    "title": "1am ET, December 08 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/0955e5e4840b90a328a03cb469e5c5de99a4e84476c09c4c857f6358e74b9080.mp3",
-    "date": "2026-12-08T06:09:42+00:00",
+    "id": "8b1c1e6c-8f67-4f1d-8cdc-6887bd684711",
+    "title": "11pm ET, December 08 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/fb976ee50cbff3c3b2c8b343dc89a9ddf7ce47e19fcd2fc33349993f7a0d035f.mp3",
+    "date": "2026-12-09T04:09:33+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/548858bc-70e1-4e9c-b8dd-23326d61e699/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=548858bc-70e1-4e9c-b8dd-23326d61e699&feed=O9WlY7a5&t=podcast&e=nx-s1-20261208-0100-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "0955e5e4840b90a328a03cb469e5c5de99a4e84476c09c4c857f6358e74b9080"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e3b46f44-db92-4713-bd0b-6101b0e8cc61/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=e3b46f44-db92-4713-bd0b-6101b0e8cc61&feed=O9WlY7a5&t=podcast&e=nx-s1-20261208-2300-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "fb976ee50cbff3c3b2c8b343dc89a9ddf7ce47e19fcd2fc33349993f7a0d035f"
   },
   "items": [
     {
-      "sentence": "place where we are. Trump spoke to ____ he was attending the",
+      "sentence": "accusation by the U.S. government so ____ Megaspede was involved",
       "meaning_context": {
-        "start": 5.96,
-        "end": 46.98,
-        "text": "hour. Live from NPR News, I'm Giles Snyder. With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s Capital One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, a Senate working on",
+        "start": 13.96,
+        "end": 55.42,
+        "text": "working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 24.34,
-      "context_end": 27.82,
-      "answer": "reporters while",
-      "hint": "해당 음성 구간의 표현 · R… W… (2단어)",
+      "context_start": 32.58,
+      "context_end": 36.2,
+      "answer": "far that",
+      "hint": "해당 음성 구간의 표현 · F… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 26.08,
-      "end": 26.82
+      "start": 34.38,
+      "end": 35.16
     },
     {
-      "sentence": "near Washington D.C. that killed 67 ____ two years ago.",
+      "sentence": "Shannon Bond, NPR News. A couple of ____ for two key House",
       "meaning_context": {
-        "start": 37.98,
-        "end": 79.22,
-        "text": "government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, a Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. Democrats will have a solid majority",
+        "start": 46.36,
+        "end": 87.16,
+        "text": "who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Shannon Bond, NPR News. A couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 55.68,
-      "context_end": 59.9,
-      "answer": "people nearly",
-      "hint": "해당 음성 구간의 표현 · P… N… (2단어)",
+      "context_start": 64.34,
+      "context_end": 68.28,
+      "answer": "big moments",
+      "hint": "해당 음성 구간의 표현 · B… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 58.16,
-      "end": 58.96
+      "start": 66.4,
+      "end": 67.0
     },
     {
-      "sentence": "says Democrats will focus on what he ____ payment bills, like reversing",
+      "sentence": "she intends to run for the Senate ____ vacated by Schumer.",
       "meaning_context": {
-        "start": 66.46,
-        "end": 107.58,
-        "text": "Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. Democrats will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. Early on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law,",
+        "start": 65.92,
+        "end": 106.86,
+        "text": "couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 84.88,
-      "context_end": 89.16,
-      "answer": "calls down",
-      "hint": "해당 음성 구간의 표현 · C… D… (2단어)",
+      "context_start": 84.58,
+      "context_end": 87.9,
+      "answer": "seat being",
+      "hint": "해당 음성 구간의 표현 · S… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 86.78,
-      "end": 87.42
+      "start": 86.1,
+      "end": 86.72
     },
     {
-      "sentence": "side and who isn't. Schumer says that'll ____ to rewrite the tax",
+      "sentence": "a fair trial and deserved to be ____ prison.",
       "meaning_context": {
-        "start": 100.2,
-        "end": 141.8,
-        "text": "coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we We don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. Schumer says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington. Ukraine's President Volodymyr Zelensky in London, where he's been meeting with British Prime Minister Andy Burnham and Prince William. and as NPR's Fatima al-Qasab reports from London, Zelensky says Russia is targeting",
+        "start": 111.58,
+        "end": 152.4,
+        "text": "nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News. The first parents ever convicted of manslaughter because of a mass school shooting committed by their child, Jennifer and James Crumley, say they did not get a fair trial and deserved to be freed from prison. Quinn Kleinfelter, member station WDET, reports on today's appeal. In 2001, the Crumbly's then-15-year-old son killed four students and wounded others at Oxford High School in Michigan. The parents were sentenced to at least 10 years in prison. But Jennifer Crumbly's attorney, Michael Desi, argues his client did not realize her",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 118.18,
-      "context_end": 122.3,
-      "answer": "include attempts",
-      "hint": "해당 음성 구간의 표현 · I… A… (2단어)",
+      "context_start": 130.28,
+      "context_end": 132.7,
+      "answer": "freed from",
+      "hint": "해당 음성 구간의 표현 · F… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 120.66,
-      "end": 121.32
+      "start": 131.86,
+      "end": 132.34
     },
     {
-      "sentence": "Ukraine starting next month. Burnham said Ukraine ____ a remarkable job in",
+      "sentence": "she plotted the school shooting in Canada ____ eight people dead in",
       "meaning_context": {
-        "start": 142.34,
-        "end": 183.22,
-        "text": "institutions. Speaking to lawmakers in London, President Zelensky warned that Russia was plotting more hybrid attacks against Britain. At 10 Downing Street, Prime Minister Andy Burnham welcomed Zelensky and announced Britain will provide more long-range missiles to Ukraine starting next month. Burnham said Ukraine was doing a remarkable job in its war against Russia. The resilience and the courage of the Ukrainian people inspires people in the United Kingdom and we want them to know that and we want them to stay strong. Burnham told Zelensky the UK would support Ukraine all the way from the front line to the negotiating table. Fatima Al-Qasab, NPR",
+        "start": 175.48,
+        "end": 216.34,
+        "text": "used in the shooting. For NPR News, I'm Quinn Kleinfelter in Detroit. And you're listening to NPR News. Newly released court documents show Chat GPT helped a teenager evade detection as she plotted the school shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 159.36,
-      "context_end": 164.6,
-      "answer": "was doing",
-      "hint": "해당 음성 구간의 표현 · W… D… (2단어)",
+      "context_start": 193.68,
+      "context_end": 197.48,
+      "answer": "that left",
+      "hint": "해당 음성 구간의 표현 · T… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 162.74,
-      "end": 163.12
+      "start": 195.74,
+      "end": 196.26
     },
     {
-      "sentence": "film La Bola Negra is also up ____ awards.",
+      "sentence": "this weekend. Congress split on how to ____ Republicans in",
       "meaning_context": {
-        "start": 212.94,
-        "end": 252.7,
-        "text": "film nominations for Golden Globes this year, M.P.I.R.'s Mendeley Del Barco reports on the contenders announced Monday. Christopher Nolan's adaptation of Homer's 3,000-year-old poem has nine Golden Globe nominations. No one could stand between me and Homer. The Spanish film La Bola Negra is also up for multiple awards. It's the guitar number, the me? Also in the best drama category, Fjord, Club Kid, Possible Love, and All of a Sudden. Contending for a best comedy is Olivia Wilde's The Invite, about a married couple tempted by their upstairs neighbors. You, you, her,",
+        "start": 194.72,
+        "end": 235.92,
+        "text": "shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in the House and Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, the Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 231.3,
-      "context_end": 234.58,
-      "answer": "for multiple",
-      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
+      "context_start": 212.62,
+      "context_end": 216.34,
+      "answer": "move forward",
+      "hint": "해당 음성 구간의 표현 · M… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 233.26,
-      "end": 233.82
+      "start": 214.8,
+      "end": 215.5
+    },
+    {
+      "sentence": "ecosystem that researchers say is critical to ____ temperatures.",
+      "meaning_context": {
+        "start": 216.86,
+        "end": 258.02,
+        "text": "Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, the Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say is critical to cooling global temperatures. The vast marine forest encompasses nearly 6,000 square miles, about 19 times the size of New York City in stretches from the southern Brazilian state of Espiritu Santo to Bahia in the north. It took nearly a decade for scientists to map the underwater forest, consisting of huge brown algae that grows to more",
+        "requested_padding_seconds": 20,
+        "source": "automatic_transcription"
+      },
+      "context_start": 233.74,
+      "context_end": 238.54,
+      "answer": "cooling global",
+      "hint": "해당 음성 구간의 표현 · C… G… (2단어)",
+      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
+      "start": 237.04,
+      "end": 237.92
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.76,
-    "end": 77.0,
-    "transcript": "With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress.",
+    "start": 10.68,
+    "end": 65.58,
+    "transcript": "A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News.",
     "keywords": [
       {
-        "label": "trump · 트럼프",
+        "label": "asia · 아시아",
         "terms": [
-          "trump",
-          "트럼프"
+          "asia",
+          "asian",
+          "아시아"
         ]
       },
       {
-        "label": "ukraine · 우크라이나",
+        "label": "china · 중국",
         "terms": [
-          "ukraine",
-          "우크라이나"
+          "china",
+          "chinese",
+          "중국"
         ]
       },
       {
-        "label": "president · 대통령",
+        "label": "nvidia · 엔비디아",
         "terms": [
-          "president",
-          "대통령"
+          "nvidia",
+          "엔비디아"
+        ]
+      },
+      {
+        "label": "relationship · 관계",
+        "terms": [
+          "relationship",
+          "affair",
+          "관계",
+          "불륜"
+        ]
+      },
+      {
+        "label": "officer · 임원",
+        "terms": [
+          "officer",
+          "executive",
+          "임원",
+          "책임자"
         ]
       },
       {
@@ -158,30 +195,6 @@
         "terms": [
           "government",
           "정부"
-        ]
-      },
-      {
-        "label": "agreement · 합의",
-        "terms": [
-          "agreement",
-          "deal",
-          "deals",
-          "합의",
-          "협정",
-          "거래",
-          "계약"
-        ]
-      },
-      {
-        "label": "killed · 사망",
-        "terms": [
-          "killed",
-          "dead",
-          "death",
-          "deaths",
-          "사망",
-          "숨졌",
-          "사살"
         ]
       }
     ],
@@ -191,29 +204,49 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.76,
-      "end": 77.0,
-      "transcript": "With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress.",
+      "start": 10.68,
+      "end": 65.58,
+      "transcript": "A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "asia · 아시아",
           "terms": [
-            "trump",
-            "트럼프"
+            "asia",
+            "asian",
+            "아시아"
           ]
         },
         {
-          "label": "ukraine · 우크라이나",
+          "label": "china · 중국",
           "terms": [
-            "ukraine",
-            "우크라이나"
+            "china",
+            "chinese",
+            "중국"
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "nvidia · 엔비디아",
           "terms": [
-            "president",
-            "대통령"
+            "nvidia",
+            "엔비디아"
+          ]
+        },
+        {
+          "label": "relationship · 관계",
+          "terms": [
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
+        {
+          "label": "officer · 임원",
+          "terms": [
+            "officer",
+            "executive",
+            "임원",
+            "책임자"
           ]
         },
         {
@@ -222,30 +255,6 @@
             "government",
             "정부"
           ]
-        },
-        {
-          "label": "agreement · 합의",
-          "terms": [
-            "agreement",
-            "deal",
-            "deals",
-            "합의",
-            "협정",
-            "거래",
-            "계약"
-          ]
-        },
-        {
-          "label": "killed · 사망",
-          "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
@@ -253,23 +262,16 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 78.02,
-      "end": 128.96,
-      "transcript": "will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington.",
+      "start": 69.22,
+      "end": 122.02,
+      "transcript": "Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal shift for the progressive congresswoman, long seen as a rising star of the party. It comes nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "support · 지지",
           "terms": [
-            "trump",
-            "트럼프"
-          ]
-        },
-        {
-          "label": "health · 건강",
-          "terms": [
-            "health",
-            "건강",
-            "보건"
+            "support",
+            "지지",
+            "지원"
           ]
         }
       ],
@@ -277,9 +279,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News, I'm Giles Snyder. With a government shutdown looming, President Trump was asked Monday night if there is anything to worry about. Well, if the government shuts down, there won't be money to give to Ukraine or anybody else. In fact, that affects Japan, that affects South Korea, that affects every place where we are. Trump spoke to reporters while he was attending the Kennedy Center Honors, which are being held at Washington, D.C.'s One Arena as the administration moves forward with renovation plans for the Kennedy Center. Current government funding runs out after midnight Friday. House Republicans working on a stopgap measure to fund government agencies through March 19th, Senate working on a broader package. Congress appears ready to vote on a new aviation safety reform measure aimed at preventing another mid-air collision. like in one near Washington D.C. that killed 67 people nearly two years ago. Key lawmakers announced agreement on a deal Monday the bill is based on recommendations from the National Transportation Safety Board. Incoming Senate Majority Leader Chuck Schumer says he is laying out plans for a new Rooseveltian area after Democrats take control of Congress. will have a solid majority but as NPR Sam Greenglass reports it will not be filibuster proof. on, Senator Schumer says Democrats will focus on what he calls down payment bills, like reversing cuts to health coverage and food assistance and legislation to raise the minimum wage and ban congressional stock trading. Then we'll come bipartisan work on complex issues like a I expanding health coverage and raining in corporate monopolies. I'm not here to over promise. There are many proposals that won't get signed into law, giving Trump and Senate Republican attitudes. But even if we don't pass them. We will make it a strong fight and show the American people who is on their side and who isn't. says that'll include attempts to rewrite the tax code, curb partisan gerrymandering, and overhaul immigration policy. Sam Greenglass, NPR News, Washington. Ukraine's President Volodymyr Zelensky in London, where he's been meeting with British Prime Minister Andy Burnham and Prince William. and as NPR's Fatima al-Qasab reports from London, Zelensky says Russia is targeting British institutions. Speaking to lawmakers in London, President Zelensky warned that Russia was plotting more hybrid attacks against Britain. At 10 Downing Street, Prime Minister Andy Burnham welcomed Zelensky and announced Britain will provide more long-range missiles to Ukraine starting next month. Burnham said Ukraine was doing a remarkable job in its war against Russia. The resilience and the courage of the Ukrainian people inspires people in the United Kingdom and we want them to know that and we want them to stay strong. Burnham told Zelensky the UK would support Ukraine all the way from the front line to the negotiating table. Fatima Al-Qasab, NPR News, London. This is NPR News. Two Major League Baseball pitchers are now facing prison time. A jury Monday found them guilty in a gambling scheme. say Cleveland Guardians pitchers Emmanuel Closay and Luis Ortiz betrayed the league and fans by compromising the game's integrity. The verdict capped a one-month trial as sports betting has exploded in the U.S. The Odyssey has the most First film nominations for Golden Globes this year, M.P.I.R.'s Mendeley Del Barco reports on the contenders announced Monday. Christopher Nolan's adaptation of Homer's 3,000-year-old poem has nine Golden Globe nominations. No one could stand between me and Homer. The Spanish film La Bola Negra is also up for multiple awards. It's the guitar number, the me? Also in the best drama category, Fjord, Club Kid, Possible Love, and All of a Sudden. Contending for a best comedy is Olivia Wilde's The Invite, about a married couple tempted by their upstairs neighbors. You, you, her, and me. Yes. Me too. Yes, also you. Other nominees in the comedy category are The Debut, Obsession, I Play Rocky, Project Hail Mary, and Wild Horse 9. Mindalit del Barco, NPR News.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Giles Snyder. A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News. A couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal shift for the progressive congresswoman, long seen as a rising star of the party. It comes nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News. The first parents ever convicted of manslaughter because of a mass school shooting committed by their child, Jennifer and James Crumley, say they did not get a fair trial and deserved to be freed from prison. Quinn Kleinfelter, member station WDET, reports on today's appeal. In 2001, Crumbly's then-15-year-old son killed four students and wounded others at Oxford High School in Michigan. The parents were sentenced to at least 10 years in prison. But Jennifer Crumbly's attorney, Michael Desi, argues his client did not realize her son's troubling texts and drawings meant he was plotting to kill. There's nothing explicit about that that would put a parent on notice that my child is going to commit a mass murderer and that I would have known this. The defense also claims evidence was withheld that could have helped their clients. countered that the Crumbly's ignored signs their son could become violent and gave him the gun used in the shooting. For NPR News, I'm Quinn Kleinfelter in Detroit. And you're listening to NPR News. Newly released court documents show Chat GPT helped a teenager evade detection as she plotted the school shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in the House and Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say is critical to cooling global temperatures. The vast marine forest encompasses nearly 6,000 square miles, about 19 times the size of New York City in stretches from the southern Brazilian state of Espiritu Santo to Bahia in the north. It took nearly a decade for scientists to map the underwater forest, consisting of huge brown algae that grows to more than three feet tall and provides rich habitats for multiple fish species. Scientists say the marine forest plays a vital role in regulating the Earth's climate, sequestering around 50,000 metric tons of carbon a year and must be protected. Their findings were published in the scientific journal, Current Biology, according to Brazil's National Institute for Ocean Research. Carrie Khan, NPR News, Rio de Janeiro. And I'm Snyder. This is NPR News.",
     "start": 0.0,
-    "end": 267.18,
+    "end": 285.92,
     "kind": "full_broadcast"
   }
 }
