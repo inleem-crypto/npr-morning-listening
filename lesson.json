@@ -1,5 +1,5 @@
 {
-  "title": "11pm ET, December 08 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "3am ET, December 10 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,153 +10,145 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-09T04:48:57.239762+00:00",
+  "generated_at": "2026-12-10T08:51:01.372992+00:00",
   "episode": {
-    "id": "8b1c1e6c-8f67-4f1d-8cdc-6887bd684711",
-    "title": "11pm ET, December 08 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/fb976ee50cbff3c3b2c8b343dc89a9ddf7ce47e19fcd2fc33349993f7a0d035f.mp3",
-    "date": "2026-12-09T04:09:33+00:00",
+    "id": "05f74b4a-9281-4ad4-8865-719a4a5e7ce5",
+    "title": "3am ET, December 10 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/ec00bb26f3f08227b54fd12422b44b15ed2e0685cd9802c1be43f1ce42797a6d.mp3",
+    "date": "2026-12-10T08:09:38+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/e3b46f44-db92-4713-bd0b-6101b0e8cc61/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=e3b46f44-db92-4713-bd0b-6101b0e8cc61&feed=O9WlY7a5&t=podcast&e=nx-s1-20261208-2300-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "fb976ee50cbff3c3b2c8b343dc89a9ddf7ce47e19fcd2fc33349993f7a0d035f"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/11adc50c-cf29-4636-82eb-b8268e4a6b15/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=11adc50c-cf29-4636-82eb-b8268e4a6b15&feed=O9WlY7a5&t=podcast&e=nx-s1-20261210-0300-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "ec00bb26f3f08227b54fd12422b44b15ed2e0685cd9802c1be43f1ce42797a6d"
   },
   "items": [
     {
-      "sentence": "accusation by the U.S. government so ____ Megaspede was involved",
+      "sentence": "a snowballing scandal around his extramarital affairs, ____ a woman who has",
       "meaning_context": {
-        "start": 13.96,
-        "end": 55.42,
-        "text": "working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named",
+        "start": 23.68,
+        "end": 64.64,
+        "text": "hour. Live from NPR News, I'm Giles Snyder. The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. Huang had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 32.58,
-      "context_end": 36.2,
-      "answer": "far that",
-      "hint": "해당 음성 구간의 표현 · F… T… (2단어)",
+      "context_start": 40.24,
+      "context_end": 45.5,
+      "answer": "including with",
+      "hint": "해당 음성 구간의 표현 · I… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 34.38,
-      "end": 35.16
+      "start": 44.02,
+      "end": 44.78
     },
     {
-      "sentence": "Shannon Bond, NPR News. A couple of ____ for two key House",
+      "sentence": "time, including Chief Financial Officer Colette Kress, ____ in as interim CEO.",
       "meaning_context": {
-        "start": 46.36,
-        "end": 87.16,
-        "text": "who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Shannon Bond, NPR News. A couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated",
+        "start": 48.14,
+        "end": 88.18,
+        "text": "Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 64.34,
-      "context_end": 68.28,
-      "answer": "big moments",
-      "hint": "해당 음성 구간의 표현 · B… M… (2단어)",
+      "context_start": 64.32,
+      "context_end": 69.16,
+      "answer": "who stepped",
+      "hint": "해당 음성 구간의 표현 · W… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 66.4,
-      "end": 67.0
+      "start": 67.58,
+      "end": 67.9
     },
     {
-      "sentence": "she intends to run for the Senate ____ vacated by Schumer.",
+      "sentence": "Ro Khanna says he is considering a ____",
       "meaning_context": {
-        "start": 65.92,
-        "end": 106.86,
-        "text": "couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal",
+        "start": 75.66,
+        "end": 116.74,
+        "text": "led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News. Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 84.58,
-      "context_end": 87.9,
-      "answer": "seat being",
-      "hint": "해당 음성 구간의 표현 · S… B… (2단어)",
+      "context_start": 92.64,
+      "context_end": 96.68,
+      "answer": "presidential run",
+      "hint": "해당 음성 구간의 표현 · P… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 86.1,
-      "end": 86.72
+      "start": 95.7,
+      "end": 96.68
     },
     {
-      "sentence": "a fair trial and deserved to be ____ prison.",
+      "sentence": "passed on a White House run to ____ a campaign for Senate",
       "meaning_context": {
-        "start": 111.58,
-        "end": 152.4,
-        "text": "nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News. The first parents ever convicted of manslaughter because of a mass school shooting committed by their child, Jennifer and James Crumley, say they did not get a fair trial and deserved to be freed from prison. Quinn Kleinfelter, member station WDET, reports on today's appeal. In 2001, the Crumbly's then-15-year-old son killed four students and wounded others at Oxford High School in Michigan. The parents were sentenced to at least 10 years in prison. But Jennifer Crumbly's attorney, Michael Desi, argues his client did not realize her",
+        "start": 95.7,
+        "end": 136.24,
+        "text": "presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. Schumer announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 130.28,
-      "context_end": 132.7,
-      "answer": "freed from",
-      "hint": "해당 음성 구간의 표현 · F… F… (2단어)",
+      "context_start": 113.7,
+      "context_end": 118.04,
+      "answer": "instead mount",
+      "hint": "해당 음성 구간의 표현 · I… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 131.86,
-      "end": 132.34
+      "start": 116.1,
+      "end": 116.74
     },
     {
-      "sentence": "she plotted the school shooting in Canada ____ eight people dead in",
+      "sentence": "to help bring more fuel to Gaza ____ shortages and continued Israeli",
       "meaning_context": {
-        "start": 175.48,
-        "end": 216.34,
-        "text": "used in the shooting. For NPR News, I'm Quinn Kleinfelter in Detroit. And you're listening to NPR News. Newly released court documents show Chat GPT helped a teenager evade detection as she plotted the school shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in",
+        "start": 121.1,
+        "end": 161.74,
+        "text": "Schumer announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives. Qatar has stepped in with a stopgap to help bring more fuel to Gaza amid funding shortages and continued Israeli restrictions. NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 193.68,
-      "context_end": 197.48,
-      "answer": "that left",
-      "hint": "해당 음성 구간의 표현 · T… L… (2단어)",
+      "context_start": 139.0,
+      "context_end": 143.12,
+      "answer": "amid funding",
+      "hint": "해당 음성 구간의 표현 · A… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 195.74,
-      "end": 196.26
+      "start": 140.7,
+      "end": 141.42
     },
     {
-      "sentence": "this weekend. Congress split on how to ____ Republicans in",
+      "sentence": "the total collapse of essential services. This ____ is mainly for hospitals.",
       "meaning_context": {
-        "start": 194.72,
-        "end": 235.92,
-        "text": "shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in the House and Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, the Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say",
+        "start": 144.46,
+        "end": 185.52,
+        "text": "NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to prevent the total collapse of essential services. This grant, however, is mainly for hospitals. UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 212.62,
-      "context_end": 216.34,
-      "answer": "move forward",
-      "hint": "해당 음성 구간의 표현 · M… F… (2단어)",
+      "context_start": 161.98,
+      "context_end": 166.76,
+      "answer": "grant however",
+      "hint": "해당 음성 구간의 표현 · G… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 214.8,
-      "end": 215.5
+      "start": 164.7,
+      "end": 165.38
     },
     {
-      "sentence": "ecosystem that researchers say is critical to ____ temperatures.",
+      "sentence": "also for critical services in Gaza like ____ and rescue services.",
       "meaning_context": {
-        "start": 216.86,
-        "end": 258.02,
-        "text": "Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, the Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say is critical to cooling global temperatures. The vast marine forest encompasses nearly 6,000 square miles, about 19 times the size of New York City in stretches from the southern Brazilian state of Espiritu Santo to Bahia in the north. It took nearly a decade for scientists to map the underwater forest, consisting of huge brown algae that grows to more",
+        "start": 167.3,
+        "end": 207.74,
+        "text": "UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for critical services in Gaza like water supply and rescue services. U.N. agencies are calling on Israel to allow in engine oil and solar panels, and permit Gaza's main power plant to resume operations. Aya Bothrawi, NPR News, Dubai. And you're listening to NPR News. The Trump administration has stripped the American Bar",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 233.74,
-      "context_end": 238.54,
-      "answer": "cooling global",
-      "hint": "해당 음성 구간의 표현 · C… G… (2단어)",
+      "context_start": 185.12,
+      "context_end": 189.08,
+      "answer": "water supply",
+      "hint": "해당 음성 구간의 표현 · W… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 237.04,
-      "end": 237.92
+      "start": 186.96,
+      "end": 187.68
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.68,
-    "end": 65.58,
-    "transcript": "A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News.",
+    "start": 28.88,
+    "end": 90.18,
+    "transcript": "The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News.",
     "keywords": [
-      {
-        "label": "asia · 아시아",
-        "terms": [
-          "asia",
-          "asian",
-          "아시아"
-        ]
-      },
       {
         "label": "china · 중국",
         "terms": [
@@ -173,12 +165,22 @@
         ]
       },
       {
-        "label": "relationship · 관계",
+        "label": "resigned · 사임",
         "terms": [
-          "relationship",
-          "affair",
-          "관계",
-          "불륜"
+          "resign",
+          "resigned",
+          "resignation",
+          "사임",
+          "사퇴"
+        ]
+      },
+      {
+        "label": "financial · 재무",
+        "terms": [
+          "financial",
+          "finance",
+          "재무",
+          "금융"
         ]
       },
       {
@@ -191,10 +193,12 @@
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "company · 기업",
         "terms": [
-          "government",
-          "정부"
+          "company",
+          "companies",
+          "기업",
+          "회사"
         ]
       }
     ],
@@ -204,18 +208,10 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.68,
-      "end": 65.58,
-      "transcript": "A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News.",
+      "start": 28.88,
+      "end": 90.18,
+      "transcript": "The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News.",
       "keywords": [
-        {
-          "label": "asia · 아시아",
-          "terms": [
-            "asia",
-            "asian",
-            "아시아"
-          ]
-        },
         {
           "label": "china · 중국",
           "terms": [
@@ -232,12 +228,22 @@
           ]
         },
         {
-          "label": "relationship · 관계",
+          "label": "resigned · 사임",
           "terms": [
-            "relationship",
-            "affair",
-            "관계",
-            "불륜"
+            "resign",
+            "resigned",
+            "resignation",
+            "사임",
+            "사퇴"
+          ]
+        },
+        {
+          "label": "financial · 재무",
+          "terms": [
+            "financial",
+            "finance",
+            "재무",
+            "금융"
           ]
         },
         {
@@ -250,10 +256,12 @@
           ]
         },
         {
-          "label": "government · 정부",
+          "label": "company · 기업",
           "terms": [
-            "government",
-            "정부"
+            "company",
+            "companies",
+            "기업",
+            "회사"
           ]
         }
       ],
@@ -262,26 +270,17 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 69.22,
-      "end": 122.02,
-      "transcript": "Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal shift for the progressive congresswoman, long seen as a rising star of the party. It comes nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News.",
-      "keywords": [
-        {
-          "label": "support · 지지",
-          "terms": [
-            "support",
-            "지지",
-            "지원"
-          ]
-        }
-      ],
+      "start": 90.36,
+      "end": 136.24,
+      "transcript": "Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives.",
+      "keywords": [],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Giles Snyder. A new federal indictment alleges a Chinese businessman working on behalf of Megaspeed conspired to funnel NVIDIA's top AI chips to China. Here's NPR Shannon Bond. The executive used his own companies as a front to order NVIDIA chips on behalf of Megaspeed and other customers in China. China, according to an indictment unsealed on Tuesday. It's the most direct accusation by the U.S. government so far that Megaspede was involved in efforts to evade U.S. export controls on advanced AI chips. Invidia CEO Jensen Huang has admitted to an affair with Alice Huang, a former Megaspede executive who U.S. officials say had contact with a Chinese spy agency. Megaspede bought Invidia chips for its Southeast Asia data centers. Alice Huang is not named in the indictment. Jensen Hwang and NVIDIA's General Counsel both told lawmakers last week that they did not believe megaspeed was diverting ships to China. Bond, NPR News. A couple of big moments for two key House Democrats. Former House Speaker Nancy Pelosi delivered a farewell speech this evening, and NPR's Elena Moore reports on plans by Alexandria Ocasio-Cortez to run for Chuck Schumer's Senate seat when he steps down. In a video posted Tuesday morning, the New York congresswoman says she intends to run for the Senate seat being vacated by Schumer. I do not make this decision lightly, and I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted. Schumer's retirement announcement over the weekend immediately raised questions as to what AOC would do next. It's a pivotal shift for the progressive congresswoman, long seen as a rising star of the party. It comes nearly eight years after she first arrived in Congress at the age of 29, fresh off a historic political upset where she unseated a senior House Democrat, Alaina Moore, NPR News. The first parents ever convicted of manslaughter because of a mass school shooting committed by their child, Jennifer and James Crumley, say they did not get a fair trial and deserved to be freed from prison. Quinn Kleinfelter, member station WDET, reports on today's appeal. In 2001, Crumbly's then-15-year-old son killed four students and wounded others at Oxford High School in Michigan. The parents were sentenced to at least 10 years in prison. But Jennifer Crumbly's attorney, Michael Desi, argues his client did not realize her son's troubling texts and drawings meant he was plotting to kill. There's nothing explicit about that that would put a parent on notice that my child is going to commit a mass murderer and that I would have known this. The defense also claims evidence was withheld that could have helped their clients. countered that the Crumbly's ignored signs their son could become violent and gave him the gun used in the shooting. For NPR News, I'm Quinn Kleinfelter in Detroit. And you're listening to NPR News. Newly released court documents show Chat GPT helped a teenager evade detection as she plotted the school shooting in Canada that left eight people dead in Tumbler Ridge, British Columbia. The documents come in lawsuits in California against open AI. They quote chat logs that show chat GPT repeatedly engaged with Jesse Van Ruzler's fantasies about mass violence. But the government shut down looming this weekend. Congress split on how to move forward. Republicans in the House and Senate on two different tracks. House Republicans taking a more bare-bones approach, with the bill to keep the government funded through March 19th, Senate, pursuing a much broader measure. Scientists in Brazil say they've mapped the largest tropical marine forests in the world. The NPR's Gary Cotton reports on the underwater ecosystem that researchers say is critical to cooling global temperatures. The vast marine forest encompasses nearly 6,000 square miles, about 19 times the size of New York City in stretches from the southern Brazilian state of Espiritu Santo to Bahia in the north. It took nearly a decade for scientists to map the underwater forest, consisting of huge brown algae that grows to more than three feet tall and provides rich habitats for multiple fish species. Scientists say the marine forest plays a vital role in regulating the Earth's climate, sequestering around 50,000 metric tons of carbon a year and must be protected. Their findings were published in the scientific journal, Current Biology, according to Brazil's National Institute for Ocean Research. Carrie Khan, NPR News, Rio de Janeiro. And I'm Snyder. This is NPR News.",
+    "transcript": "This message comes from Google Workspace with Gemini, one subscription that does it all. Personalized AI and premium business versions of Gmail, Google Docs, Drive, and more. Try it free for 14 days at goo.gle slash Workspace with Gemini. This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Giles Snyder. The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News. Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives. Qatar has stepped in with a stopgap to help bring more fuel to Gaza amid funding shortages and continued Israeli restrictions. NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to prevent the total collapse of essential services. This grant, however, is mainly for hospitals. UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for critical services in Gaza like water supply and rescue services. U.N. agencies are calling on Israel to allow in engine oil and solar panels, and permit Gaza's main power plant to resume operations. Aya Bothrawi, NPR News, And you're listening to NPR News. The Trump administration has stripped the American Bar Association of its role in accrediting law schools. The Education Department posted a letter to its website Wednesday saying the ABA's role as the federal government's primary accreditor has been immediately terminated. department says the ABA's legal education division have been too slow to revoke diversity requirements. The decision leaves law schools without a dedicated federal accreditor, which is required for students to receive federal financial aid, however the education department says there will be no immediate disruption. Prediction markets like Kalshe and Polymarket have shuttered their betting platforms in Utah after the state's Attorney General threatened criminal prosecution. Polymarket now suing Utah for violating the first amendment. Here's NPR's Luke Garrett. Polymarket is making a novel legal argument. Bets on elections and sports are protected by the first amendment. Company lawyers argue prediction market bets, which number in the billions are an expression of protected speech. Polymarket calls itself a publisher and is asking a judge to allow it to operate in Utah. This fall, While Utah's Attorney General threatened prediction markets with criminal prosecution for allowing its residents to gamble, something the state constitution bans, Polymarket and its rival Cauchy deny being gambling companies, but both have closed their markets in Utah. This First Amendment argument by Polymarket underlines the significant legal pressure prediction markets face. Many states are suing these new companies for skirting gambling rules. Luke Garrett, NPR News, Washington. And I'm Snyder. This is NPR News. Download Jerry today.",
     "start": 0.0,
-    "end": 285.92,
+    "end": 331.8,
     "kind": "full_broadcast"
   }
 }
