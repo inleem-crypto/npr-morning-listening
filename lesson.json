@@ -1,5 +1,5 @@
 {
-  "title": "3am ET, December 10 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "5am ET, December 11 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,195 +10,191 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-10T08:51:01.372992+00:00",
+  "generated_at": "2026-12-11T10:13:33.667366+00:00",
   "episode": {
-    "id": "05f74b4a-9281-4ad4-8865-719a4a5e7ce5",
-    "title": "3am ET, December 10 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/ec00bb26f3f08227b54fd12422b44b15ed2e0685cd9802c1be43f1ce42797a6d.mp3",
-    "date": "2026-12-10T08:09:38+00:00",
+    "id": "9dfbd4ce-023f-4ab4-a38b-faf5e5111fc2",
+    "title": "5am ET, December 11 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d035d06d8372a7e8a8b40725d7e2beec882c15313deb770ca48d437558c656ae.mp3",
+    "date": "2026-12-11T10:09:40+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/11adc50c-cf29-4636-82eb-b8268e4a6b15/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=11adc50c-cf29-4636-82eb-b8268e4a6b15&feed=O9WlY7a5&t=podcast&e=nx-s1-20261210-0300-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "ec00bb26f3f08227b54fd12422b44b15ed2e0685cd9802c1be43f1ce42797a6d"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b40c7db4-9723-421c-bb99-1999ddd2bcc7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b40c7db4-9723-421c-bb99-1999ddd2bcc7&feed=O9WlY7a5&t=podcast&e=nx-s1-20261211-0500-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "d035d06d8372a7e8a8b40725d7e2beec882c15313deb770ca48d437558c656ae"
   },
   "items": [
     {
-      "sentence": "a snowballing scandal around his extramarital affairs, ____ a woman who has",
+      "sentence": "Senate Majority Leader John Thune ____",
       "meaning_context": {
-        "start": 23.68,
-        "end": 64.64,
-        "text": "hour. Live from NPR News, I'm Giles Snyder. The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. Huang had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time,",
+        "start": 7.88,
+        "end": 48.64,
+        "text": "Live from NPR News in Washington, I'm Dave Mattingly. Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Senate Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. The House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 40.24,
-      "context_end": 45.5,
-      "answer": "including with",
-      "hint": "해당 음성 구간의 표현 · I… W… (2단어)",
+      "context_start": 25.96,
+      "context_end": 28.44,
+      "answer": "tried unsuccessfully",
+      "hint": "해당 음성 구간의 표현 · T… U… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 44.02,
-      "end": 44.78
+      "start": 27.32,
+      "end": 28.44
     },
     {
-      "sentence": "time, including Chief Financial Officer Colette Kress, ____ in as interim CEO.",
+      "sentence": "is on his way out of Congress ____ a primary challenge to",
       "meaning_context": {
-        "start": 48.14,
-        "end": 88.18,
-        "text": "Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands.",
+        "start": 38.06,
+        "end": 78.98,
+        "text": "curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of Congress after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. Democrats say they'll continue",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 64.32,
-      "context_end": 69.16,
-      "answer": "who stepped",
-      "hint": "해당 음성 구간의 표현 · W… S… (2단어)",
+      "context_start": 56.94,
+      "context_end": 60.14,
+      "answer": "after losing",
+      "hint": "해당 음성 구간의 표현 · A… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 67.58,
-      "end": 67.9
+      "start": 58.28,
+      "end": 58.76
     },
     {
-      "sentence": "Ro Khanna says he is considering a ____",
+      "sentence": "died of complications from heart disease. For ____ fans, the name Don",
       "meaning_context": {
-        "start": 75.66,
-        "end": 116.74,
-        "text": "led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News. Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount",
+        "start": 95.64,
+        "end": 136.96,
+        "text": "political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. Don McLean was 81. NPR's Stephen Thompson says McLean died of complications from heart disease. For casual music fans, the name Don McLean boils down to one of the most celebrated songs in the history of folk, pop, and rock music — 1971's American Pie. So by, by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 92.64,
-      "context_end": 96.68,
-      "answer": "presidential run",
-      "hint": "해당 음성 구간의 표현 · P… R… (2단어)",
+      "context_start": 113.06,
+      "context_end": 118.12,
+      "answer": "casual music",
+      "hint": "해당 음성 구간의 표현 · C… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 95.7,
-      "end": 96.68
-    },
-    {
-      "sentence": "passed on a White House run to ____ a campaign for Senate",
-      "meaning_context": {
-        "start": 95.7,
-        "end": 136.24,
-        "text": "presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. Schumer announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives.",
-        "requested_padding_seconds": 20,
-        "source": "automatic_transcription"
-      },
-      "context_start": 113.7,
-      "context_end": 118.04,
-      "answer": "instead mount",
-      "hint": "해당 음성 구간의 표현 · I… M… (2단어)",
-      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 116.1,
+      "start": 115.9,
       "end": 116.74
     },
     {
-      "sentence": "to help bring more fuel to Gaza ____ shortages and continued Israeli",
+      "sentence": "into a larger tale of a society ____ to be spinning out",
       "meaning_context": {
-        "start": 121.1,
-        "end": 161.74,
-        "text": "Schumer announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives. Qatar has stepped in with a stopgap to help bring more fuel to Gaza amid funding shortages and continued Israeli restrictions. NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to",
+        "start": 127.82,
+        "end": 168.92,
+        "text": "by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight-and-a-half-minute classic came to define McLean's career. The song reflected on the deaths of Buddy Holly, Richie Valens, and The Big Bopper, but it also spun out into a larger tale of a society that seemed to be spinning out of control. Don McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 139.0,
-      "context_end": 143.12,
-      "answer": "amid funding",
-      "hint": "해당 음성 구간의 표현 · A… F… (2단어)",
+      "context_start": 146.1,
+      "context_end": 149.64,
+      "answer": "that seemed",
+      "hint": "해당 음성 구간의 표현 · T… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 140.7,
-      "end": 141.42
+      "start": 148.0,
+      "end": 148.8
     },
     {
-      "sentence": "the total collapse of essential services. This ____ is mainly for hospitals.",
+      "sentence": "Thompson and PR News. Wall Street is ____ a day of steep",
       "meaning_context": {
-        "start": 144.46,
-        "end": 185.52,
-        "text": "NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to prevent the total collapse of essential services. This grant, however, is mainly for hospitals. UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for",
+        "start": 146.88,
+        "end": 185.68,
+        "text": "tale of a society that seemed to be spinning out of control. Don McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses following the Federal Reserve's latest hike in interest rates and data from the Labor Department showing inflation in the U.S. economy remains a problem. The Dow and the Nasdaq each lost more than 3 percent yesterday. The S&P 500 shed nearly three. This is NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 161.98,
-      "context_end": 166.76,
-      "answer": "grant however",
-      "hint": "해당 음성 구간의 표현 · G… H… (2단어)",
+      "context_start": 164.14,
+      "context_end": 168.34,
+      "answer": "coming off",
+      "hint": "해당 음성 구간의 표현 · C… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 164.7,
-      "end": 165.38
+      "start": 167.02,
+      "end": 167.5
     },
     {
-      "sentence": "also for critical services in Gaza like ____ and rescue services.",
+      "sentence": "The American Academy of Pediatrics is ____ babies get measles, mumps,",
       "meaning_context": {
-        "start": 167.3,
-        "end": 207.74,
-        "text": "UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for critical services in Gaza like water supply and rescue services. U.N. agencies are calling on Israel to allow in engine oil and solar panels, and permit Gaza's main power plant to resume operations. Aya Bothrawi, NPR News, Dubai. And you're listening to NPR News. The Trump administration has stripped the American Bar",
+        "start": 187.64,
+        "end": 228.32,
+        "text": "The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 185.12,
-      "context_end": 189.08,
-      "answer": "water supply",
-      "hint": "해당 음성 구간의 표현 · W… S… (2단어)",
+      "context_start": 205.08,
+      "context_end": 209.76,
+      "answer": "recommending more",
+      "hint": "해당 음성 구간의 표현 · R… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 186.96,
-      "end": 187.68
+      "start": 207.06,
+      "end": 207.96
+    },
+    {
+      "sentence": "at least a half-dozen states on ____",
+      "meaning_context": {
+        "start": 207.96,
+        "end": 249.46,
+        "text": "babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update",
+        "requested_padding_seconds": 20,
+        "source": "automatic_transcription"
+      },
+      "context_start": 226.26,
+      "context_end": 229.28,
+      "answer": "measles response",
+      "hint": "해당 음성 구간의 표현 · M… R… (2단어)",
+      "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
+      "start": 228.32,
+      "end": 229.28
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 28.88,
-    "end": 90.18,
-    "transcript": "The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News.",
+    "start": 12.62,
+    "end": 110.12,
+    "transcript": "Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81.",
     "keywords": [
       {
-        "label": "china · 중국",
+        "label": "trump · 트럼프",
         "terms": [
-          "china",
-          "chinese",
-          "중국"
+          "trump",
+          "트럼프"
         ]
       },
       {
-        "label": "nvidia · 엔비디아",
+        "label": "support · 지지",
         "terms": [
-          "nvidia",
-          "엔비디아"
+          "support",
+          "지지",
+          "지원"
         ]
       },
       {
-        "label": "resigned · 사임",
+        "label": "president · 대통령",
         "terms": [
-          "resign",
-          "resigned",
-          "resignation",
-          "사임",
-          "사퇴"
+          "president",
+          "대통령"
         ]
       },
       {
-        "label": "financial · 재무",
+        "label": "government · 정부",
         "terms": [
-          "financial",
-          "finance",
-          "재무",
-          "금융"
+          "government",
+          "정부"
         ]
       },
       {
-        "label": "officer · 임원",
+        "label": "military · 군사",
         "terms": [
-          "officer",
-          "executive",
-          "임원",
-          "책임자"
+          "military",
+          "troops",
+          "군사",
+          "군대",
+          "군인"
         ]
       },
       {
-        "label": "company · 기업",
+        "label": "shutdown · 셧다운",
         "terms": [
-          "company",
-          "companies",
-          "기업",
-          "회사"
+          "shutdown",
+          "셧다운",
+          "업무중단",
+          "업무 중단"
         ]
       }
     ],
@@ -208,60 +204,56 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 28.88,
-      "end": 90.18,
-      "transcript": "The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News.",
+      "start": 12.62,
+      "end": 110.12,
+      "transcript": "Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81.",
       "keywords": [
         {
-          "label": "china · 중국",
+          "label": "trump · 트럼프",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
+            "trump",
+            "트럼프"
           ]
         },
         {
-          "label": "nvidia · 엔비디아",
+          "label": "support · 지지",
           "terms": [
-            "nvidia",
-            "엔비디아"
+            "support",
+            "지지",
+            "지원"
           ]
         },
         {
-          "label": "resigned · 사임",
+          "label": "president · 대통령",
           "terms": [
-            "resign",
-            "resigned",
-            "resignation",
-            "사임",
-            "사퇴"
+            "president",
+            "대통령"
           ]
         },
         {
-          "label": "financial · 재무",
+          "label": "government · 정부",
           "terms": [
-            "financial",
-            "finance",
-            "재무",
-            "금융"
+            "government",
+            "정부"
           ]
         },
         {
-          "label": "officer · 임원",
+          "label": "military · 군사",
           "terms": [
-            "officer",
-            "executive",
-            "임원",
-            "책임자"
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         },
         {
-          "label": "company · 기업",
+          "label": "shutdown · 셧다운",
           "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
+            "shutdown",
+            "셧다운",
+            "업무중단",
+            "업무 중단"
           ]
         }
       ],
@@ -270,17 +262,47 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 90.36,
-      "end": 136.24,
-      "transcript": "Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives.",
-      "keywords": [],
+      "start": 187.64,
+      "end": 285.34,
+      "transcript": "The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update from the previous recommendation of 12 to 15 months. health experts say two doses remain nearly 100 percent effective at preventing measles. For NPR News, I'm Jess Mador in Atlanta. The oldest son of former NBA star Dwayne Wade has pleaded not guilty to three charges that include attempted murder. According to court documents, Zaire Wade was involved in an altercation with his girlfriend in Los Angeles. was back in June. The 24-year-old has been playing basketball professionally in Africa. I'm Dave Mattingly in Washington.",
+      "keywords": [
+        {
+          "label": "court · 법원",
+          "terms": [
+            "court",
+            "judge",
+            "법원",
+            "판사"
+          ]
+        },
+        {
+          "label": "killed · 사망",
+          "terms": [
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
+          ]
+        },
+        {
+          "label": "health · 건강",
+          "terms": [
+            "health",
+            "건강",
+            "보건"
+          ]
+        }
+      ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Google Workspace with Gemini, one subscription that does it all. Personalized AI and premium business versions of Gmail, Google Docs, Drive, and more. Try it free for 14 days at goo.gle slash Workspace with Gemini. This is NPR News Now. The latest headlines every hour. Live from NPR News, I'm Giles Snyder. The embattled chip maker, Nvidia slash CEO Jensen Huang's salary to $1 when the board reinstated him last month. had resigned 11 days earlier in a snowballing scandal around his extramarital affairs, including with a woman who has ties to Chinese intelligence. Here's NPR's John Ruich reporting. The company made the disclosure in financial filings with the Securities and Exchange Commission. It said Huang forfeited 189 million dollars in share awards when he stepped down, and the company offered multi-million dollar retention bonuses to other executives at the time, including Chief Financial Officer Colette Kress, who stepped in as interim CEO. NVIDIA's share price has fallen by more than 40 percent since the beginning of October, and the turmoil at the top has led it to declare in one of the filings that certain prior financial reports should no longer be relied upon. Huang is set to make a third appearance this month on Capitol Hill Thursday as the national security scandal expands. John Ruich, NPR News. Democratic California Congressman Ro Khanna says he is considering a presidential run in 2028. I will make a personal decision over the Christmas holidays and I will announce that what I decide sometime early next year. Congressman Khanna spoke at the National Press Club a day after New York Congresswoman Alexandria Ocasio-Cortez passed on a White House run to instead mount a campaign for Senate Democratic leader Chuck Schumer's seat. announced his retirement over the weekend when his current term expires. Her decision leaves the progressive lane in the Democratic presidential primary open. Khanna said he feels a responsibility to check that there would be a clear path to victory for progressives. Qatar has stepped in with a stopgap to help bring more fuel to Gaza amid funding shortages and continued Israeli restrictions. NPR's Aya Patraoui reports the Health Ministry had been raising the alarm warning that without more fuel, critical wards and hospitals and auctions and supplies would shut down. Gaza's Health Ministry says Qatar in coordination with the UN will support hospitals with 150,000 liters of fuel to prevent the total collapse of essential services. This grant, however, is mainly for hospitals. UK-based health provider Medical Aid for Palestinians says they are having to buy fuel for generators at their Gaza clinics from the commercial market, where prices are exorbitantly high due to the extreme shortages. The UN says it urgently needs $11 million a month for fuel, not only for hospitals but also for critical services in Gaza like water supply and rescue services. U.N. agencies are calling on Israel to allow in engine oil and solar panels, and permit Gaza's main power plant to resume operations. Aya Bothrawi, NPR News, And you're listening to NPR News. The Trump administration has stripped the American Bar Association of its role in accrediting law schools. The Education Department posted a letter to its website Wednesday saying the ABA's role as the federal government's primary accreditor has been immediately terminated. department says the ABA's legal education division have been too slow to revoke diversity requirements. The decision leaves law schools without a dedicated federal accreditor, which is required for students to receive federal financial aid, however the education department says there will be no immediate disruption. Prediction markets like Kalshe and Polymarket have shuttered their betting platforms in Utah after the state's Attorney General threatened criminal prosecution. Polymarket now suing Utah for violating the first amendment. Here's NPR's Luke Garrett. Polymarket is making a novel legal argument. Bets on elections and sports are protected by the first amendment. Company lawyers argue prediction market bets, which number in the billions are an expression of protected speech. Polymarket calls itself a publisher and is asking a judge to allow it to operate in Utah. This fall, While Utah's Attorney General threatened prediction markets with criminal prosecution for allowing its residents to gamble, something the state constitution bans, Polymarket and its rival Cauchy deny being gambling companies, but both have closed their markets in Utah. This First Amendment argument by Polymarket underlines the significant legal pressure prediction markets face. Many states are suing these new companies for skirting gambling rules. Luke Garrett, NPR News, Washington. And I'm Snyder. This is NPR News. Download Jerry today.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dave Mattingly. Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81. NPR's Stephen Thompson says McLean died of complications from heart disease. For casual music fans, the name Don McLean boils down to one of the most celebrated songs in the history of folk, pop, and rock music — 1971's American Pie. So by, by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight-and-a-half-minute classic came to define McLean's career. The song reflected on the deaths of Buddy Holly, Richie Valens, and The Big Bopper, but it also spun out into a larger tale of a society that seemed to be spinning out of control. McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses following the Federal Reserve's latest hike in interest rates and data from the Labor Department showing inflation in the U.S. economy remains a problem. The Dow and the Nasdaq each lost more than 3 percent yesterday. The S&P 500 shed nearly three. This is NPR News. The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update from the previous recommendation of 12 to 15 months. health experts say two doses remain nearly 100 percent effective at preventing measles. For NPR News, I'm Jess Mador in Atlanta. The oldest son of former NBA star Dwayne Wade has pleaded not guilty to three charges that include attempted murder. According to court documents, Zaire Wade was involved in an altercation with his girlfriend in Los Angeles. was back in June. The 24-year-old has been playing basketball professionally in Africa. I'm Dave Mattingly in Washington. This message comes from Grow Therapy. You're ready to start therapy. Now you need to find the right therapist. Grow Therapy makes that easy by recommending therapists with the right experience based on exactly what you're looking for. Because having the right outside perspective makes all the difference in seeing progress and change in your life. Grow Therapy accepts most major insurance plans, so your sessions are likely covered. Find your perfect therapist at GrowTherapy.com slash NPR. Availability and coverage vary by state and insurance plan.",
     "start": 0.0,
-    "end": 331.8,
+    "end": 317.54,
     "kind": "full_broadcast"
   }
 }
