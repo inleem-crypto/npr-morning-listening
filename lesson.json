@@ -1,5 +1,5 @@
 {
-  "title": "5am ET, December 11 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "5am ET, December 12 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,167 +10,145 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-11T10:13:33.667366+00:00",
+  "generated_at": "2026-12-12T10:34:16.813890+00:00",
   "episode": {
-    "id": "9dfbd4ce-023f-4ab4-a38b-faf5e5111fc2",
-    "title": "5am ET, December 11 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d035d06d8372a7e8a8b40725d7e2beec882c15313deb770ca48d437558c656ae.mp3",
-    "date": "2026-12-11T10:09:40+00:00",
+    "id": "c7da064e-8618-405e-8786-6cc59c0e08b4",
+    "title": "5am ET, December 12 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d411f285975ae46047c2fd4d40c1185eb4457b01241b59394a92f60ba8215d67.mp3",
+    "date": "2026-12-12T10:09:45+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b40c7db4-9723-421c-bb99-1999ddd2bcc7/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b40c7db4-9723-421c-bb99-1999ddd2bcc7&feed=O9WlY7a5&t=podcast&e=nx-s1-20261211-0500-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "d035d06d8372a7e8a8b40725d7e2beec882c15313deb770ca48d437558c656ae"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/44ed6219-52cb-4879-9cf7-944deb549273/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=44ed6219-52cb-4879-9cf7-944deb549273&feed=O9WlY7a5&t=podcast&e=nx-s1-20261212-0500-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "d411f285975ae46047c2fd4d40c1185eb4457b01241b59394a92f60ba8215d67"
   },
   "items": [
     {
-      "sentence": "Senate Majority Leader John Thune ____",
+      "sentence": "that makes military and commercial explosives. Serbian ____ report the explosion occurred",
       "meaning_context": {
-        "start": 7.88,
-        "end": 48.64,
-        "text": "Live from NPR News in Washington, I'm Dave Mattingly. Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Senate Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. The House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says",
+        "start": 24.3,
+        "end": 65.36,
+        "text": "have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, roughly 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. City officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 25.96,
-      "context_end": 28.44,
-      "answer": "tried unsuccessfully",
-      "hint": "해당 음성 구간의 표현 · T… U… (2단어)",
+      "context_start": 40.38,
+      "context_end": 46.64,
+      "answer": "state media",
+      "hint": "주의 관련 표현 · S… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 27.32,
-      "end": 28.44
+      "start": 44.32,
+      "end": 45.1
     },
     {
-      "sentence": "is on his way out of Congress ____ a primary challenge to",
+      "sentence": "Department said it is leading a federal ____ into the unemployment insurance",
       "meaning_context": {
-        "start": 38.06,
-        "end": 78.98,
-        "text": "curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of Congress after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. Democrats say they'll continue",
+        "start": 99.4,
+        "end": 140.74,
+        "text": "states to be prepared, better coordinated, and more effective in combating future threats. The Department of Management will serve as the central hub for cascading impacts of current and future cyber incidents. The U.S. Labor Department said it is leading a federal criminal investigation into the unemployment insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, the Senate signed off on a short-term funding",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 56.94,
-      "context_end": 60.14,
-      "answer": "after losing",
-      "hint": "해당 음성 구간의 표현 · A… L… (2단어)",
+      "context_start": 117.4,
+      "context_end": 122.46,
+      "answer": "criminal investigation",
+      "hint": "조사 관련 표현 · C… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 58.28,
-      "end": 58.76
+      "start": 119.48,
+      "end": 120.68
     },
     {
-      "sentence": "died of complications from heart disease. For ____ fans, the name Don",
+      "sentence": "on a short-term funding extension that ____ by the House of",
       "meaning_context": {
-        "start": 95.64,
-        "end": 136.96,
-        "text": "political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. Don McLean was 81. NPR's Stephen Thompson says McLean died of complications from heart disease. For casual music fans, the name Don McLean boils down to one of the most celebrated songs in the history of folk, pop, and rock music — 1971's American Pie. So by, by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight",
+        "start": 121.82,
+        "end": 162.56,
+        "text": "insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, the Senate signed off on a short-term funding extension that was passed by the House of Representatives. NPR's Sam Gringlass has details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 113.06,
-      "context_end": 118.12,
-      "answer": "casual music",
-      "hint": "해당 음성 구간의 표현 · C… M… (2단어)",
+      "context_start": 139.36,
+      "context_end": 143.28,
+      "answer": "was passed",
+      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 115.9,
-      "end": 116.74
+      "start": 141.96,
+      "end": 142.42
     },
     {
-      "sentence": "into a larger tale of a society ____ to be spinning out",
+      "sentence": "host of other year-end priorities. Lawmakers ____ to get a bipartisan",
       "meaning_context": {
-        "start": 127.82,
-        "end": 168.92,
-        "text": "by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight-and-a-half-minute classic came to define McLean's career. The song reflected on the deaths of Buddy Holly, Richie Valens, and The Big Bopper, but it also spun out into a larger tale of a society that seemed to be spinning out of control. Don McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses",
+        "start": 146.38,
+        "end": 185.58,
+        "text": "details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left in session to deal with a whole host of other year-end priorities. Lawmakers seem poised to get a bipartisan farm bill across the finish line, but other items are in peril, like the annual defense policy bill, money the White House wants to replenish munitions and boost aviation safety, and the renewal of a key government spy tool. Sam Greenglass, NPR News, the Capitol. And from Washington, you're listening to NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 146.1,
-      "context_end": 149.64,
-      "answer": "that seemed",
-      "hint": "해당 음성 구간의 표현 · T… S… (2단어)",
+      "context_start": 164.12,
+      "context_end": 168.1,
+      "answer": "seem poised",
+      "hint": "해당 음성 구간의 표현 · S… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 148.0,
-      "end": 148.8
+      "start": 166.72,
+      "end": 167.3
     },
     {
-      "sentence": "Thompson and PR News. Wall Street is ____ a day of steep",
+      "sentence": "community Friday. The attack occurred in the ____ of the city's Islamic",
       "meaning_context": {
-        "start": 146.88,
-        "end": 185.68,
-        "text": "tale of a society that seemed to be spinning out of control. Don McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses following the Federal Reserve's latest hike in interest rates and data from the Labor Department showing inflation in the U.S. economy remains a problem. The Dow and the Nasdaq each lost more than 3 percent yesterday. The S&P 500 shed nearly three. This is NPR News.",
+        "start": 183.86,
+        "end": 224.94,
+        "text": "you're listening to NPR News. A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 164.14,
-      "context_end": 168.34,
-      "answer": "coming off",
-      "hint": "해당 음성 구간의 표현 · C… O… (2단어)",
+      "context_start": 200.86,
+      "context_end": 205.68,
+      "answer": "parking lot",
+      "hint": "해당 음성 구간의 표현 · P… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 167.02,
-      "end": 167.5
+      "start": 203.7,
+      "end": 204.4
     },
     {
-      "sentence": "The American Academy of Pediatrics is ____ babies get measles, mumps,",
+      "sentence": "from $650 in 2010. Low-income countries ____ $9, a number that's",
       "meaning_context": {
-        "start": 187.64,
-        "end": 228.32,
-        "text": "The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on",
+        "start": 225.96,
+        "end": 267.04,
+        "text": "per person on health care. This according to a report from the WHO, NPR's Jonathan Lambert reports the discrepancy is growing. High-income countries spend a lot on health care. In 2024, those governments spent nearly $3,000 per person each year, up from $650 in 2010. Low-income countries spend just $9, a number that's been stagnant over that period. For families in low-income countries, that means they pay roughly half of health expenses out of pocket. The report outlines many reasons for this discrepancy, including rising debt payments and lagging domestic revenue for lower-income countries. Global cuts to foreign assistance threatened to exacerbate the situation, since such",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 205.08,
-      "context_end": 209.76,
-      "answer": "recommending more",
-      "hint": "해당 음성 구간의 표현 · R… M… (2단어)",
+      "context_start": 242.78,
+      "context_end": 248.76,
+      "answer": "spend just",
+      "hint": "해당 음성 구간의 표현 · S… J… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 207.06,
-      "end": 207.96
+      "start": 246.28,
+      "end": 247.04
     },
     {
-      "sentence": "at least a half-dozen states on ____",
+      "sentence": "and abundant table spreads, even the most ____ routines can get disrupted",
       "meaning_context": {
-        "start": 207.96,
-        "end": 249.46,
-        "text": "babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update",
+        "start": 274.56,
+        "end": 315.34,
+        "text": "Jonathan Lambert, NPR News. Netflix has won the bidding rights to stream the 2030 and 2034 Men's World Soccer Tournament. I'm Dan Roman, NPR News, in Washington. Support for INB. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 226.26,
-      "context_end": 229.28,
-      "answer": "measles response",
-      "hint": "해당 음성 구간의 표현 · M… R… (2단어)",
+      "context_start": 292.4,
+      "context_end": 296.52,
+      "answer": "solid wellness",
+      "hint": "해당 음성 구간의 표현 · S… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 228.32,
-      "end": 229.28
+      "start": 294.56,
+      "end": 295.32
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 12.62,
-    "end": 110.12,
-    "transcript": "Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81.",
+    "start": 11.08,
+    "end": 105.66,
+    "transcript": "A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats.",
     "keywords": [
-      {
-        "label": "trump · 트럼프",
-        "terms": [
-          "trump",
-          "트럼프"
-        ]
-      },
-      {
-        "label": "support · 지지",
-        "terms": [
-          "support",
-          "지지",
-          "지원"
-        ]
-      },
-      {
-        "label": "president · 대통령",
-        "terms": [
-          "president",
-          "대통령"
-        ]
-      },
       {
         "label": "government · 정부",
         "terms": [
@@ -189,12 +167,21 @@
         ]
       },
       {
-        "label": "shutdown · 셧다운",
+        "label": "company · 기업",
         "terms": [
-          "shutdown",
-          "셧다운",
-          "업무중단",
-          "업무 중단"
+          "company",
+          "companies",
+          "기업",
+          "회사"
+        ]
+      },
+      {
+        "label": "attack · 공격",
+        "terms": [
+          "attack",
+          "attacks",
+          "공격",
+          "공습"
         ]
       }
     ],
@@ -204,32 +191,10 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 12.62,
-      "end": 110.12,
-      "transcript": "Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81.",
+      "start": 11.08,
+      "end": 105.66,
+      "transcript": "A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats.",
       "keywords": [
-        {
-          "label": "trump · 트럼프",
-          "terms": [
-            "trump",
-            "트럼프"
-          ]
-        },
-        {
-          "label": "support · 지지",
-          "terms": [
-            "support",
-            "지지",
-            "지원"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
-          ]
-        },
         {
           "label": "government · 정부",
           "terms": [
@@ -248,12 +213,21 @@
           ]
         },
         {
-          "label": "shutdown · 셧다운",
+          "label": "company · 기업",
           "terms": [
-            "shutdown",
-            "셧다운",
-            "업무중단",
-            "업무 중단"
+            "company",
+            "companies",
+            "기업",
+            "회사"
+          ]
+        },
+        {
+          "label": "attack · 공격",
+          "terms": [
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
           ]
         }
       ],
@@ -262,17 +236,15 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 187.64,
-      "end": 285.34,
-      "transcript": "The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update from the previous recommendation of 12 to 15 months. health experts say two doses remain nearly 100 percent effective at preventing measles. For NPR News, I'm Jess Mador in Atlanta. The oldest son of former NBA star Dwayne Wade has pleaded not guilty to three charges that include attempted murder. According to court documents, Zaire Wade was involved in an altercation with his girlfriend in Los Angeles. was back in June. The 24-year-old has been playing basketball professionally in Africa. I'm Dave Mattingly in Washington.",
+      "start": 187.58,
+      "end": 227.42,
+      "transcript": "A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300 times more per person on health care.",
       "keywords": [
         {
-          "label": "court · 법원",
+          "label": "police · 경찰",
           "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
+            "police",
+            "경찰"
           ]
         },
         {
@@ -294,15 +266,24 @@
             "건강",
             "보건"
           ]
+        },
+        {
+          "label": "attack · 공격",
+          "terms": [
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
+          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dave Mattingly. Congress has until late tonight to fund the government and avoid a shutdown. The Senate is expected to vote today on a short-term spending bill that funds the government through mid-March. The measure cleared the House on Wednesday. Majority Leader John Thune tried unsuccessfully to include funding for the war in Iran as well as a multi-year farm bill and a measure to fund the government. House has passed another resolution that seeks to curb President Trump's ability to press the war with Iran. The House has approved such resolutions several times. The measure now heads to the Senate where NPR's Eric McDaniel says passage is not expected. The measure was sponsored by Representative Thomas Massey. The Kentucky Republican, a Trump antagonist and congressional powers booster, is on his way out of after losing a primary challenge to a Trump-backed opponent. Four other Republicans joined with Democrats to pass the war power's measure, which is largely symbolic. Though Congress has the power to regulate military conflict, the Senate is unlikely to take up the measure, but just days left on its legislative calendar. Not to mention, the bill lacks the needed support to overcome a presidential veto. say they'll continue the effort to end the war in the new year. McDaniel, News, In Israel, Gaddi Eisenkot has been sworn in as the country's new prime minister, After unseating Benjamin Netanyahu and his far-right government, Eisenhower takes over with a coalition of left, center, and right-wing political parties, as well as an ultra-Orthodox Jewish party. Netanyahu has been a strong ally of President Trump in the war with Iran. The singer behind the 1970s hit song American Pie has died. McLean was 81. NPR's Stephen Thompson says McLean died of complications from heart disease. For casual music fans, the name Don McLean boils down to one of the most celebrated songs in the history of folk, pop, and rock music — 1971's American Pie. So by, by Miss American Pie I drove my Chevy to the levee, but the levee was dry. That eight-and-a-half-minute classic came to define McLean's career. The song reflected on the deaths of Buddy Holly, Richie Valens, and The Big Bopper, but it also spun out into a larger tale of a society that seemed to be spinning out of control. McLean's career extended well beyond that song, through other hits such as Vincent and a cover of Roy Orbison's Crying. McLean's last album, American Boys, came out in 2024. Stephen Thompson and PR News. Wall Street is coming off a day of steep losses following the Federal Reserve's latest hike in interest rates and data from the Labor Department showing inflation in the U.S. economy remains a problem. The Dow and the Nasdaq each lost more than 3 percent yesterday. The S&P 500 shed nearly three. This is NPR News. The state of Florida has carried out its 22nd execution of a death row inmate this year. That's a record for the state. 80-year-old Willie Seth Crane, Jr. was put to death by lethal injection. he was convicted of killing a 7-year-old girl in Hillsborough County back in 1998. The American Academy of Pediatrics is recommending more babies get measles, mumps, and rubella shots earlier. Jess Maydor with member station WABE says a nonprofit authorized by Congress to assist the Centers for Disease Control and Prevention is helping states with their public health programs. The CDC Foundation is already assisting at least a half-dozen states on measles response, including contact tracing and communications. The measles outbreak has seen nearly 7,000 cases in the U.S. this year, according to the Centers for Disease Control and Prevention. Now, the pediatrician's group recommends the first of two measles, mumps, and rubella shots for babies 6 to 11 months old, an update from the previous recommendation of 12 to 15 months. health experts say two doses remain nearly 100 percent effective at preventing measles. For NPR News, I'm Jess Mador in Atlanta. The oldest son of former NBA star Dwayne Wade has pleaded not guilty to three charges that include attempted murder. According to court documents, Zaire Wade was involved in an altercation with his girlfriend in Los Angeles. was back in June. The 24-year-old has been playing basketball professionally in Africa. I'm Dave Mattingly in Washington. This message comes from Grow Therapy. You're ready to start therapy. Now you need to find the right therapist. Grow Therapy makes that easy by recommending therapists with the right experience based on exactly what you're looking for. Because having the right outside perspective makes all the difference in seeing progress and change in your life. Grow Therapy accepts most major insurance plans, so your sessions are likely covered. Find your perfect therapist at GrowTherapy.com slash NPR. Availability and coverage vary by state and insurance plan.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dan Runran. A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats. The Department of Management will serve as the central hub for cascading impacts of current and future cyber incidents. U.S. Labor Department said it is leading a federal criminal investigation into the unemployment insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, Senate signed off on a short-term funding extension that was passed by the House of Representatives. NPR's Sam Gringlass has details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left in session to deal with a whole host of other year-end priorities. Lawmakers seem poised to get a bipartisan farm bill across the finish line, but other items are in peril, like the annual defense policy bill, money the White House wants to replenish munitions and boost aviation safety, and the renewal of a key government spy tool. Sam Greenglass, NPR News, the Capitol. And from Washington, you're listening to NPR News. A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300 times more per person on health care. This according to a report from the WHO, NPR's Jonathan Lambert reports the discrepancy is growing. High-income countries spend a lot on health care. In 2024, those governments spent nearly $3,000 per person each year, up from $650 in 2010. Low-income countries spend just $9, a number that's been stagnant over that period. For families in low-income countries, that means they pay roughly half of health expenses out of pocket. The report outlines many reasons for this discrepancy, including rising debt payments and lagging domestic revenue for lower-income countries. cuts to foreign assistance threatened to exacerbate the situation, since such aid was helping make up for the lack of domestic spending. To respond, WHO is calling on governments to boost health care budgets. Jonathan Lambert, NPR News. Netflix has won the bidding rights to stream the 2030 and 2034 Men's World Soccer Tournament. I'm Dan Roman, NPR News, in Washington. Support for INB. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V-A dot com. Code NPR.",
     "start": 0.0,
-    "end": 317.54,
+    "end": 316.98,
     "kind": "full_broadcast"
   }
 }
