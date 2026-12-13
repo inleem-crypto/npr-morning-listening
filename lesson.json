@@ -1,5 +1,5 @@
 {
-  "title": "5am ET, December 12 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "3am ET, December 13 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,160 +10,185 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-12T10:34:16.813890+00:00",
+  "generated_at": "2026-12-13T08:34:01.839635+00:00",
   "episode": {
-    "id": "c7da064e-8618-405e-8786-6cc59c0e08b4",
-    "title": "5am ET, December 12 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d411f285975ae46047c2fd4d40c1185eb4457b01241b59394a92f60ba8215d67.mp3",
-    "date": "2026-12-12T10:09:45+00:00",
+    "id": "f739a94d-2ef0-4e6d-8140-9a0d97f5e7b4",
+    "title": "3am ET, December 13 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/3e3155969573e2648b5d8ae46f177a276eeae8bd280f5c418181ca07887531a4.mp3",
+    "date": "2026-12-13T08:09:38+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/44ed6219-52cb-4879-9cf7-944deb549273/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=44ed6219-52cb-4879-9cf7-944deb549273&feed=O9WlY7a5&t=podcast&e=nx-s1-20261212-0500-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "d411f285975ae46047c2fd4d40c1185eb4457b01241b59394a92f60ba8215d67"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fd5a3b53-e930-440a-a90a-46597715a0e9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=fd5a3b53-e930-440a-a90a-46597715a0e9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261213-0300-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "3e3155969573e2648b5d8ae46f177a276eeae8bd280f5c418181ca07887531a4"
   },
   "items": [
     {
-      "sentence": "that makes military and commercial explosives. Serbian ____ report the explosion occurred",
+      "sentence": "judge says the injunction will preserve what ____ the relative positions of",
       "meaning_context": {
-        "start": 24.3,
-        "end": 65.36,
-        "text": "have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, roughly 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. City officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,",
+        "start": 4.78,
+        "end": 45.54,
+        "text": "headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 40.38,
-      "context_end": 46.64,
-      "answer": "state media",
-      "hint": "주의 관련 표현 · S… M… (2단어)",
+      "context_start": 23.18,
+      "context_end": 27.02,
+      "answer": "she called",
+      "hint": "해당 음성 구간의 표현 · S… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 44.32,
-      "end": 45.1
+      "start": 25.22,
+      "end": 25.62
     },
     {
-      "sentence": "Department said it is leading a federal ____ into the unemployment insurance",
+      "sentence": "want to see it everywhere. Fence-added ____ the workers they employ",
       "meaning_context": {
-        "start": 99.4,
-        "end": 140.74,
-        "text": "states to be prepared, better coordinated, and more effective in combating future threats. The Department of Management will serve as the central hub for cascading impacts of current and future cyber incidents. The U.S. Labor Department said it is leading a federal criminal investigation into the unemployment insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, the Senate signed off on a short-term funding",
+        "start": 50.72,
+        "end": 92.26,
+        "text": "companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the financial services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 117.4,
-      "context_end": 122.46,
-      "answer": "criminal investigation",
-      "hint": "조사 관련 표현 · C… I… (2단어)",
+      "context_start": 68.74,
+      "context_end": 73.06,
+      "answer": "businesses and",
+      "hint": "해당 음성 구간의 표현 · B… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 119.48,
-      "end": 120.68
+      "start": 71.14,
+      "end": 72.08
     },
     {
-      "sentence": "on a short-term funding extension that ____ by the House of",
+      "sentence": "everybody. And he inspired me and he ____ than me.",
       "meaning_context": {
-        "start": 121.82,
-        "end": 162.56,
-        "text": "insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, the Senate signed off on a short-term funding extension that was passed by the House of Representatives. NPR's Sam Gringlass has details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left",
+        "start": 101.44,
+        "end": 141.94,
+        "text": "attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him. He was the groove for me, for my immediate family, with my mom, who kept everybody together. He the one who spoke life and to everybody. And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 139.36,
-      "context_end": 143.28,
-      "answer": "was passed",
-      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
+      "context_start": 119.3,
+      "context_end": 122.38,
+      "answer": "was younger",
+      "hint": "해당 음성 구간의 표현 · W… Y… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 141.96,
-      "end": 142.42
+      "start": 121.66,
+      "end": 122.06
     },
     {
-      "sentence": "host of other year-end priorities. Lawmakers ____ to get a bipartisan",
+      "sentence": "from Commerce Secretary Howard Lutnick over China's ____ of Nvidia chips, and",
       "meaning_context": {
-        "start": 146.38,
-        "end": 185.58,
-        "text": "details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left in session to deal with a whole host of other year-end priorities. Lawmakers seem poised to get a bipartisan farm bill across the finish line, but other items are in peril, like the annual defense policy bill, money the White House wants to replenish munitions and boost aviation safety, and the renewal of a key government spy tool. Sam Greenglass, NPR News, the Capitol. And from Washington, you're listening to NPR News.",
+        "start": 120.5,
+        "end": 161.06,
+        "text": "And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips, and Piers Raphael Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 164.12,
-      "context_end": 168.1,
-      "answer": "seem poised",
-      "hint": "해당 음성 구간의 표현 · S… P… (2단어)",
+      "context_start": 137.08,
+      "context_end": 142.52,
+      "answer": "apparent smuggling",
+      "hint": "해당 음성 구간의 표현 · A… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 166.72,
-      "end": 167.3
+      "start": 140.08,
+      "end": 140.98
     },
     {
-      "sentence": "community Friday. The attack occurred in the ____ of the city's Islamic",
+      "sentence": "we'll find out what's happening at the ____",
       "meaning_context": {
-        "start": 183.86,
-        "end": 224.94,
-        "text": "you're listening to NPR News. A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300",
+        "start": 143.14,
+        "end": 184.2,
+        "text": "Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week we'll find out what's happening at the wholesale level. We'll also get housing data, including pending home sales, as well as the latest on retail sales. But the big event will likely be Howard Lutnick's appearance before the Senate Banking Committee. The Commerce Secretary has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 200.86,
-      "context_end": 205.68,
-      "answer": "parking lot",
-      "hint": "해당 음성 구간의 표현 · P… L… (2단어)",
+      "context_start": 161.06,
+      "context_end": 164.16,
+      "answer": "wholesale level",
+      "hint": "해당 음성 구간의 표현 · W… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 203.7,
-      "end": 204.4
+      "start": 163.18,
+      "end": 164.16
     },
     {
-      "sentence": "from $650 in 2010. Low-income countries ____ $9, a number that's",
+      "sentence": "on this year's recipient of college football's ____ honor. Ohio State's Jeremiah",
       "meaning_context": {
-        "start": 225.96,
-        "end": 267.04,
-        "text": "per person on health care. This according to a report from the WHO, NPR's Jonathan Lambert reports the discrepancy is growing. High-income countries spend a lot on health care. In 2024, those governments spent nearly $3,000 per person each year, up from $650 in 2010. Low-income countries spend just $9, a number that's been stagnant over that period. For families in low-income countries, that means they pay roughly half of health expenses out of pocket. The report outlines many reasons for this discrepancy, including rising debt payments and lagging domestic revenue for lower-income countries. Global cuts to foreign assistance threatened to exacerbate the situation, since such",
+        "start": 177.24,
+        "end": 218.3,
+        "text": "has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in China. You're listening to NPR. For just the fifth time, a true wide receiver has won the Heisman Trophy. NPR's Matt Cherry has more on this year's recipient of college football's top individual honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 242.78,
-      "context_end": 248.76,
-      "answer": "spend just",
-      "hint": "해당 음성 구간의 표현 · S… J… (2단어)",
+      "context_start": 194.92,
+      "context_end": 200.08,
+      "answer": "top individual",
+      "hint": "해당 음성 구간의 표현 · T… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 246.28,
-      "end": 247.04
+      "start": 197.3,
+      "end": 198.1
     },
     {
-      "sentence": "and abundant table spreads, even the most ____ routines can get disrupted",
+      "sentence": "another Heisman-winning receiver, Desmond Howard. Smith ____ performances in part to",
       "meaning_context": {
-        "start": 274.56,
-        "end": 315.34,
-        "text": "Jonathan Lambert, NPR News. Netflix has won the bidding rights to stream the 2030 and 2034 Men's World Soccer Tournament. I'm Dan Roman, NPR News, in Washington. Support for INB. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V",
+        "start": 198.1,
+        "end": 239.06,
+        "text": "honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith credits his performances in part to his mother, who has been undergoing cancer treatments for the past two years. He beat out three quarterbacks for the Heisman, Devin Dampier of Utah, Gio Lopez of Wake Forest, and Darien Mensa of Miami. Smith is expected to be one of the top picks in next spring's NFL Draft. Matt Sherry, NPR",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 292.4,
-      "context_end": 296.52,
-      "answer": "solid wellness",
-      "hint": "해당 음성 구간의 표현 · S… W… (2단어)",
+      "context_start": 214.62,
+      "context_end": 220.32,
+      "answer": "credits his",
+      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 294.56,
-      "end": 295.32
+      "start": 218.3,
+      "end": 218.88
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.08,
-    "end": 105.66,
-    "transcript": "A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats.",
+    "start": 12.68,
+    "end": 111.8,
+    "transcript": "It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him.",
     "keywords": [
       {
-        "label": "government · 정부",
+        "label": "trump · 트럼프",
         "terms": [
-          "government",
-          "정부"
+          "trump",
+          "트럼프"
         ]
       },
       {
-        "label": "military · 군사",
+        "label": "summit · 정상회담",
         "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
+          "summit",
+          "summits",
+          "정상회담",
+          "정상 회담",
+          "정상회의",
+          "정상 회의"
+        ]
+      },
+      {
+        "label": "support · 지지",
+        "terms": [
+          "support",
+          "지지",
+          "지원"
+        ]
+      },
+      {
+        "label": "president · 대통령",
+        "terms": [
+          "president",
+          "대통령"
+        ]
+      },
+      {
+        "label": "court · 법원",
+        "terms": [
+          "court",
+          "judge",
+          "법원",
+          "판사"
         ]
       },
       {
@@ -174,15 +199,6 @@
           "기업",
           "회사"
         ]
-      },
-      {
-        "label": "attack · 공격",
-        "terms": [
-          "attack",
-          "attacks",
-          "공격",
-          "공습"
-        ]
       }
     ],
     "boundary": "reporter_handoff_estimate"
@@ -191,25 +207,50 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.08,
-      "end": 105.66,
-      "transcript": "A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats.",
+      "start": 12.68,
+      "end": 111.8,
+      "transcript": "It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him.",
       "keywords": [
         {
-          "label": "government · 정부",
+          "label": "trump · 트럼프",
           "terms": [
-            "government",
-            "정부"
+            "trump",
+            "트럼프"
           ]
         },
         {
-          "label": "military · 군사",
+          "label": "summit · 정상회담",
           "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "summit",
+            "summits",
+            "정상회담",
+            "정상 회담",
+            "정상회의",
+            "정상 회의"
+          ]
+        },
+        {
+          "label": "support · 지지",
+          "terms": [
+            "support",
+            "지지",
+            "지원"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        },
+        {
+          "label": "court · 법원",
+          "terms": [
+            "court",
+            "judge",
+            "법원",
+            "판사"
           ]
         },
         {
@@ -220,15 +261,6 @@
             "기업",
             "회사"
           ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
@@ -236,17 +268,10 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 187.58,
-      "end": 227.42,
-      "transcript": "A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300 times more per person on health care.",
+      "start": 239.42,
+      "end": 284.96,
+      "transcript": "The world's oldest person has died at the age of 117, British super-centigenarian Ethel Caterham died at the care home where she's lived in Lightwater, about 30 miles outside of London. LongevaQuest, an organization that tracks people 110 and older around the world, reported Caterham's death. She was born in 1909, five years before the outbreak of World War I. Her three grandchildren said she had been truly inspiring and will be missed by all. Longeva Quest said the world's oldest person now is 116-year-old Pennsylvania resident, Naomi Whitehead. She was born in 1910. Linda Kenyon, NPR News in Washington.",
       "keywords": [
-        {
-          "label": "police · 경찰",
-          "terms": [
-            "police",
-            "경찰"
-          ]
-        },
         {
           "label": "killed · 사망",
           "terms": [
@@ -258,32 +283,15 @@
             "숨졌",
             "사살"
           ]
-        },
-        {
-          "label": "health · 건강",
-          "terms": [
-            "health",
-            "건강",
-            "보건"
-          ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Dan Runran. A massive explosion at a defense industry factory in Serbia has injured hundreds of people and destroyed homes in the suburb of the capital, Belgrade. NPR's Joanna Cassisis reports from Kyiv authorities have declared a state of emergency and are evacuating residents of the town. City authorities told the Reuters news agency that the blast originated in the town of Barrech, 18 miles southwest of Belgrade. It's home to a company founded in 1938 that makes military and commercial explosives. Serbian state media report the explosion occurred at around 3.40 a.m. local time. Fire erupted, engulfing nearby buildings, firefighters and emergency workers are on the scene. officials told state media they are evacuating everyone in the town of Baruch because of fears of more explosions. Joanna Kajkisas, NPR News,.I.V. Maryland is the first state in the nation to declare an emergency over recent cyber attacks that have hit government agency websites across the nation. Maryland is one of more than a dozen states whose unemployment insurance portal had to be taken down because of attacks believed to have been assisted by AI tools. Maryland's Governor Wes Moore says he's deploying cybersecurity experts from the state's National Guard to assist in fighting the hacking and he's calling on the federal government to do more to regulate AI. Position our states to be prepared, better coordinated, and more effective in combating future threats. The Department of Management will serve as the central hub for cascading impacts of current and future cyber incidents. U.S. Labor Department said it is leading a federal criminal investigation into the unemployment insurance attacks and coordinating a response with other government agencies. These systems were shut down, meaning people could not file for unemployment benefits. Congress has averted a government shutdown with barely any time to spare ahead of the midnight deadline. In the bipartisan vote, Senate signed off on a short-term funding extension that was passed by the House of Representatives. NPR's Sam Gringlass has details. The stopgap measure will keep funding flowing through mid-March, and also includes funding for veterans affairs, military construction, and the legislative branch through September. This was not the sweeping mega bill that Senate Majority Leader John Thune wanted, which means Congress now has just a week left in session to deal with a whole host of other year-end priorities. Lawmakers seem poised to get a bipartisan farm bill across the finish line, but other items are in peril, like the annual defense policy bill, money the White House wants to replenish munitions and boost aviation safety, and the renewal of a key government spy tool. Sam Greenglass, NPR News, the Capitol. And from Washington, you're listening to NPR News. A 19-year-old man with multiple weapons and wearing ballistic armor with a swastika on it shot and killed one person and wounded others in what police say was a targeted attack on Milwaukee's Muslim community Friday. The attack occurred in the parking lot of the city's Islamic Center during afternoon prayers. The gunman was shot and killed by an armed bystander, an official with the Islamic Center said more than 200 people typically attend the Friday prayer gathering. Wealthy countries have 20 times the amount of income that low-income nations do, but wealthy nation spend more than 300 times more per person on health care. This according to a report from the WHO, NPR's Jonathan Lambert reports the discrepancy is growing. High-income countries spend a lot on health care. In 2024, those governments spent nearly $3,000 per person each year, up from $650 in 2010. Low-income countries spend just $9, a number that's been stagnant over that period. For families in low-income countries, that means they pay roughly half of health expenses out of pocket. The report outlines many reasons for this discrepancy, including rising debt payments and lagging domestic revenue for lower-income countries. cuts to foreign assistance threatened to exacerbate the situation, since such aid was helping make up for the lack of domestic spending. To respond, WHO is calling on governments to boost health care budgets. Jonathan Lambert, NPR News. Netflix has won the bidding rights to stream the 2030 and 2034 Men's World Soccer Tournament. I'm Dan Roman, NPR News, in Washington. Support for INB. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V-A dot com. Code NPR.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him. was the groove for me, for my immediate family, with my mom, who kept everybody together. He the one who spoke life and to everybody. And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips, and Piers Raphael Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week we'll find out what's happening at the wholesale level. We'll also get housing data, including pending home sales, as well as the latest on retail sales. But the big event will likely be Howard Lutnick's appearance before the Senate Banking Committee. The Commerce Secretary has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in China. You're listening to NPR. For just the fifth time, a true wide receiver has won the Heisman Trophy. NPR's Matt Cherry has more on this year's recipient of college football's top individual honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith credits his performances in part to his mother, who has been undergoing cancer treatments for the past two years. He beat out three quarterbacks for the Heisman, Devin Dampier of Utah, Gio Lopez of Wake Forest, and Darien Mensa of Miami. Smith is expected to be one of the top picks in next spring's NFL Draft. Matt Sherry, NPR News. The world's oldest person has died at the age of 117, British super-centigenarian Ethel Caterham died at the care home where she's lived in Lightwater, about 30 miles outside of London. LongevaQuest, an organization that tracks people 110 and older around the world, reported Caterham's death. She was born in 1909, five years before the outbreak of World War I. Her three grandchildren said she had been truly inspiring and will be missed by all. Longeva Quest said the world's oldest person now is 116-year-old Pennsylvania resident, Naomi Whitehead. She was born in 1910. Linda Kenyon, NPR News in Washington.",
     "start": 0.0,
-    "end": 316.98,
+    "end": 284.96,
     "kind": "full_broadcast"
   }
 }
