@@ -1,15 +1,15 @@
 {
-  "attempted_at": "2026-12-13T08:32:44.350041+00:00",
+  "attempted_at": "2026-12-14T08:58:53.060003+00:00",
   "generator_version": 15,
   "episode": {
-    "id": "f739a94d-2ef0-4e6d-8140-9a0d97f5e7b4",
-    "title": "3am ET, December 13 | The latest headlines from NPR",
-    "audioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fd5a3b53-e930-440a-a90a-46597715a0e9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=fd5a3b53-e930-440a-a90a-46597715a0e9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261213-0300-long&p=500005&d=280&size=4586728",
-    "date": "2026-12-13T08:09:38+00:00",
+    "id": "2b09c533-da9d-4c7e-be11-80182df79d01",
+    "title": "3am ET, December 14 | The latest headlines from NPR",
+    "audioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/40bffd0b-29cb-4afc-b32c-cf109aaa50b9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=40bffd0b-29cb-4afc-b32c-cf109aaa50b9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261214-0300-long&p=500005&d=280&size=4586729",
+    "date": "2026-12-14T08:09:35+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "NPR 공식 RSS"
   },
   "status": "success",
-  "lesson_episode_id": "f739a94d-2ef0-4e6d-8140-9a0d97f5e7b4",
-  "lesson_generated_at": "2026-12-13T08:34:01.839635+00:00"
+  "lesson_episode_id": "2b09c533-da9d-4c7e-be11-80182df79d01",
+  "lesson_generated_at": "2026-12-14T09:00:33.337686+00:00"
 }

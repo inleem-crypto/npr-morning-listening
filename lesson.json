@@ -1,5 +1,5 @@
 {
-  "title": "3am ET, December 13 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "3am ET, December 14 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,150 +10,158 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-13T08:34:01.839635+00:00",
+  "generated_at": "2026-12-14T09:00:33.337686+00:00",
   "episode": {
-    "id": "f739a94d-2ef0-4e6d-8140-9a0d97f5e7b4",
-    "title": "3am ET, December 13 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/3e3155969573e2648b5d8ae46f177a276eeae8bd280f5c418181ca07887531a4.mp3",
-    "date": "2026-12-13T08:09:38+00:00",
+    "id": "2b09c533-da9d-4c7e-be11-80182df79d01",
+    "title": "3am ET, December 14 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/df9a7d0053ef1eb96aed2efe7effdd523c711880fc627f530c552847afcfc32a.mp3",
+    "date": "2026-12-14T08:09:35+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fd5a3b53-e930-440a-a90a-46597715a0e9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=fd5a3b53-e930-440a-a90a-46597715a0e9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261213-0300-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "3e3155969573e2648b5d8ae46f177a276eeae8bd280f5c418181ca07887531a4"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/40bffd0b-29cb-4afc-b32c-cf109aaa50b9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=40bffd0b-29cb-4afc-b32c-cf109aaa50b9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261214-0300-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "df9a7d0053ef1eb96aed2efe7effdd523c711880fc627f530c552847afcfc32a"
   },
   "items": [
     {
-      "sentence": "judge says the injunction will preserve what ____ the relative positions of",
+      "sentence": "NPR's Emily Fang reports the president will ____ in person with China's",
       "meaning_context": {
-        "start": 4.78,
-        "end": 45.54,
-        "text": "headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday",
+        "start": 21.12,
+        "end": 60.7,
+        "text": "The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 23.18,
-      "context_end": 27.02,
-      "answer": "she called",
-      "hint": "해당 음성 구간의 표현 · S… C… (2단어)",
+      "context_start": 37.82,
+      "context_end": 41.92,
+      "answer": "later meet",
+      "hint": "해당 음성 구간의 표현 · L… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.22,
-      "end": 25.62
+      "start": 39.98,
+      "end": 40.46
     },
     {
-      "sentence": "want to see it everywhere. Fence-added ____ the workers they employ",
+      "sentence": "for leaders from democracies and autocracies to ____",
       "meaning_context": {
-        "start": 50.72,
-        "end": 92.26,
-        "text": "companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the financial services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's",
+        "start": 53.32,
+        "end": 94.22,
+        "text": "Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 68.74,
-      "context_end": 73.06,
-      "answer": "businesses and",
-      "hint": "해당 음성 구간의 표현 · B… A… (2단어)",
+      "context_start": 70.28,
+      "context_end": 74.16,
+      "answer": "rub shoulders",
+      "hint": "해당 음성 구간의 표현 · R… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 71.14,
-      "end": 72.08
+      "start": 73.4,
+      "end": 74.16
     },
     {
-      "sentence": "everybody. And he inspired me and he ____ than me.",
+      "sentence": "He also spoke to NBC about the ____ and death of Chinese",
       "meaning_context": {
-        "start": 101.44,
-        "end": 141.94,
-        "text": "attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him. He was the groove for me, for my immediate family, with my mom, who kept everybody together. He the one who spoke life and to everybody. And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips,",
+        "start": 76.42,
+        "end": 117.2,
+        "text": "only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 119.3,
-      "context_end": 122.38,
-      "answer": "was younger",
-      "hint": "해당 음성 구간의 표현 · W… Y… (2단어)",
+      "context_start": 94.06,
+      "context_end": 98.32,
+      "answer": "brutal beating",
+      "hint": "해당 음성 구간의 표현 · B… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 121.66,
-      "end": 122.06
+      "start": 96.44,
+      "end": 97.06
     },
     {
-      "sentence": "from Commerce Secretary Howard Lutnick over China's ____ of Nvidia chips, and",
+      "sentence": "of their ethnicity on the basis of ____ and all",
       "meaning_context": {
-        "start": 120.5,
-        "end": 161.06,
-        "text": "And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips, and Piers Raphael Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week",
+        "start": 99.52,
+        "end": 140.58,
+        "text": "Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence. It is a conversation that is far overdue Mayor mom Donnie did say he has not seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 137.08,
-      "context_end": 142.52,
-      "answer": "apparent smuggling",
-      "hint": "해당 음성 구간의 표현 · A… S… (2단어)",
+      "context_start": 117.46,
+      "context_end": 121.32,
+      "answer": "their race",
+      "hint": "해당 음성 구간의 표현 · T… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 140.08,
-      "end": 140.98
+      "start": 119.54,
+      "end": 120.06
     },
     {
-      "sentence": "we'll find out what's happening at the ____",
+      "sentence": "Kim reports. The farm bill, as it ____ a major concession to",
       "meaning_context": {
-        "start": 143.14,
-        "end": 184.2,
-        "text": "Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week we'll find out what's happening at the wholesale level. We'll also get housing data, including pending home sales, as well as the latest on retail sales. But the big event will likely be Howard Lutnick's appearance before the Senate Banking Committee. The Commerce Secretary has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in",
+        "start": 128.32,
+        "end": 169.4,
+        "text": "seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs, as well as the nation's largest food assistance program known as SNAP, and BR's Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 161.06,
-      "context_end": 164.16,
-      "answer": "wholesale level",
-      "hint": "해당 음성 구간의 표현 · W… L… (2단어)",
+      "context_start": 146.42,
+      "context_end": 150.72,
+      "answer": "stands includes",
+      "hint": "해당 음성 구간의 표현 · S… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 163.18,
-      "end": 164.16
+      "start": 148.34,
+      "end": 149.16
     },
     {
-      "sentence": "on this year's recipient of college football's ____ honor. Ohio State's Jeremiah",
+      "sentence": "Last year, Republicans passed a bill to ____",
       "meaning_context": {
-        "start": 177.24,
-        "end": 218.3,
-        "text": "has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in China. You're listening to NPR. For just the fifth time, a true wide receiver has won the Heisman Trophy. NPR's Matt Cherry has more on this year's recipient of college football's top individual honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith",
+        "start": 145.92,
+        "end": 186.74,
+        "text": "Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next October. Many states are likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 194.92,
-      "context_end": 200.08,
-      "answer": "top individual",
-      "hint": "해당 음성 구간의 표현 · T… I… (2단어)",
+      "context_start": 164.48,
+      "context_end": 167.02,
+      "answer": "change that",
+      "hint": "해당 음성 구간의 표현 · C… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 197.3,
-      "end": 198.1
+      "start": 166.34,
+      "end": 167.02
     },
     {
-      "sentence": "another Heisman-winning receiver, Desmond Howard. Smith ____ performances in part to",
+      "sentence": "has hit northwestern China's Gansu province. Chinese ____ reports the quake has",
       "meaning_context": {
-        "start": 198.1,
-        "end": 239.06,
-        "text": "honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith credits his performances in part to his mother, who has been undergoing cancer treatments for the past two years. He beat out three quarterbacks for the Heisman, Devin Dampier of Utah, Gio Lopez of Wake Forest, and Darien Mensa of Miami. Smith is expected to be one of the top picks in next spring's NFL Draft. Matt Sherry, NPR",
+        "start": 171.22,
+        "end": 212.42,
+        "text": "likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News. A strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News. Merriam-Webster is out with its 2026 Word of the Year. As NPR's Matt Cherry reports, It reflects growing concern over",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 214.62,
-      "context_end": 220.32,
-      "answer": "credits his",
-      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
+      "context_start": 187.92,
+      "context_end": 193.5,
+      "answer": "state media",
+      "hint": "주의 관련 표현 · S… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 218.3,
-      "end": 218.88
+      "start": 191.24,
+      "end": 192.04
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 12.68,
-    "end": 111.8,
-    "transcript": "It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him.",
+    "start": 29.0,
+    "end": 123.8,
+    "transcript": "The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
+        ]
+      },
+      {
+        "label": "asia · 아시아",
+        "terms": [
+          "asia",
+          "asian",
+          "아시아"
         ]
       },
       {
@@ -168,36 +176,25 @@
         ]
       },
       {
-        "label": "support · 지지",
+        "label": "china · 중국",
         "terms": [
-          "support",
-          "지지",
-          "지원"
+          "china",
+          "chinese",
+          "중국"
         ]
       },
       {
-        "label": "president · 대통령",
+        "label": "trade · 무역",
         "terms": [
-          "president",
-          "대통령"
+          "trade",
+          "무역"
         ]
       },
       {
-        "label": "court · 법원",
+        "label": "taiwan · 대만",
         "terms": [
-          "court",
-          "judge",
-          "법원",
-          "판사"
-        ]
-      },
-      {
-        "label": "company · 기업",
-        "terms": [
-          "company",
-          "companies",
-          "기업",
-          "회사"
+          "taiwan",
+          "대만"
         ]
       }
     ],
@@ -207,15 +204,23 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 12.68,
-      "end": 111.8,
-      "transcript": "It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him.",
+      "start": 29.0,
+      "end": 123.8,
+      "transcript": "The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
+          ]
+        },
+        {
+          "label": "asia · 아시아",
+          "terms": [
+            "asia",
+            "asian",
+            "아시아"
           ]
         },
         {
@@ -230,36 +235,25 @@
           ]
         },
         {
-          "label": "support · 지지",
+          "label": "china · 중국",
           "terms": [
-            "support",
-            "지지",
-            "지원"
+            "china",
+            "chinese",
+            "중국"
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "trade · 무역",
           "terms": [
-            "president",
-            "대통령"
+            "trade",
+            "무역"
           ]
         },
         {
-          "label": "court · 법원",
+          "label": "taiwan · 대만",
           "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
-          ]
-        },
-        {
-          "label": "company · 기업",
-          "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
+            "taiwan",
+            "대만"
           ]
         }
       ],
@@ -268,10 +262,18 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 239.42,
-      "end": 284.96,
-      "transcript": "The world's oldest person has died at the age of 117, British super-centigenarian Ethel Caterham died at the care home where she's lived in Lightwater, about 30 miles outside of London. LongevaQuest, an organization that tracks people 110 and older around the world, reported Caterham's death. She was born in 1909, five years before the outbreak of World War I. Her three grandchildren said she had been truly inspiring and will be missed by all. Longeva Quest said the world's oldest person now is 116-year-old Pennsylvania resident, Naomi Whitehead. She was born in 1910. Linda Kenyon, NPR News in Washington.",
+      "start": 187.18,
+      "end": 200.98,
+      "transcript": "strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News.",
       "keywords": [
+        {
+          "label": "china · 중국",
+          "terms": [
+            "china",
+            "chinese",
+            "중국"
+          ]
+        },
         {
           "label": "killed · 사망",
           "terms": [
@@ -289,9 +291,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. It's another setback for President Trump and his plans to renovate one of Washington's historic public golf courses. A federal judge has issued a preliminary injunction blocking the project. The judge says the injunction will preserve what she called the relative positions of the parties until trial. Now, Trump wants to make the East Potomac Park Golf Park links a world-class professional golf course. Local residents have objected to the closure of the public course and the adjacent park. Ahead of the G20 Summit next week, tech leaders attended a business roundtable on Saturday in Doral, Florida, with Vice President J.D. Vance. The vice president called on major companies to invest more in their employees, saying if they don't, they could spark unrest worldwide. We're fighting for real economic growth, not just in the services or in the technology sector, but we want to see growth in manufacturing. We want to see it in biotechnology. We want to see it in energy. We want to see it everywhere. Fence-added businesses and the workers they employ must thrive together. One day after a deadly attack on a Milwaukee mosque, community members gathered over what they called rising and unchecked Islamophobia. Jimmy Gutierrez reports from member station WUWM. A few hundred gathered on the north side of Milwaukee to show support for Milwaukee's Islamic Dawah Center a day after it was attacked. Milwaukee police identified the 19-year-old gunman as Kaden S. Federer. One person died during the attack, 21-year-old David Alston, also known as Dawoud. David's older brother, Ishmael Scarsboro, says he helped raise David calling him the best version of him. was the groove for me, for my immediate family, with my mom, who kept everybody together. He the one who spoke life and to everybody. And he inspired me and he was younger than me. The center was open the morning after the attack for prayer and their community food pantry. For NPR News, I'm Jimmy Gutierrez in Milwaukee. Wall Street investors are looking ahead to a week full of housing and economic data, China, as well as the highly anticipated Senate testimony from Commerce Secretary Howard Lutnick over China's apparent smuggling of Nvidia chips, and Piers Raphael Naum reports. The Federal Reserve's rate hike last week and expectations of additional increases next year are facing new uncertainty by the economy. This past week, we also learned that retail prices were up 3.7% over the last year, so fairly high, and this week we'll find out what's happening at the wholesale level. We'll also get housing data, including pending home sales, as well as the latest on retail sales. But the big event will likely be Howard Lutnick's appearance before the Senate Banking Committee. The Commerce Secretary has faced sharp criticism about whether he did enough to prevent high-end AI chips from ending up in China. You're listening to NPR. For just the fifth time, a true wide receiver has won the Heisman Trophy. NPR's Matt Cherry has more on this year's recipient of college football's top individual honor. Ohio State's Jeremiah Smith had been considered a Heisman favorite for much of the season and he didn't disappoint. The Buckeyes Jr. amassed more than 1,500 receiving yards. Smith pulled in 20 touchdown catches, breaking the Big Ten record set by another Heisman-winning receiver, Desmond Howard. Smith credits his performances in part to his mother, who has been undergoing cancer treatments for the past two years. He beat out three quarterbacks for the Heisman, Devin Dampier of Utah, Gio Lopez of Wake Forest, and Darien Mensa of Miami. Smith is expected to be one of the top picks in next spring's NFL Draft. Matt Sherry, NPR News. The world's oldest person has died at the age of 117, British super-centigenarian Ethel Caterham died at the care home where she's lived in Lightwater, about 30 miles outside of London. LongevaQuest, an organization that tracks people 110 and older around the world, reported Caterham's death. She was born in 1909, five years before the outbreak of World War I. Her three grandchildren said she had been truly inspiring and will be missed by all. Longeva Quest said the world's oldest person now is 116-year-old Pennsylvania resident, Naomi Whitehead. She was born in 1910. Linda Kenyon, NPR News in Washington.",
+    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence. It is a conversation that is far overdue Mayor mom Donnie did say he has not seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs, as well as the nation's largest food assistance program known as SNAP, and BR's Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next October. Many states are likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News. strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News. Merriam-Webster is out with its 2026 Word of the Year. As NPR's Matt Cherry reports, It reflects growing concern over the dark side of artificial intelligence. word is agency. Merriam-Webster lists a number of definitions for it, but pinpoints this one in making its choice. ability to create an effect or result through one's actions, and especially the ability and freedom to exert one's own will. The dictionary's editor at large says the word conveys both the fear of losing control, or agency to AI and a desire to reclaim that control. There were reports throughout the year of AI agents bypassing their safeguards, writing code, hacking systems, and stealing data. Other top words for the year included Odyssey, trillionaire, and Knickerbocker. Matt Cherry, NPR News. A unique marathon at IKEA. Runners at an IKEA store in London navigated their way through a maze of showrooms and completed 34 laps for the distance of 26.2 miles, followed the store's marked route, with opportunities to rest on the furniture, because why not? Swedish meatballs were served to the finishers, as one would expect, of course. One hundred twenty competitors took part in the IKEA marathon, no word on whether any of them found any time to squeeze in a little shopping along the route. the Race Raised Funds for Shelter that's a charity supporting the homeless. I'm Lindy Kenyon, NPR News, in Washington. This message comes from Grow Therapy. You're ready to start therapy. Now you need to find the right therapist. Grow Therapy makes that easy by recommending therapists with the right experience based on exactly what you're looking for. Because having the right outside perspective makes all the difference in seeing progress and change in your life. Grow Therapy accepts most major insurance plans, so your sessions are likely covered. Find your perfect therapist at growtherapy.com slash npr. Availability and coverage vary by state and insurance plan.",
     "start": 0.0,
-    "end": 284.96,
+    "end": 334.28,
     "kind": "full_broadcast"
   }
 }
