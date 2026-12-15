@@ -1,5 +1,5 @@
 {
-  "title": "3am ET, December 14 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "9am ET, December 15 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,169 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-14T09:00:33.337686+00:00",
+  "generated_at": "2026-12-15T15:01:13.459634+00:00",
   "episode": {
-    "id": "2b09c533-da9d-4c7e-be11-80182df79d01",
-    "title": "3am ET, December 14 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/df9a7d0053ef1eb96aed2efe7effdd523c711880fc627f530c552847afcfc32a.mp3",
-    "date": "2026-12-14T08:09:35+00:00",
+    "id": "11544592-feba-4d56-83f6-94e042cddec6",
+    "title": "9am ET, December 15 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/17241d55959722be5cd1d564566ccf78759a2ec2b6daf2f9ba39dda55fa46311.mp3",
+    "date": "2026-12-15T14:10:14+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/40bffd0b-29cb-4afc-b32c-cf109aaa50b9/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=40bffd0b-29cb-4afc-b32c-cf109aaa50b9&feed=O9WlY7a5&t=podcast&e=nx-s1-20261214-0300-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "df9a7d0053ef1eb96aed2efe7effdd523c711880fc627f530c552847afcfc32a"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/55229f33-4b63-4b3c-9a1c-62dc354cb6a5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=55229f33-4b63-4b3c-9a1c-62dc354cb6a5&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-0900-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "17241d55959722be5cd1d564566ccf78759a2ec2b6daf2f9ba39dda55fa46311"
   },
   "items": [
     {
-      "sentence": "NPR's Emily Fang reports the president will ____ in person with China's",
+      "sentence": "of the leaders have his respect. They're ____ great people.",
       "meaning_context": {
-        "start": 21.12,
-        "end": 60.7,
-        "text": "The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no",
+        "start": 15.44,
+        "end": 56.72,
+        "text": "Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 37.82,
-      "context_end": 41.92,
-      "answer": "later meet",
-      "hint": "해당 음성 구간의 표현 · L… M… (2단어)",
+      "context_start": 32.94,
+      "context_end": 37.62,
+      "answer": "generally speaking",
+      "hint": "해당 음성 구간의 표현 · G… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 39.98,
-      "end": 40.46
+      "start": 35.66,
+      "end": 36.5
     },
     {
-      "sentence": "for leaders from democracies and autocracies to ____",
+      "sentence": "California Governor Gavin Newsom ____ have enough votes on",
       "meaning_context": {
-        "start": 53.32,
-        "end": 94.22,
-        "text": "Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He",
+        "start": 41.52,
+        "end": 82.06,
+        "text": "but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 70.28,
-      "context_end": 74.16,
-      "answer": "rub shoulders",
-      "hint": "해당 음성 구간의 표현 · R… S… (2단어)",
+      "context_start": 60.04,
+      "context_end": 62.94,
+      "answer": "does not",
+      "hint": "해당 음성 구간의 표현 · D… N… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 73.4,
-      "end": 74.16
+      "start": 61.4,
+      "end": 61.84
     },
     {
-      "sentence": "He also spoke to NBC about the ____ and death of Chinese",
+      "sentence": "prison without the possibility of parole. But ____ requires at least four",
       "meaning_context": {
-        "start": 76.42,
-        "end": 117.2,
-        "text": "only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the",
+        "start": 65.08,
+        "end": 105.92,
+        "text": "plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 94.06,
-      "context_end": 98.32,
-      "answer": "brutal beating",
-      "hint": "해당 음성 구간의 표현 · B… B… (2단어)",
+      "context_start": 82.06,
+      "context_end": 87.1,
+      "answer": "state law",
+      "hint": "주의 관련 표현 · S… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 96.44,
-      "end": 97.06
+      "start": 85.26,
+      "end": 85.82
     },
     {
-      "sentence": "of their ethnicity on the basis of ____ and all",
+      "sentence": "Newsom until Friday to submit additional materials ____",
       "meaning_context": {
-        "start": 99.52,
-        "end": 140.58,
-        "text": "Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence. It is a conversation that is far overdue Mayor mom Donnie did say he has not seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs,",
+        "start": 85.16,
+        "end": 126.02,
+        "text": "But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision. In a social media post, Newsom said he was considering his options. He also said the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 117.46,
-      "context_end": 121.32,
-      "answer": "their race",
-      "hint": "해당 음성 구간의 표현 · T… R… (2단어)",
+      "context_start": 101.86,
+      "context_end": 105.92,
+      "answer": "before finalizing",
+      "hint": "해당 음성 구간의 표현 · B… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 119.54,
-      "end": 120.06
+      "start": 104.68,
+      "end": 105.92
     },
     {
-      "sentence": "Kim reports. The farm bill, as it ____ a major concession to",
+      "sentence": "of political crimes. Many were convicted of ____ dictator Nicolas Maduro.",
       "meaning_context": {
-        "start": 128.32,
-        "end": 169.4,
-        "text": "seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs, as well as the nation's largest food assistance program known as SNAP, and BR's Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next",
+        "start": 112.66,
+        "end": 154.62,
+        "text": "the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has pardoned more than 1,000 people who were accused of political crimes. Many were convicted of conspiring against dictator Nicolas Maduro. John Otis reports he was ousted last January by the U.S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 146.42,
-      "context_end": 150.72,
-      "answer": "stands includes",
-      "hint": "해당 음성 구간의 표현 · S… I… (2단어)",
+      "context_start": 129.76,
+      "context_end": 135.18,
+      "answer": "conspiring against",
+      "hint": "해당 음성 구간의 표현 · C… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 148.34,
-      "end": 149.16
+      "start": 132.74,
+      "end": 133.86
     },
     {
-      "sentence": "Last year, Republicans passed a bill to ____",
+      "sentence": "would promote national reconciliation. More than 300 ____ are expected to be",
       "meaning_context": {
-        "start": 145.92,
-        "end": 186.74,
-        "text": "Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next October. Many states are likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News.",
+        "start": 139.44,
+        "end": 181.28,
+        "text": ".S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's history and said it would promote national reconciliation. More than 300 political prisoners are expected to be released, while hundreds of former detainees will have criminal convictions or charges against them erased. Rodriguez, who is deeply unpopular for her longtime support of Maduro, has promised a transition to democracy, but so far she has refused to schedule presidential elections.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 164.48,
-      "context_end": 167.02,
-      "answer": "change that",
-      "hint": "해당 음성 구간의 표현 · C… T… (2단어)",
+      "context_start": 156.06,
+      "context_end": 162.04,
+      "answer": "political prisoners",
+      "hint": "해당 음성 구간의 표현 · P… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 166.34,
-      "end": 167.02
+      "start": 159.68,
+      "end": 160.8
     },
     {
-      "sentence": "has hit northwestern China's Gansu province. Chinese ____ reports the quake has",
+      "sentence": "pay before the costs reach consumers. More ____",
       "meaning_context": {
-        "start": 171.22,
-        "end": 212.42,
-        "text": "likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News. A strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News. Merriam-Webster is out with its 2026 Word of the Year. As NPR's Matt Cherry reports, It reflects growing concern over",
+        "start": 185.08,
+        "end": 225.22,
+        "text": "NPR. The government says prices at the producer level dipped slightly in November, falling 1 tenth of 1 percent. But in the last 12 months, the producer price index has risen 5.7 percent. This index measures what producers pay before the costs reach consumers. More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. aid. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.92,
-      "context_end": 193.5,
-      "answer": "state media",
-      "hint": "주의 관련 표현 · S… M… (2단어)",
+      "context_start": 201.6,
+      "context_end": 205.9,
+      "answer": "people have",
+      "hint": "해당 음성 구간의 표현 · P… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 191.24,
-      "end": 192.04
+      "start": 205.26,
+      "end": 205.9
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 29.0,
-    "end": 123.8,
-    "transcript": "The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence.",
+    "start": 10.1,
+    "end": 106.76,
+    "transcript": "President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "asia · 아시아",
-        "terms": [
-          "asia",
-          "asian",
-          "아시아"
-        ]
-      },
-      {
-        "label": "summit · 정상회담",
-        "terms": [
-          "summit",
-          "summits",
-          "정상회담",
-          "정상 회담",
-          "정상회의",
-          "정상 회의"
         ]
       },
       {
@@ -184,17 +165,33 @@
         ]
       },
       {
-        "label": "trade · 무역",
+        "label": "russia · 러시아",
         "terms": [
-          "trade",
-          "무역"
+          "russia",
+          "russian",
+          "러시아"
         ]
       },
       {
-        "label": "taiwan · 대만",
+        "label": "ukraine · 우크라이나",
         "terms": [
-          "taiwan",
-          "대만"
+          "ukraine",
+          "우크라이나"
+        ]
+      },
+      {
+        "label": "support · 지지",
+        "terms": [
+          "support",
+          "지지",
+          "지원"
+        ]
+      },
+      {
+        "label": "president · 대통령",
+        "terms": [
+          "president",
+          "대통령"
         ]
       }
     ],
@@ -204,9 +201,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 29.0,
-      "end": 123.8,
-      "transcript": "The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence.",
+      "start": 10.1,
+      "end": 106.76,
+      "transcript": "President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -216,25 +213,6 @@
           ]
         },
         {
-          "label": "asia · 아시아",
-          "terms": [
-            "asia",
-            "asian",
-            "아시아"
-          ]
-        },
-        {
-          "label": "summit · 정상회담",
-          "terms": [
-            "summit",
-            "summits",
-            "정상회담",
-            "정상 회담",
-            "정상회의",
-            "정상 회의"
-          ]
-        },
-        {
           "label": "china · 중국",
           "terms": [
             "china",
@@ -243,17 +221,33 @@
           ]
         },
         {
-          "label": "trade · 무역",
+          "label": "russia · 러시아",
           "terms": [
-            "trade",
-            "무역"
+            "russia",
+            "russian",
+            "러시아"
           ]
         },
         {
-          "label": "taiwan · 대만",
+          "label": "ukraine · 우크라이나",
           "terms": [
-            "taiwan",
-            "대만"
+            "ukraine",
+            "우크라이나"
+          ]
+        },
+        {
+          "label": "support · 지지",
+          "terms": [
+            "support",
+            "지지",
+            "지원"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
           ]
         }
       ],
@@ -262,16 +256,15 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 187.18,
-      "end": 200.98,
-      "transcript": "strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News.",
+      "start": 205.02,
+      "end": 260.44,
+      "transcript": "More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts. Carlin is an economist at Northwestern University. But that's a projection based on a model. It might be a really strong model, but it's still a projection. So the obvious question is what actually happened. So Carlin and his colleagues studied actual health data from Zambia. By April 2026, HIV deaths rose 26 percent, as aid cuts made it harder for people to receive treatment. The study is published in the National Bureau of Economic Research. researchers praised the work as a reality check on those early models and suggested that they weren't far off. Jonathan Lambert, NPR News.",
       "keywords": [
         {
-          "label": "china · 중국",
+          "label": "trump · 트럼프",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
+            "trump",
+            "트럼프"
           ]
         },
         {
@@ -285,15 +278,23 @@
             "숨졌",
             "사살"
           ]
+        },
+        {
+          "label": "health · 건강",
+          "terms": [
+            "health",
+            "건강",
+            "보건"
+          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lynda Kenyon. The G20 Summit begins today in Florida. President Trump will be hosting leaders from some of the world's biggest economies at his Miami Golf Club. NPR's Emily Fang reports the president will later meet in person with China's leader, their fourth such meeting this year. Diplomats attending the event say they do not expect any agreements to come out of the summit. And a White House senior official said a much-anticipated meeting with China's Xi Beijing Ping and Trump will be a stock-taking of the U.S.-China relationship. An extension of an existing trade truce is expected, but no new agreements on artificial intelligence or Taiwan, two subjects Trump will talk about with the Chinese leader, are expected, they said. Still, the G20 will be a chance for leaders from democracies and autocracies to rub shoulders, though Russia's Vladimir Putin will only attend virtually. Trump said on Saturday they were still figuring out the details of how that would work. Amelie Fang and Pure News, Miami, Florida. New York City Mayor Zoran Mamdani says the deadly attack on a Milwaukee mosque Friday triggered fear among Muslims in his own city. He also spoke to NBC about the brutal beating and death of Chinese immigrant Lian Jia Cai, or Jackie, on a New York City subway platform. This is a moment that has also brought forth reckoning for a community across the city and across this country of Asian Americans and specifically also of Chinese Americans of sharing experiences of being targeted on the basis of their ethnicity on the basis of their race and all Whether it's harassment whether it's violence. It is a conversation that is far overdue Mayor mom Donnie did say he has not seen evidence that the attack was driven by hate animus at this time The Senate is poised to consider a long-awaited farm bill this week. The massive bill is important to agriculture programs, as well as the nation's largest food assistance program known as SNAP, and BR's Julianna Kim reports. The farm bill, as it stands, includes a major concession to Democrats over the future of SNAP. For months, Democratic lawmakers have been demanding a two-year delay in requiring states to pay for a portion of food benefits. Historically, that's been covered in full by the federal government. Last year, Republicans passed a bill to change that. The cost shift is slated to begin next October. Many states are likely to pay hundreds of millions of dollars, sparking questions about how they'll afford it and if they can't, what they'll mean for the food assistance program and hungry families. A Senate procedural vote on the farm bill is scheduled for Monday. Juliana Kim, NPR News. strong earthquake has hit northwestern China's Gansu province. Chinese state media reports the quake has killed at least 61 people and injured 121. You're listening to NPR News. Merriam-Webster is out with its 2026 Word of the Year. As NPR's Matt Cherry reports, It reflects growing concern over the dark side of artificial intelligence. word is agency. Merriam-Webster lists a number of definitions for it, but pinpoints this one in making its choice. ability to create an effect or result through one's actions, and especially the ability and freedom to exert one's own will. The dictionary's editor at large says the word conveys both the fear of losing control, or agency to AI and a desire to reclaim that control. There were reports throughout the year of AI agents bypassing their safeguards, writing code, hacking systems, and stealing data. Other top words for the year included Odyssey, trillionaire, and Knickerbocker. Matt Cherry, NPR News. A unique marathon at IKEA. Runners at an IKEA store in London navigated their way through a maze of showrooms and completed 34 laps for the distance of 26.2 miles, followed the store's marked route, with opportunities to rest on the furniture, because why not? Swedish meatballs were served to the finishers, as one would expect, of course. One hundred twenty competitors took part in the IKEA marathon, no word on whether any of them found any time to squeeze in a little shopping along the route. the Race Raised Funds for Shelter that's a charity supporting the homeless. I'm Lindy Kenyon, NPR News, in Washington. This message comes from Grow Therapy. You're ready to start therapy. Now you need to find the right therapist. Grow Therapy makes that easy by recommending therapists with the right experience based on exactly what you're looking for. Because having the right outside perspective makes all the difference in seeing progress and change in your life. Grow Therapy accepts most major insurance plans, so your sessions are likely covered. Find your perfect therapist at growtherapy.com slash npr. Availability and coverage vary by state and insurance plan.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Corva Coleman. President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision. In a social media post, Newsom said he was considering his options. He also said the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has pardoned more than 1,000 people who were accused of political crimes. Many were convicted of conspiring against dictator Nicolas Maduro. John Otis reports he was ousted last January by the U.S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's history and said it would promote national reconciliation. More than 300 political prisoners are expected to be released, while hundreds of former detainees will have criminal convictions or charges against them erased. Rodriguez, who is deeply unpopular for her longtime support of Maduro, has promised a transition to democracy, but so far she has refused to schedule presidential elections. For NPR News, I'm John Otis. You're listening to NPR. The government says prices at the producer level dipped slightly in November, falling 1 tenth of 1 percent. But in the last 12 months, the producer price index has risen 5.7 percent. This index measures what producers pay before the costs reach consumers. More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts. Carlin is an economist at Northwestern University. But that's a projection based on a model. It might be a really strong model, but it's still a projection. So the obvious question is what actually happened. So Carlin and his colleagues studied actual health data from Zambia. By April 2026, HIV deaths rose 26 percent, as aid cuts made it harder for people to receive treatment. The study is published in the National Bureau of Economic Research. researchers praised the work as a reality check on those early models and suggested that they weren't far off. Jonathan Lambert, NPR News. Australian officials say the effects of a cyber attack are hitting shoppers at the country's largest grocery store chain. Some shelves are empty at Woolworth's stores in Australia, company officials say that is hurting logistics. personal data of some 14 million Australian shoppers have also been exposed. I'm Corva Coleman, NPR News in Washington. Wanna hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News Now, sponsor free through Amazon Music. Or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
     "start": 0.0,
-    "end": 334.28,
+    "end": 304.12,
     "kind": "full_broadcast"
   }
 }
