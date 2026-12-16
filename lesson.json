@@ -1,5 +1,5 @@
 {
-  "title": "9am ET, December 15 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "4am ET, December 16 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-15T15:01:13.459634+00:00",
+  "generated_at": "2026-12-16T09:15:08.526141+00:00",
   "episode": {
-    "id": "11544592-feba-4d56-83f6-94e042cddec6",
-    "title": "9am ET, December 15 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/17241d55959722be5cd1d564566ccf78759a2ec2b6daf2f9ba39dda55fa46311.mp3",
-    "date": "2026-12-15T14:10:14+00:00",
+    "id": "44ba85db-06cc-469e-a6b8-a84200796fea",
+    "title": "4am ET, December 16 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/2869e85d0c0fd25f01fdffbc2a2ac2e2b66e80d22b80776e17a6ca8731f32f94.mp3",
+    "date": "2026-12-16T09:09:33+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/55229f33-4b63-4b3c-9a1c-62dc354cb6a5/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=55229f33-4b63-4b3c-9a1c-62dc354cb6a5&feed=O9WlY7a5&t=podcast&e=nx-s1-20261215-0900-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "17241d55959722be5cd1d564566ccf78759a2ec2b6daf2f9ba39dda55fa46311"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/643d4749-51fa-4361-8ff7-c0b70a065833/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=643d4749-51fa-4361-8ff7-c0b70a065833&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-0400-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "2869e85d0c0fd25f01fdffbc2a2ac2e2b66e80d22b80776e17a6ca8731f32f94"
   },
   "items": [
     {
-      "sentence": "of the leaders have his respect. They're ____ great people.",
+      "sentence": "this first year of the administration, you ____ allies kind of bending",
       "meaning_context": {
-        "start": 15.44,
-        "end": 56.72,
-        "text": "Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards,",
+        "start": 15.48,
+        "end": 56.5,
+        "text": "insisting that the U.S. remains a leader on the world stage. But there was more pushback against the president on Russia and also new alliances formed apart from the U.S. Here's NPR's Franco Ordonez. I think you're seeing more and more of the world looking for alternatives to America, especially among the European allies. I mean, this first year of the administration, you really had allies kind of bending over backwards, going to great lengths to, you know, to flatter Trump, hoping that that would lead to more influence with the administration. But that's really no longer the case. You heard the increasingly blunt comments, particularly on Putin and Russia. During the summit-ending press conference, Trump defended his relationship",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 32.94,
-      "context_end": 37.62,
-      "answer": "generally speaking",
-      "hint": "해당 음성 구간의 표현 · G… S… (2단어)",
+      "context_start": 33.54,
+      "context_end": 37.54,
+      "answer": "really had",
+      "hint": "해당 음성 구간의 표현 · R… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 35.66,
-      "end": 36.5
+      "start": 35.56,
+      "end": 35.98
     },
     {
-      "sentence": "California Governor Gavin Newsom ____ have enough votes on",
+      "sentence": "like brainstorm, write copy, do translations and ____",
       "meaning_context": {
-        "start": 41.52,
-        "end": 82.06,
-        "text": "but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in",
+        "start": 61.08,
+        "end": 102.38,
+        "text": "OpenAI, Anthropic and Meta, have teamed up to crack down on what they say was a Russian effort to use AI in support of its war in Ukraine. NPR's John Rauch reports. The three companies issued statements detailing what they found. An organization in Moscow used AI platforms to do things like brainstorm, write copy, do translations and create images for ads and social media posts. The goal was to find people who might be interested in foreign job opportunities and they targeted people in at least 20 countries, mostly in Africa. The scheme tried to hook them with money and job opportunities. OpenAI says that of the roughly 70,000 people who engaged with those ads on social media, about 70 people were recruited",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 60.04,
-      "context_end": 62.94,
-      "answer": "does not",
-      "hint": "해당 음성 구간의 표현 · D… N… (2단어)",
+      "context_start": 78.84,
+      "context_end": 82.12,
+      "answer": "create images",
+      "hint": "해당 음성 구간의 표현 · C… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 61.4,
-      "end": 61.84
+      "start": 81.44,
+      "end": 82.12
     },
     {
-      "sentence": "prison without the possibility of parole. But ____ requires at least four",
+      "sentence": "-year-old Jesus Ochoa lives in Texas, ____ whereabouts are not clear.",
       "meaning_context": {
-        "start": 65.08,
-        "end": 105.92,
-        "text": "plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing",
+        "start": 103.48,
+        "end": 144.46,
+        "text": "Russia's war on Ukraine. The tech companies say they banned the accounts and stepped up efforts to detect any future activity. John Ruich, NPR News. A judge in Minnesota has issued a nationwide arrest warrant for the Border Patrol agent charged in the killing of Alex Prettie. Forty-four-year-old Jesus Ochoa lives in Texas, but his whereabouts are not clear. Prettie was a Minneapolis nurse fatally shot during the Trump administration's immigration enforcement surge last January. Millions of Americans have been locked out of their retirement accounts for nearly two weeks now have access again. That's according to Principle Financial Group, which says it cut out its clients after finding suspicious",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 82.06,
-      "context_end": 87.1,
-      "answer": "state law",
-      "hint": "주의 관련 표현 · S… L… (2단어)",
+      "context_start": 121.22,
+      "context_end": 125.32,
+      "answer": "but his",
+      "hint": "해당 음성 구간의 표현 · B… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 85.26,
-      "end": 85.82
+      "start": 123.7,
+      "end": 123.96
     },
     {
-      "sentence": "Newsom until Friday to submit additional materials ____",
+      "sentence": "due to a backlog of requests. At ____ class-action lawsuit has",
       "meaning_context": {
-        "start": 85.16,
-        "end": 126.02,
-        "text": "But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision. In a social media post, Newsom said he was considering his options. He also said the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has",
+        "start": 153.52,
+        "end": 194.68,
+        "text": "the first time in about 12 days, Principle said its users were able to check their 401Ks and other retirement accounts. Now, in a statement on their website, the company said retirement customers could do transactions again with their accounts. This does not mean service will be smooth. The company warns clients they could deal with delays due to a backlog of requests. At least one class-action lawsuit has been filed against principal, with one customer saying he couldn't withdraw the funds he needed to pay rent. Stephen Basaha, NPR News. And you're listening to NPR News. Republican Ohio Governor Mike DeWine assigned a bill to honor the late conservative podcaster Charlie Kirk. That",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 101.86,
-      "context_end": 105.92,
-      "answer": "before finalizing",
-      "hint": "해당 음성 구간의 표현 · B… F… (2단어)",
+      "context_start": 171.52,
+      "context_end": 175.4,
+      "answer": "least one",
+      "hint": "해당 음성 구간의 표현 · L… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 104.68,
-      "end": 105.92
+      "start": 173.66,
+      "end": 174.26
     },
     {
-      "sentence": "of political crimes. Many were convicted of ____ dictator Nicolas Maduro.",
+      "sentence": "the Ten Commandments on a list of ____ documents",
       "meaning_context": {
-        "start": 112.66,
-        "end": 154.62,
-        "text": "the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has pardoned more than 1,000 people who were accused of political crimes. Many were convicted of conspiring against dictator Nicolas Maduro. John Otis reports he was ousted last January by the U.S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's",
+        "start": 201.12,
+        "end": 242.38,
+        "text": "from Ohio Public Media reports from Columbus. The bill designates Charlie Kirk Memorial Day in Ohio as October 14th, which was his birthday. It also gives K-12 teachers and university educators permission to teach about the positive influence of Judeo-Christian values on American history. and includes the Ten Commandments on a list of approved historical documents the teachers can display in classrooms. Republican State Senator Andrew Brenner said it's not indoctrination. There's a fundamental difference between teaching about religion and teaching religion. Critics say the bill promotes Christianity and its constitutionality is questionable. The move comes a day after the U.S. Supreme Court lets",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 129.76,
-      "context_end": 135.18,
-      "answer": "conspiring against",
-      "hint": "해당 음성 구간의 표현 · C… A… (2단어)",
+      "context_start": 219.46,
+      "context_end": 222.8,
+      "answer": "approved historical",
+      "hint": "해당 음성 구간의 표현 · A… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 132.74,
-      "end": 133.86
+      "start": 221.24,
+      "end": 222.2
     },
     {
-      "sentence": "would promote national reconciliation. More than 300 ____ are expected to be",
+      "sentence": "Christianity and its constitutionality is questionable. The ____ a day after the",
       "meaning_context": {
-        "start": 139.44,
-        "end": 181.28,
-        "text": ".S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's history and said it would promote national reconciliation. More than 300 political prisoners are expected to be released, while hundreds of former detainees will have criminal convictions or charges against them erased. Rodriguez, who is deeply unpopular for her longtime support of Maduro, has promised a transition to democracy, but so far she has refused to schedule presidential elections.",
+        "start": 219.96,
+        "end": 260.66,
+        "text": "Commandments on a list of approved historical documents the teachers can display in classrooms. Republican State Senator Andrew Brenner said it's not indoctrination. There's a fundamental difference between teaching about religion and teaching religion. Critics say the bill promotes Christianity and its constitutionality is questionable. The move comes a day after the U.S. Supreme Court lets stand laws in Texas and Louisiana requiring display of the Ten Commandments in schools. For NPR News, I'm Karen Kastler in Columbus. New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child. The charges were",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 156.06,
-      "context_end": 162.04,
-      "answer": "political prisoners",
-      "hint": "해당 음성 구간의 표현 · P… P… (2단어)",
+      "context_start": 236.5,
+      "context_end": 241.32,
+      "answer": "move comes",
+      "hint": "해당 음성 구간의 표현 · M… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 159.68,
-      "end": 160.8
+      "start": 240.02,
+      "end": 240.46
     },
     {
-      "sentence": "pay before the costs reach consumers. More ____",
+      "sentence": "toss earlier charges citing prosecutorial misconduct. Busfield ____ denied the allegations.",
       "meaning_context": {
-        "start": 185.08,
-        "end": 225.22,
-        "text": "NPR. The government says prices at the producer level dipped slightly in November, falling 1 tenth of 1 percent. But in the last 12 months, the producer price index has risen 5.7 percent. This index measures what producers pay before the costs reach consumers. More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. aid. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts.",
+        "start": 249.02,
+        "end": 289.82,
+        "text": "News, I'm Karen Kastler in Columbus. New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child. The charges were refiled Tuesday after a judge granted a defense motion in October to toss earlier charges citing prosecutorial misconduct. Busfield has repeatedly denied the allegations. European shares opened lower today after a mixed day in Asia, Japan's Nikkei edged lower but benchmarks in South Korea and Taiwan advanced U.S. stock futures up ahead of the opening bell on Wall Street. This is NPR News. This message comes from Jerry. Noticing your",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 201.6,
-      "context_end": 205.9,
-      "answer": "people have",
-      "hint": "해당 음성 구간의 표현 · P… H… (2단어)",
+      "context_start": 265.06,
+      "context_end": 271.16,
+      "answer": "has repeatedly",
+      "hint": "해당 음성 구간의 표현 · H… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 205.26,
-      "end": 205.9
+      "start": 269.16,
+      "end": 269.8
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.1,
-    "end": 106.76,
-    "transcript": "President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision.",
+    "start": 10.98,
+    "end": 58.46,
+    "transcript": "President Trump has concluded the G20 summit with world leaders, with Trump insisting that the U.S. remains a leader on the world stage. But there was more pushback against the president on Russia and also new alliances formed apart from the U.S. Here's NPR's Franco Ordonez. I think you're seeing more and more of the world looking for alternatives to America, especially among the European allies. mean, this first year of the administration, you really had allies kind of bending over backwards, going to great lengths to, you know, to flatter Trump, hoping that that would lead to more influence with the administration. But that's really no longer the case. You heard the increasingly blunt comments, particularly on Putin and Russia. During the summit-ending press conference, Trump defended his relationship with Russian leader Vladimir Putin.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,11 +157,14 @@
         ]
       },
       {
-        "label": "china · 중국",
+        "label": "summit · 정상회담",
         "terms": [
-          "china",
-          "chinese",
-          "중국"
+          "summit",
+          "summits",
+          "정상회담",
+          "정상 회담",
+          "정상회의",
+          "정상 회의"
         ]
       },
       {
@@ -173,18 +176,12 @@
         ]
       },
       {
-        "label": "ukraine · 우크라이나",
+        "label": "relationship · 관계",
         "terms": [
-          "ukraine",
-          "우크라이나"
-        ]
-      },
-      {
-        "label": "support · 지지",
-        "terms": [
-          "support",
-          "지지",
-          "지원"
+          "relationship",
+          "affair",
+          "관계",
+          "불륜"
         ]
       },
       {
@@ -201,9 +198,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.1,
-      "end": 106.76,
-      "transcript": "President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision.",
+      "start": 10.98,
+      "end": 58.46,
+      "transcript": "President Trump has concluded the G20 summit with world leaders, with Trump insisting that the U.S. remains a leader on the world stage. But there was more pushback against the president on Russia and also new alliances formed apart from the U.S. Here's NPR's Franco Ordonez. I think you're seeing more and more of the world looking for alternatives to America, especially among the European allies. mean, this first year of the administration, you really had allies kind of bending over backwards, going to great lengths to, you know, to flatter Trump, hoping that that would lead to more influence with the administration. But that's really no longer the case. You heard the increasingly blunt comments, particularly on Putin and Russia. During the summit-ending press conference, Trump defended his relationship with Russian leader Vladimir Putin.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -213,13 +210,50 @@
           ]
         },
         {
-          "label": "china · 중국",
+          "label": "summit · 정상회담",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
+            "summit",
+            "summits",
+            "정상회담",
+            "정상 회담",
+            "정상회의",
+            "정상 회의"
           ]
         },
+        {
+          "label": "russia · 러시아",
+          "terms": [
+            "russia",
+            "russian",
+            "러시아"
+          ]
+        },
+        {
+          "label": "relationship · 관계",
+          "terms": [
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 58.98,
+      "end": 112.0,
+      "transcript": "Three of the biggest players in tech, OpenAI, Anthropic and Meta, have teamed up to crack down on what they say was a Russian effort to use AI in support of its war in Ukraine. NPR's John Rauch reports. The three companies issued statements detailing what they found. An organization in Moscow used AI platforms to do things like brainstorm, write copy, do translations and create images for ads and social media posts. The goal was to find people who might be interested in foreign job opportunities and they targeted people in at least 20 countries, mostly in Africa. The scheme tried to hook them with money and job opportunities. OpenAI says that of the roughly 70,000 people who engaged with those ads on social media, about 70 people were recruited to act in support of Russia's war on Ukraine. The tech companies say they banned the accounts and stepped up efforts to detect any future activity. Ruich, NPR News.",
+      "keywords": [
         {
           "label": "russia · 러시아",
           "terms": [
@@ -244,47 +278,12 @@
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "company · 기업",
           "terms": [
-            "president",
-            "대통령"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 205.02,
-      "end": 260.44,
-      "transcript": "More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts. Carlin is an economist at Northwestern University. But that's a projection based on a model. It might be a really strong model, but it's still a projection. So the obvious question is what actually happened. So Carlin and his colleagues studied actual health data from Zambia. By April 2026, HIV deaths rose 26 percent, as aid cuts made it harder for people to receive treatment. The study is published in the National Bureau of Economic Research. researchers praised the work as a reality check on those early models and suggested that they weren't far off. Jonathan Lambert, NPR News.",
-      "keywords": [
-        {
-          "label": "trump · 트럼프",
-          "terms": [
-            "trump",
-            "트럼프"
-          ]
-        },
-        {
-          "label": "killed · 사망",
-          "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
-          ]
-        },
-        {
-          "label": "health · 건강",
-          "terms": [
-            "health",
-            "건강",
-            "보건"
+            "company",
+            "companies",
+            "기업",
+            "회사"
           ]
         }
       ],
@@ -292,9 +291,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Corva Coleman. President Trump will host leaders from G20 countries again today at his resort near Miami. Yesterday, many leaders expressed strong opposition to Russian President Vladimir Putin over his war in Ukraine. Trump had invited Putin to attend, but Putin appeared by video conference. After the meeting was over, Trump hosted many of the leaders for dinner. There, he pointed out that not all of the leaders have his respect. They're generally speaking great people. Many men, some women, but they're generally great. A few of them I do not like, I must be honest with you. There are a few I don't respect even in the slightest. But I will say most of them are unbelievable people. Trump will hold a press conference later today. Afterwards, he'll meet Chinese President Xi Jinping. California Governor Gavin Newsom does not have enough votes on the California Supreme Court for his plan to commute death sentences for state prisoners. He needs one more judge's support. From CAP Radio Harada Zavala reports the court is giving the governor a little more time. Newsom wants to commute all 548 people on California's death row to life in prison without the possibility of parole. But state law requires at least four Supreme Court justices to recommend commutations for people with multiple felony convictions. That applies to 382 prisoners. Only three of the five justices who heard the case supported the request. The court is giving Newsom until Friday to submit additional materials before finalizing its decision. In a social media post, Newsom said he was considering his options. He also said the court's decision does not affect the remaining 166 cases, which do not require the justice's approval. For NPR News, I'm Gerardo Zavala in Sacramento. Venezuela's government has pardoned more than 1,000 people who were accused of political crimes. Many were convicted of conspiring against dictator Nicolas Maduro. John Otis reports he was ousted last January by the U.S. Venezuela's U.S.-backed interim president, Delci Rodriguez, announced the measure in a televised address. She called her decree the largest pardon in Venezuela's history and said it would promote national reconciliation. More than 300 political prisoners are expected to be released, while hundreds of former detainees will have criminal convictions or charges against them erased. Rodriguez, who is deeply unpopular for her longtime support of Maduro, has promised a transition to democracy, but so far she has refused to schedule presidential elections. For NPR News, I'm John Otis. You're listening to NPR. The government says prices at the producer level dipped slightly in November, falling 1 tenth of 1 percent. But in the last 12 months, the producer price index has risen 5.7 percent. This index measures what producers pay before the costs reach consumers. More people have died in Zambia after the Trump administration cut funding for HIV AIDS. NPR's Jonathan Lambert reports on research into what happened after the Trump administration cut U.S. In early 2025, some researchers estimated that hundreds of thousands, perhaps millions, might die because of aid cuts. Carlin is an economist at Northwestern University. But that's a projection based on a model. It might be a really strong model, but it's still a projection. So the obvious question is what actually happened. So Carlin and his colleagues studied actual health data from Zambia. By April 2026, HIV deaths rose 26 percent, as aid cuts made it harder for people to receive treatment. The study is published in the National Bureau of Economic Research. researchers praised the work as a reality check on those early models and suggested that they weren't far off. Jonathan Lambert, NPR News. Australian officials say the effects of a cyber attack are hitting shoppers at the country's largest grocery store chain. Some shelves are empty at Woolworth's stores in Australia, company officials say that is hurting logistics. personal data of some 14 million Australian shoppers have also been exposed. I'm Corva Coleman, NPR News in Washington. Wanna hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News Now, sponsor free through Amazon Music. Or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News, I'm Giles Snyder. President Trump has concluded the G20 summit with world leaders, with Trump insisting that the U.S. remains a leader on the world stage. But there was more pushback against the president on Russia and also new alliances formed apart from the U.S. Here's NPR's Franco Ordonez. I think you're seeing more and more of the world looking for alternatives to America, especially among the European allies. mean, this first year of the administration, you really had allies kind of bending over backwards, going to great lengths to, you know, to flatter Trump, hoping that that would lead to more influence with the administration. But that's really no longer the case. You heard the increasingly blunt comments, particularly on Putin and Russia. During the summit-ending press conference, Trump defended his relationship with Russian leader Vladimir Putin. Three of the biggest players in tech, OpenAI, Anthropic and Meta, have teamed up to crack down on what they say was a Russian effort to use AI in support of its war in Ukraine. NPR's John Rauch reports. The three companies issued statements detailing what they found. An organization in Moscow used AI platforms to do things like brainstorm, write copy, do translations and create images for ads and social media posts. The goal was to find people who might be interested in foreign job opportunities and they targeted people in at least 20 countries, mostly in Africa. The scheme tried to hook them with money and job opportunities. OpenAI says that of the roughly 70,000 people who engaged with those ads on social media, about 70 people were recruited to act in support of Russia's war on Ukraine. The tech companies say they banned the accounts and stepped up efforts to detect any future activity. Ruich, NPR News. A judge in Minnesota has issued a nationwide arrest warrant for the Border Patrol agent charged in the killing of Alex Prettie. Forty-four-year-old Jesus Ochoa lives in Texas, but his whereabouts are not clear. Prettie was a Minneapolis nurse fatally shot during the Trump administration's immigration enforcement surge last January. Millions of Americans have been locked out of their retirement accounts for nearly two weeks now have access again. That's according to Financial Group, which says it cut out its clients after finding suspicious activity in its system. NPR's Stephen Bissaha says Principle still has not provided more details behind the reason for the outage. For the first time in about 12 days, Principle said its users were able to check their 401Ks and other retirement accounts. Now, in a statement on their website, the company said retirement customers could do transactions again with their accounts. This does not mean service will be smooth. The company warns clients they could deal with delays due to a backlog of requests. At least one class-action lawsuit has been filed against principal, with one customer saying he couldn't withdraw the funds he needed to pay rent. Stephen Basaha, NPR News. And you're listening to NPR News. Republican Ohio Governor Mike DeWine assigned a bill to honor the late conservative podcaster Charlie Kirk. That bill also includes supervision allowing public school classrooms to display the Ten Commandments. Karen Kasler from Ohio Public Media reports from Columbus. The bill designates Charlie Kirk Memorial Day in Ohio as October 14th, which was his birthday. It also gives K-12 teachers and university educators permission to teach about the positive influence of Judeo-Christian values on American history. and includes the Ten Commandments on a list of approved historical documents the teachers can display in classrooms. State Senator Andrew Brenner said it's not indoctrination. There's a fundamental difference between teaching about religion and teaching religion. say the bill promotes Christianity and its constitutionality is questionable. The move comes a day after the U.S. Supreme Court lets stand laws in Texas and Louisiana requiring display of the Ten Commandments in schools. For NPR News, I'm Karen Kastler in Columbus. New Mexico prosecutors have refiled charges accusing actor Timothy Busfield of criminal sexual contact with a child. The charges were refiled Tuesday after a judge granted a defense motion in October to toss earlier charges citing prosecutorial misconduct. Busfield has repeatedly denied the allegations. European shares opened lower today after a mixed day in Asia, Japan's Nikkei edged lower but benchmarks in South Korea and Taiwan advanced U.S. stock futures up ahead of the opening bell on Wall Street. This is NPR News. This message comes from Jerry. Noticing your car insurance rate creep up even without tickets or claims? You're not alone. That's why there's Jerry. Jerry handles the legwork by comparing quotes side by side from over 50 top insurers, so you can confidently hit buy. No spam calls, no hidden fees. Jerry even tracks rates and alerts you when it's best to shop. who say with Jerry could save over $1,300 a year. Don't overpay! Download the Jerry app or visit jerry.ai slash nprtoday.",
     "start": 0.0,
-    "end": 304.12,
+    "end": 318.06,
     "kind": "full_broadcast"
   }
 }
