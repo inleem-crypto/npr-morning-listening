@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, December 16 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 17 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-17T01:26:23.516072+00:00",
+  "generated_at": "2026-12-17T23:37:48.576915+00:00",
   "episode": {
-    "id": "8704b8b7-f111-4a1c-90d7-3c1e37b4490e",
-    "title": "8pm ET, December 16 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/71e216d68b1a3cf63b51ca466ce090a6d517a3a0159e40c8914e9a7bd6eeefc3.mp3",
-    "date": "2026-12-17T01:11:06+00:00",
+    "id": "ac0db3ac-5c2d-4405-96ad-cdc6960f9275",
+    "title": "6pm ET, December 17 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/3ee074be7ae320c765d82a00cdaab517ef44fdcefdf670748e5209cdfab48872.mp3",
+    "date": "2026-12-17T23:09:34+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/98687a3d-94d7-4380-b6dc-342c07da66ee/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=98687a3d-94d7-4380-b6dc-342c07da66ee&feed=O9WlY7a5&t=podcast&e=nx-s1-20261216-2000-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "71e216d68b1a3cf63b51ca466ce090a6d517a3a0159e40c8914e9a7bd6eeefc3"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fb87283c-2a96-4fc4-8f40-3d4b1284aa53/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=fb87283c-2a96-4fc4-8f40-3d4b1284aa53&feed=O9WlY7a5&t=podcast&e=nx-s1-20261217-1800-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "3ee074be7ae320c765d82a00cdaab517ef44fdcefdf670748e5209cdfab48872"
   },
   "items": [
     {
-      "sentence": "for a meeting of the anti-ballistic ____ strengthening",
+      "sentence": "Democratic Senator Elizabeth Warren says, actually, that ____ job.",
       "meaning_context": {
-        "start": 31.84,
-        "end": 73.24,
-        "text": "Macron pushed back against President Trump's narrative that President Putin wants to make a deal to end the war, but Zelensky does not. Macron declared, if there is a country that wants peace, it's Ukraine, a just and lasting peace that is not a capitulation and a violation of national sovereignty. Zelensky came to Paris for a meeting of the anti-ballistic coalition about strengthening Ukraine's air defenses. Zelensky told French TV how it felt to hear Russian Foreign Minister Sergei Lavrov describe the Ukrainian government as a Nazi regime at the G20. History is repeating itself today, he said. Ukraine knows very well. It was occupied by the Nazis in",
+        "start": 5.3,
+        "end": 46.24,
+        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 50.4,
-      "context_end": 53.52,
-      "answer": "coalition about",
-      "hint": "해당 음성 구간의 표현 · C… A… (2단어)",
+      "context_start": 22.74,
+      "context_end": 26.22,
+      "answer": "was his",
+      "hint": "해당 음성 구간의 표현 · W… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 52.0,
-      "end": 53.04
+      "start": 25.38,
+      "end": 25.9
     },
     {
-      "sentence": "recommending that Texas Democratic Congressman Henry Cuellar ____ and a fine for",
+      "sentence": "the secretary of commerce to stop NVIDIA ____ chips where it",
       "meaning_context": {
-        "start": 73.24,
-        "end": 114.22,
-        "text": "World War II, and millions were killed, including Jews from my family. Zelensky goes next to Brussels to meet with EU and NATO leaders. He is being embraced by the Trump administration in Miami, Eleanor Beardsley in Pierre News, Paris. The House Ethics Committee is recommending that Texas Democratic Congressman Henry Cuellar face censure and a fine for accepting more than $600,000 in impermissible gifts from foreign entities that were delivered in the form of compensation to his wife, and Pierre's Elena Moore reports. Cuellar and his wife were federally indicted during the Biden administration for allegedly accepting hundreds of thousands and bribes from a Mexico City-based bank and an oil and",
+        "start": 26.72,
+        "end": 68.22,
+        "text": "real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S. mission to the United Nations",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 90.2,
-      "context_end": 94.98,
-      "answer": "face censure",
-      "hint": "해당 음성 구간의 표현 · F… C… (2단어)",
+      "context_start": 43.72,
+      "context_end": 48.74,
+      "answer": "from selling",
+      "hint": "해당 음성 구간의 표현 · F… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 93.3,
-      "end": 94.14
+      "start": 46.96,
+      "end": 47.98
     },
     {
-      "sentence": "from President Trump. That move protects Cuellar ____",
+      "sentence": "own terms, I'll tell my story. Bruce ____ a Fox News contributor",
       "meaning_context": {
-        "start": 104.94,
-        "end": 145.66,
-        "text": "Cuellar and his wife were federally indicted during the Biden administration for allegedly accepting hundreds of thousands and bribes from a Mexico City-based bank and an oil and gas company operated by the Azerbaijan government. The couple denied the allegations, and in December of last year, both received a pardon from President Trump. That move protects Cuellar from conviction, but lawmakers on the Ethics Committee argued Wednesday that his actions still broke House rules. Now, whether the House ultimately votes to censure him is a decision for next year, given there are just days left in the current Congress. Elena Moore, NPR News. Google says it will allow schools and parents to turn off its AI search as part of a record-breaking settlement",
+        "start": 70.2,
+        "end": 110.94,
+        "text": "Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, Deputy U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, and she writes that soon, quote, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 121.88,
-      "context_end": 125.52,
-      "answer": "from conviction",
-      "hint": "해당 음성 구간의 표현 · F… C… (2단어)",
+      "context_start": 87.24,
+      "context_end": 92.08,
+      "answer": "had been",
+      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 124.8,
-      "end": 125.52
+      "start": 90.22,
+      "end": 90.82
     },
     {
-      "sentence": "to settle charges that it violated children's ____ The fine is the",
+      "sentence": "the next U.N. Secretary General, a ____ begins on January 1st.",
       "meaning_context": {
-        "start": 136.94,
-        "end": 177.58,
-        "text": "current Congress. Elena Moore, NPR News. Google says it will allow schools and parents to turn off its AI search as part of a record-breaking settlement with the Federal Trade Commission, and Pierre's Sequoia Carillo has more. Google will pay a $1 billion fine and allow changes to its search function to settle charges that it violated children's privacy law. The fine is the largest ever for a violation of the Children's Online Privacy Protection Act. The FTC alleges that the company, quote, deceptively and unfairly integrated an AI chatbot into Google search, rolling it out to children without giving parents the ability to turn it off. The settlement comes at the same time schools,",
+        "start": 96.56,
+        "end": 137.28,
+        "text": "spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 154.34,
-      "context_end": 159.08,
-      "answer": "privacy law",
-      "hint": "법률 관련 표현 · P… L… (2단어)",
+      "context_start": 114.32,
+      "context_end": 119.42,
+      "answer": "job that",
+      "hint": "해당 음성 구간의 표현 · J… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 157.08,
-      "end": 157.78
+      "start": 116.66,
+      "end": 117.14
     },
     {
-      "sentence": "Last month, the company said it could ____ AI overviews from search,",
+      "sentence": "make Amazon hire drivers directly, use existing ____ UPS, or relinquish control",
       "meaning_context": {
-        "start": 164.1,
-        "end": 205.38,
-        "text": "FTC alleges that the company, quote, deceptively and unfairly integrated an AI chatbot into Google search, rolling it out to children without giving parents the ability to turn it off. The settlement comes at the same time schools, parents, and lawmakers are protesting Google's stance on AI at school. Last month, the company said it could not separate AI overviews from search, and instead said schools that did not want AI would not be able to use search at all. Sequoia Carillo, NPR News. U.S. stocks rallied to their biggest gain since the day after Thanksgiving today. This is NPR News. A Venezuelan delivery driver who was shot in his car by a federal",
+        "start": 120.62,
+        "end": 161.92,
+        "text": "News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. — The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. — Amazon says the legislation",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 182.72,
-      "context_end": 186.86,
-      "answer": "not separate",
-      "hint": "해당 음성 구간의 표현 · N… S… (2단어)",
+      "context_start": 138.04,
+      "context_end": 143.38,
+      "answer": "carriers like",
+      "hint": "해당 음성 구간의 표현 · C… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 184.36,
-      "end": 185.22
+      "start": 140.96,
+      "end": 141.6
     },
     {
-      "sentence": "with his side mirror while trying to ____",
+      "sentence": "A ____ ordered the release of",
       "meaning_context": {
-        "start": 196.44,
-        "end": 237.42,
-        "text": "since the day after Thanksgiving today. This is NPR News. A Venezuelan delivery driver who was shot in his car by a federal immigration officer in Texas has pleaded guilty to assaulting an ICE officer while trying to evade arrest. Authorities allege Rafael Garces Perez struck an officer with his side mirror while trying to drive away. Garces Perez was shot in the back, and he underwent surgery a couple of weeks later to remove the bullet. it. Cosmic rays from deep space are helping farmers adapt to climate change, and PR's Dury Buskerin reports the technology is being used to grow crops with less water. It's physics, really. When cosmic rays collide with the atmosphere, it sends showers of neutrons down to",
+        "start": 167.54,
+        "end": 208.36,
+        "text": "Wuthman in New York City. U.S. stock indexes soared today, Nvidia and other stocks tied to A.I. carried Wall Street to one of its best days of the year. The S&P 500 rose more than 3 percent for its first back-to-back gain of at least 1 percent since August the Dow rose more than 2 percent. This is NPR. A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 214.8,
-      "context_end": 217.26,
-      "answer": "drive away",
-      "hint": "해당 음성 구간의 표현 · D… A… (2단어)",
+      "context_start": 187.16,
+      "context_end": 188.88,
+      "answer": "judge has",
+      "hint": "판사 관련 표현 · J… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 216.72,
-      "end": 217.26
+      "start": 187.64,
+      "end": 188.16
     },
     {
-      "sentence": "showers of neutrons down to Earth. When ____ the ground, they're absorbed,",
+      "sentence": "on December 2nd. The International Criminal Court ____ the arrest of two",
       "meaning_context": {
-        "start": 218.02,
-        "end": 258.78,
-        "text": "Perez was shot in the back, and he underwent surgery a couple of weeks later to remove the bullet. it. Cosmic rays from deep space are helping farmers adapt to climate change, and PR's Dury Buskerin reports the technology is being used to grow crops with less water. It's physics, really. When cosmic rays collide with the atmosphere, it sends showers of neutrons down to Earth. When they hit the ground, they're absorbed, or they bounce, based on how much water is in the soil. Yert der Kahn of the International Atomic Energy Agency and the Food and Agriculture Organization says the sensors can measure entire fields. That's, of course, saves labor, saves cost, but also helps us to measure continuously",
+        "start": 189.08,
+        "end": 229.9,
+        "text": "15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International Criminal Court has ordered the arrest of two senior Venezuelan officials. NPR's Kerry Con reports the global court says the officials committed crimes against humanity during a brutal government crackdown on dissidents nearly a decade ago. The unsealed arrest warrants charge two top security officials with crimes including torture, rape, and other forms of sexual violence against prisoners held in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 235.76,
-      "context_end": 239.72,
-      "answer": "they hit",
-      "hint": "해당 음성 구간의 표현 · T… H… (2단어)",
+      "context_start": 206.32,
+      "context_end": 210.7,
+      "answer": "has ordered",
+      "hint": "해당 음성 구간의 표현 · H… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 238.34,
-      "end": 238.58
+      "start": 209.14,
+      "end": 209.72
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 24.82,
-    "end": 122.98,
-    "transcript": "French President Emmanuel Macron welcomed Ukrainian President Volodymyr Zelensky in Paris today And Paris-Eleanor Beardsley reports Macron pushed back against President Trump's narrative that President Putin wants to make a deal to end the war, but Zelensky does not. declared, there is a country that wants peace, it's Ukraine, a just and lasting peace that is not a capitulation and a violation of national sovereignty. Zelensky came to Paris for a meeting of the anti-ballistic coalition about strengthening Ukraine's air defenses. Zelensky told French TV how it felt to hear Russian Foreign Minister Sergei Lavrov describe the Ukrainian government as a Nazi regime at the G20. History is repeating itself today, he said. Ukraine knows very well. It was occupied by the Nazis in World War II, and millions were killed, including Jews from my family. Zelensky goes next to Brussels to meet with EU and NATO leaders. He is being embraced by the Trump administration in Miami, Beardsley in Pierre News, Paris. House Ethics Committee is recommending that Texas Democratic Congressman Henry Cuellar face censure and a fine for accepting more than $600,000 in impermissible gifts from foreign entities that were delivered in the form of to his wife, and Pierre's Elena Moore reports. Cuellar and his wife were federally indicted during the Biden administration for allegedly accepting hundreds of thousands and bribes from a Mexico City-based bank and an oil and gas company operated by the Azerbaijan government. The couple denied the allegations, and in December of last year, both received a pardon from President Trump.",
+    "start": 10.8,
+    "end": 66.96,
+    "transcript": "Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,18 +157,28 @@
         ]
       },
       {
-        "label": "russia · 러시아",
+        "label": "nvidia · 엔비디아",
         "terms": [
-          "russia",
-          "russian",
-          "러시아"
+          "nvidia",
+          "엔비디아"
         ]
       },
       {
-        "label": "ukraine · 우크라이나",
+        "label": "relationship · 관계",
         "terms": [
-          "ukraine",
-          "우크라이나"
+          "relationship",
+          "affair",
+          "관계",
+          "불륜"
+        ]
+      },
+      {
+        "label": "officer · 임원",
+        "terms": [
+          "officer",
+          "executive",
+          "임원",
+          "책임자"
         ]
       },
       {
@@ -176,25 +186,6 @@
         "terms": [
           "president",
           "대통령"
-        ]
-      },
-      {
-        "label": "government · 정부",
-        "terms": [
-          "government",
-          "정부"
-        ]
-      },
-      {
-        "label": "agreement · 합의",
-        "terms": [
-          "agreement",
-          "deal",
-          "deals",
-          "합의",
-          "협정",
-          "거래",
-          "계약"
         ]
       }
     ],
@@ -204,9 +195,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 24.82,
-      "end": 122.98,
-      "transcript": "French President Emmanuel Macron welcomed Ukrainian President Volodymyr Zelensky in Paris today And Paris-Eleanor Beardsley reports Macron pushed back against President Trump's narrative that President Putin wants to make a deal to end the war, but Zelensky does not. declared, there is a country that wants peace, it's Ukraine, a just and lasting peace that is not a capitulation and a violation of national sovereignty. Zelensky came to Paris for a meeting of the anti-ballistic coalition about strengthening Ukraine's air defenses. Zelensky told French TV how it felt to hear Russian Foreign Minister Sergei Lavrov describe the Ukrainian government as a Nazi regime at the G20. History is repeating itself today, he said. Ukraine knows very well. It was occupied by the Nazis in World War II, and millions were killed, including Jews from my family. Zelensky goes next to Brussels to meet with EU and NATO leaders. He is being embraced by the Trump administration in Miami, Beardsley in Pierre News, Paris. House Ethics Committee is recommending that Texas Democratic Congressman Henry Cuellar face censure and a fine for accepting more than $600,000 in impermissible gifts from foreign entities that were delivered in the form of to his wife, and Pierre's Elena Moore reports. Cuellar and his wife were federally indicted during the Biden administration for allegedly accepting hundreds of thousands and bribes from a Mexico City-based bank and an oil and gas company operated by the Azerbaijan government. The couple denied the allegations, and in December of last year, both received a pardon from President Trump.",
+      "start": 10.8,
+      "end": 66.96,
+      "transcript": "Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -216,18 +207,28 @@
           ]
         },
         {
-          "label": "russia · 러시아",
+          "label": "nvidia · 엔비디아",
           "terms": [
-            "russia",
-            "russian",
-            "러시아"
+            "nvidia",
+            "엔비디아"
           ]
         },
         {
-          "label": "ukraine · 우크라이나",
+          "label": "relationship · 관계",
           "terms": [
-            "ukraine",
-            "우크라이나"
+            "relationship",
+            "affair",
+            "관계",
+            "불륜"
+          ]
+        },
+        {
+          "label": "officer · 임원",
+          "terms": [
+            "officer",
+            "executive",
+            "임원",
+            "책임자"
           ]
         },
         {
@@ -236,25 +237,6 @@
             "president",
             "대통령"
           ]
-        },
-        {
-          "label": "government · 정부",
-          "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "agreement · 합의",
-          "terms": [
-            "agreement",
-            "deal",
-            "deals",
-            "합의",
-            "협정",
-            "거래",
-            "계약"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
@@ -262,15 +244,31 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 139.42,
-      "end": 194.26,
-      "transcript": "Google says it will allow schools and parents to turn off its AI search as part of a record-breaking settlement with the Federal Trade Commission, and Pierre's Sequoia Carillo has more. Google will pay a $1 billion fine and allow changes to its search function to settle charges that it violated children's privacy law. The fine is the largest ever for a violation of the Children's Online Privacy Protection Act. The FTC alleges that the company, deceptively and unfairly integrated an AI chatbot into Google search, rolling it out to children without giving parents the ability to turn it off. The settlement comes at the same time schools, parents, and lawmakers are protesting Google's stance on AI at school. Last month, the company said it could not separate AI overviews from search, and instead said schools that did not want AI would not be able to use search at all. Sequoia Carillo, NPR News.",
+      "start": 67.12,
+      "end": 165.18,
+      "transcript": "mission to the United Nations is thinning out, Ambassador Mike Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, she writes that soon, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. Amazon says the legislation will raise the cost of delivery, and they're considering a lawsuit.",
       "keywords": [
         {
-          "label": "trade · 무역",
+          "label": "trump · 트럼프",
           "terms": [
-            "trade",
-            "무역"
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "return · 복귀",
+          "terms": [
+            "return",
+            "returning",
+            "복귀",
+            "돌아"
+          ]
+        },
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
           ]
         },
         {
@@ -283,11 +281,11 @@
           ]
         },
         {
-          "label": "school · 학교",
+          "label": "security · 안보",
           "terms": [
-            "school",
-            "schools",
-            "학교"
+            "security",
+            "안보",
+            "보안"
           ]
         }
       ],
@@ -295,9 +293,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Capital One with the Venture XCard. Earn unlimited double miles and a $300 annual Capital One travel credit. Capital One. What's in your wallet? of fly. at CapitalOne.com. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. French President Emmanuel Macron welcomed Ukrainian President Volodymyr Zelensky in Paris today And Paris-Eleanor Beardsley reports Macron pushed back against President Trump's narrative that President Putin wants to make a deal to end the war, but Zelensky does not. declared, there is a country that wants peace, it's Ukraine, a just and lasting peace that is not a capitulation and a violation of national sovereignty. Zelensky came to Paris for a meeting of the anti-ballistic coalition about strengthening Ukraine's air defenses. Zelensky told French TV how it felt to hear Russian Foreign Minister Sergei Lavrov describe the Ukrainian government as a Nazi regime at the G20. History is repeating itself today, he said. Ukraine knows very well. It was occupied by the Nazis in World War II, and millions were killed, including Jews from my family. Zelensky goes next to Brussels to meet with EU and NATO leaders. He is being embraced by the Trump administration in Miami, Beardsley in Pierre News, Paris. House Ethics Committee is recommending that Texas Democratic Congressman Henry Cuellar face censure and a fine for accepting more than $600,000 in impermissible gifts from foreign entities that were delivered in the form of to his wife, and Pierre's Elena Moore reports. Cuellar and his wife were federally indicted during the Biden administration for allegedly accepting hundreds of thousands and bribes from a Mexico City-based bank and an oil and gas company operated by the Azerbaijan government. The couple denied the allegations, and in December of last year, both received a pardon from President Trump. That move protects Cuellar from conviction, but lawmakers on the Ethics Committee argued Wednesday that his actions still broke House rules. Now, whether the House ultimately votes to censure him is a decision for next year, given there are just days left in the current Congress. Elena Moore, NPR News. Google says it will allow schools and parents to turn off its AI search as part of a record-breaking settlement with the Federal Trade Commission, and Pierre's Sequoia Carillo has more. Google will pay a $1 billion fine and allow changes to its search function to settle charges that it violated children's privacy law. The fine is the largest ever for a violation of the Children's Online Privacy Protection Act. The FTC alleges that the company, deceptively and unfairly integrated an AI chatbot into Google search, rolling it out to children without giving parents the ability to turn it off. The settlement comes at the same time schools, parents, and lawmakers are protesting Google's stance on AI at school. Last month, the company said it could not separate AI overviews from search, and instead said schools that did not want AI would not be able to use search at all. Sequoia Carillo, NPR News. U.S. stocks rallied to their biggest gain since the day after Thanksgiving today. This is NPR News. A Venezuelan delivery driver who was shot in his car by a federal immigration officer in Texas has pleaded guilty to assaulting an ICE officer while trying to evade arrest. allege Rafael Garces Perez struck an officer with his side mirror while trying to drive away. Garces Perez was shot in the back, he underwent surgery a couple of weeks later to remove the bullet. it. Cosmic rays from deep space are helping farmers adapt to climate change, and PR's Dury Buskerin reports the technology is being used to grow crops with less water. It's physics, really. When cosmic rays collide with the atmosphere, it sends showers of neutrons down to Earth. When they hit the ground, they're absorbed, or they bounce, based on how much water is in the soil. Yert der Kahn of the International Atomic Energy Agency and the Food and Agriculture Organization says the sensors can measure entire fields. That's, of course, saves labor, saves cost, but also helps us to measure continuously the water content in the soil. are now testing versions of the sensor that can be transported to remote areas on donkeys or can take measurements over wide areas from the back of a truck. Buskerin, NPR News. The nation's largest electric grid operator says it may have to cut power to data centers to avoid imposing rolling outages across the Washington DC metropolitan area during the hottest days next summer. PJM says that stopgap measures it's used in the past may no longer be enough. Northern Virginia is the world's largest data center market and is on the front lines of the nationwide scramble for electricity. This is NPR News from Washington. This message comes from WISE, the smart way to manage your money around the world. WISE, you can send, spend, and receive money in over 40 currencies at the mid-market rate. Learn more at WISE.com. T's and T's apply.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Rylan Barton. Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S. mission to the United Nations is thinning out, Ambassador Mike Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, she writes that soon, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. Amazon says the legislation will raise the cost of delivery, and they're considering a lawsuit. For NPR News, I'm Walter Wuthman in New York City. U.S. stock indexes soared today, Nvidia and other stocks tied to A.I. carried Wall Street to one of its best days of the year. The S&P 500 rose more than 3 percent for its first back-to-back gain of at least 1 percent since August the Dow rose more than 2 percent. This is NPR. A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International Criminal Court has ordered the arrest of two senior Venezuelan officials. NPR's Kerry Con reports the global court says the officials committed crimes against humanity during a brutal government crackdown on dissidents nearly a decade ago. The unsealed arrest warrants charge two top security officials with crimes including torture, rape, and other forms of sexual violence against prisoners held in Venezuelan detention centers and other clandestine sites from 2017 to 2020. These are the first warrants made public for officials who participated in a nationwide crackdown following the 2017 protests against former Venezuelan leader Nicolás Maduro. Both officials, Granco-Arteaga and Ivan Hernandez-Dala, have left their top security posts. The ICC has no power to enforce its warrants. Venezuela announced it was withdrawing from the ICC earlier this year. Kerry Khan, NPR News, Rio de Janeiro. The 2028 Women's Tour de France will feature a cobblestone section for the first time in the race. Organizers say riders face 10 miles of unpaved road during the second half of stage two. Cobblestone sections already feature in the men's tour. The 2028 race is expected to again have nine stages. This is NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V-A dot com. Code NPR.",
     "start": 0.0,
-    "end": 315.28,
+    "end": 317.02,
     "kind": "full_broadcast"
   }
 }
