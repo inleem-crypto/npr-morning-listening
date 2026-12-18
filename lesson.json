@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 17 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 18 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,182 +10,167 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-17T23:37:48.576915+00:00",
+  "generated_at": "2026-12-18T23:42:35.898433+00:00",
   "episode": {
-    "id": "ac0db3ac-5c2d-4405-96ad-cdc6960f9275",
-    "title": "6pm ET, December 17 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/3ee074be7ae320c765d82a00cdaab517ef44fdcefdf670748e5209cdfab48872.mp3",
-    "date": "2026-12-17T23:09:34+00:00",
+    "id": "52a1d12a-ca5d-40d2-b17e-bd12e830e2de",
+    "title": "6pm ET, December 18 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/a3f9ed60cbd218856a94cea47d5c4216d831e0ccbb63f29115f7cdecc6859d54.mp3",
+    "date": "2026-12-18T23:09:51+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/fb87283c-2a96-4fc4-8f40-3d4b1284aa53/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=fb87283c-2a96-4fc4-8f40-3d4b1284aa53&feed=O9WlY7a5&t=podcast&e=nx-s1-20261217-1800-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "3ee074be7ae320c765d82a00cdaab517ef44fdcefdf670748e5209cdfab48872"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d4058cfb-f965-46a5-b629-1c539826ad26/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=d4058cfb-f965-46a5-b629-1c539826ad26&feed=O9WlY7a5&t=podcast&e=nx-s1-20261218-1800-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "a3f9ed60cbd218856a94cea47d5c4216d831e0ccbb63f29115f7cdecc6859d54"
   },
   "items": [
     {
-      "sentence": "Democratic Senator Elizabeth Warren says, actually, that ____ job.",
+      "sentence": "father who died following a brutal subway ____",
       "meaning_context": {
-        "start": 5.3,
-        "end": 46.24,
-        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop",
+        "start": 5.28,
+        "end": 46.28,
+        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. The killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 22.74,
-      "context_end": 26.22,
-      "answer": "was his",
-      "hint": "해당 음성 구간의 표현 · W… H… (2단어)",
+      "context_start": 23.28,
+      "context_end": 25.86,
+      "answer": "attack last",
+      "hint": "공격 관련 표현 · A… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.38,
-      "end": 25.9
+      "start": 25.3,
+      "end": 25.86
     },
     {
-      "sentence": "the secretary of commerce to stop NVIDIA ____ chips where it",
+      "sentence": "of the city. Liang's cousin Jimmy Wu ____ crying as he",
       "meaning_context": {
-        "start": 26.72,
-        "end": 68.22,
-        "text": "real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S. mission to the United Nations",
+        "start": 28.82,
+        "end": 69.62,
+        "text": "as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said And the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 43.72,
-      "context_end": 48.74,
-      "answer": "from selling",
-      "hint": "해당 음성 구간의 표현 · F… S… (2단어)",
+      "context_start": 46.5,
+      "context_end": 50.4,
+      "answer": "broke down",
+      "hint": "해당 음성 구간의 표현 · B… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 46.96,
-      "end": 47.98
+      "start": 48.96,
+      "end": 49.46
     },
     {
-      "sentence": "own terms, I'll tell my story. Bruce ____ a Fox News contributor",
+      "sentence": "more ethanol and typically costs less than ____",
       "meaning_context": {
-        "start": 70.2,
-        "end": 110.94,
-        "text": "Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, Deputy U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, and she writes that soon, quote, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent",
+        "start": 60.86,
+        "end": 101.74,
+        "text": "break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to President Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 87.24,
-      "context_end": 92.08,
-      "answer": "had been",
-      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
+      "context_start": 78.4,
+      "context_end": 81.62,
+      "answer": "regular gas",
+      "hint": "해당 음성 구간의 표현 · R… G… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 90.22,
-      "end": 90.82
+      "start": 80.88,
+      "end": 81.62
     },
     {
-      "sentence": "the next U.N. Secretary General, a ____ begins on January 1st.",
+      "sentence": "summer. But that ban has been waived ____ since 2022,",
       "meaning_context": {
-        "start": 96.56,
-        "end": 137.28,
-        "text": "spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City",
+        "start": 83.86,
+        "end": 125.14,
+        "text": "some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, and since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News. About 250 employees",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 114.32,
-      "context_end": 119.42,
-      "answer": "job that",
-      "hint": "해당 음성 구간의 표현 · J… T… (2단어)",
+      "context_start": 101.74,
+      "context_end": 106.24,
+      "answer": "every summer",
+      "hint": "해당 음성 구간의 표현 · E… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 116.66,
-      "end": 117.14
+      "start": 104.12,
+      "end": 104.96
     },
     {
-      "sentence": "make Amazon hire drivers directly, use existing ____ UPS, or relinquish control",
+      "sentence": "since last year in response to a ____ the cuts.",
       "meaning_context": {
-        "start": 120.62,
-        "end": 161.92,
-        "text": "News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. — The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. — Amazon says the legislation",
+        "start": 123.36,
+        "end": 164.86,
+        "text": "About 250 employees at the CDC are getting their jobs back, and PR's Rob Stein reports the workers have been on paid administrative leave since last year amid a legal battle with the Trump administration. CDC Director Erica Schwartz told employees that the agency will reinstate the workers who had been on leave since last year in response to a lawsuit challenging the cuts. The employees had worked on a range of health issues, including chronic diseases, birth defects, infectious diseases like AIDS, smoking, and reproductive health. They were among several thousand cut by the Trump administration. Independent public health experts remained alarmed by turmoil at the CDC,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 138.04,
-      "context_end": 143.38,
-      "answer": "carriers like",
-      "hint": "해당 음성 구간의 표현 · C… L… (2단어)",
+      "context_start": 141.2,
+      "context_end": 144.96,
+      "answer": "lawsuit challenging",
+      "hint": "해당 음성 구간의 표현 · L… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 140.96,
-      "end": 141.6
+      "start": 143.4,
+      "end": 144.44
     },
     {
-      "sentence": "A ____ ordered the release of",
+      "sentence": "appeals court has overturned the murder convictions ____ a new trial for",
       "meaning_context": {
-        "start": 167.54,
-        "end": 208.36,
-        "text": "Wuthman in New York City. U.S. stock indexes soared today, Nvidia and other stocks tied to A.I. carried Wall Street to one of its best days of the year. The S&P 500 rose more than 3 percent for its first back-to-back gain of at least 1 percent since August the Dow rose more than 2 percent. This is NPR. A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International",
+        "start": 170.4,
+        "end": 210.92,
+        "text": "Rob Stein in peer news. The S&P 500 jumped nearly 1.5% to finish its best three-day stretch since two Aprils ago, the Dow climbed nearly 1.25%, and the NASDAQ rose nearly 2%. This is NPR. are. An appeals court has overturned the murder convictions and ordered a new trial for a man who was sentenced to 130 years in prison for the killing of two teen girls in Delphi, Indiana, in 2017. The decision was announced today. Lawyers for Richard Allen have argued that police use confessions gathered while he was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.16,
-      "context_end": 188.88,
-      "answer": "judge has",
-      "hint": "판사 관련 표현 · J… H… (2단어)",
+      "context_start": 187.58,
+      "context_end": 191.84,
+      "answer": "and ordered",
+      "hint": "해당 음성 구간의 표현 · A… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 187.64,
-      "end": 188.16
+      "start": 190.14,
+      "end": 190.86
     },
     {
-      "sentence": "on December 2nd. The International Criminal Court ____ the arrest of two",
+      "sentence": "approved a new national security strategy and ____ They include",
       "meaning_context": {
-        "start": 189.08,
-        "end": 229.9,
-        "text": "15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International Criminal Court has ordered the arrest of two senior Venezuelan officials. NPR's Kerry Con reports the global court says the officials committed crimes against humanity during a brutal government crackdown on dissidents nearly a decade ago. The unsealed arrest warrants charge two top security officials with crimes including torture, rape, and other forms of sexual violence against prisoners held in",
+        "start": 204.7,
+        "end": 245.84,
+        "text": "was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping up its defense spending and says it may seek to acquire nuclear-powered submarines, and PR's Anthony Kuhn reports on Japan's first major overhaul of its national security strategy in four years. Japan's cabinet approved a new national security strategy and related documents. They include plans to increase defense and related spending to 3 percent of GDP by 2031. That's less than the 5 percent that the Trump administration wants, but Japan is struggling with inflation in government debt. The new strategy did not include plans, which the government was considering, to change its non-nuclear policies to",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 206.32,
-      "context_end": 210.7,
-      "answer": "has ordered",
-      "hint": "해당 음성 구간의 표현 · H… O… (2단어)",
+      "context_start": 222.32,
+      "context_end": 226.74,
+      "answer": "related documents",
+      "hint": "해당 음성 구간의 표현 · R… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 209.14,
-      "end": 209.72
+      "start": 224.78,
+      "end": 225.76
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.8,
-    "end": 66.96,
-    "transcript": "Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S.",
+    "start": 10.52,
+    "end": 64.76,
+    "transcript": "killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York.",
     "keywords": [
       {
-        "label": "trump · 트럼프",
+        "label": "china · 중국",
         "terms": [
-          "trump",
-          "트럼프"
+          "china",
+          "chinese",
+          "중국"
         ]
       },
       {
-        "label": "nvidia · 엔비디아",
+        "label": "trade · 무역",
         "terms": [
-          "nvidia",
-          "엔비디아"
+          "trade",
+          "무역"
         ]
       },
       {
-        "label": "relationship · 관계",
+        "label": "attack · 공격",
         "terms": [
-          "relationship",
-          "affair",
-          "관계",
-          "불륜"
-        ]
-      },
-      {
-        "label": "officer · 임원",
-        "terms": [
-          "officer",
-          "executive",
-          "임원",
-          "책임자"
-        ]
-      },
-      {
-        "label": "president · 대통령",
-        "terms": [
-          "president",
-          "대통령"
+          "attack",
+          "attacks",
+          "공격",
+          "공습"
         ]
       }
     ],
@@ -195,47 +180,32 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.8,
-      "end": 66.96,
-      "transcript": "Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S.",
+      "start": 10.52,
+      "end": 64.76,
+      "transcript": "killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "china · 중국",
           "terms": [
-            "trump",
-            "트럼프"
+            "china",
+            "chinese",
+            "중국"
           ]
         },
         {
-          "label": "nvidia · 엔비디아",
+          "label": "trade · 무역",
           "terms": [
-            "nvidia",
-            "엔비디아"
+            "trade",
+            "무역"
           ]
         },
         {
-          "label": "relationship · 관계",
+          "label": "attack · 공격",
           "terms": [
-            "relationship",
-            "affair",
-            "관계",
-            "불륜"
-          ]
-        },
-        {
-          "label": "officer · 임원",
-          "terms": [
-            "officer",
-            "executive",
-            "임원",
-            "책임자"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
           ]
         }
       ],
@@ -244,48 +214,32 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 67.12,
-      "end": 165.18,
-      "transcript": "mission to the United Nations is thinning out, Ambassador Mike Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, she writes that soon, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. Amazon says the legislation will raise the cost of delivery, and they're considering a lawsuit.",
+      "start": 65.02,
+      "end": 123.2,
+      "transcript": "A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "russia · 러시아",
           "terms": [
-            "trump",
-            "트럼프"
+            "russia",
+            "russian",
+            "러시아"
           ]
         },
         {
-          "label": "return · 복귀",
+          "label": "ukraine · 우크라이나",
           "terms": [
-            "return",
-            "returning",
-            "복귀",
-            "돌아"
+            "ukraine",
+            "우크라이나"
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "prices · 물가",
           "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
-          "label": "company · 기업",
-          "terms": [
-            "company",
-            "companies",
-            "기업",
-            "회사"
-          ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
+            "prices",
+            "price",
+            "물가",
+            "가격"
           ]
         }
       ],
@@ -293,9 +247,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Rylan Barton. Commerce Secretary Howard Lutnick insisted in combative testimony before Congress today that it was not his job to block Singapore-based megaspeed from buying NVIDIA's advanced artificial intelligence chips. Massachusetts Democratic Senator Elizabeth Warren says, actually, that was his job. It was a real sleight-of-hand game that he kept wanting to play. And again, saying, not my fault, it's NVIDIA's fault that NVIDIA was selling its chips where it shouldn't have. No, it is the job of the secretary of commerce to stop NVIDIA from selling chips where it shouldn't be selling. Lutnik says a former megaspeed executive who had an affair with NVIDIA CEO Jensen Huang will soon be indicted by the Justice Department. South Carolina Republican Senator Tim Scott has demanded documents related to the Commerce Department's handling of the situation. The White House says President Trump still stands by Lutnik. The U.S. mission to the United Nations is thinning out, Ambassador Mike Waltz plans to return to Washington to become press secretary, and President Trump just fired his deputy, as NPR's Michelle Kellerman reports. In a social media post, U.N. Ambassador Tammy Bruce announced that her last day in Trump administration was on Wednesday, she writes that soon, on my own terms, I'll tell my story. Bruce had been a Fox News contributor when she says she got a call from President Trump first to become the State Department spokesperson. She was a polarizing figure there and was later sent to New York to be a deputy ambassador. The Wall Street Journal recently reported on her clashes with staff at the UN. The shake-up comes as the U.S. and other permanent Security Council members struggle to agree on who should be the next U.N. Secretary General, a job that begins on January 1st. Michelle Kellerman, NPR News, the State Department. New York City is the first in the country to regulate Amazon's use of third-party delivery drivers. As Walter Wuthman of member station WNYC reports, this will mean a shift away from relying on app-based gig workers and independent delivery services. — The New York City Council bill will make Amazon hire drivers directly, use existing carriers like UPS, or relinquish control over its third-party contractors. The company would assume more liability for vehicle crashes. Reginald Ellis is an Amazon delivery driver in Queens. The message is since that Amazon is that the bullies can no longer bully the people that make them all the money. Amazon says the legislation will raise the cost of delivery, and they're considering a lawsuit. For NPR News, I'm Walter Wuthman in New York City. U.S. stock indexes soared today, Nvidia and other stocks tied to A.I. carried Wall Street to one of its best days of the year. The S&P 500 rose more than 3 percent for its first back-to-back gain of at least 1 percent since August the Dow rose more than 2 percent. This is NPR. A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that killed a Chinese cook. She's accused of harassing Leon Jitsai, but not of participating in the beating. Two others are accused of chasing Leon and fatally injuring him. She has been in custody since she surrendered to authorities on December 2nd. The International Criminal Court has ordered the arrest of two senior Venezuelan officials. NPR's Kerry Con reports the global court says the officials committed crimes against humanity during a brutal government crackdown on dissidents nearly a decade ago. The unsealed arrest warrants charge two top security officials with crimes including torture, rape, and other forms of sexual violence against prisoners held in Venezuelan detention centers and other clandestine sites from 2017 to 2020. These are the first warrants made public for officials who participated in a nationwide crackdown following the 2017 protests against former Venezuelan leader Nicolás Maduro. Both officials, Granco-Arteaga and Ivan Hernandez-Dala, have left their top security posts. The ICC has no power to enforce its warrants. Venezuela announced it was withdrawing from the ICC earlier this year. Kerry Khan, NPR News, Rio de Janeiro. The 2028 Women's Tour de France will feature a cobblestone section for the first time in the race. Organizers say riders face 10 miles of unpaved road during the second half of stage two. Cobblestone sections already feature in the men's tour. The 2028 race is expected to again have nine stages. This is NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V-A dot com. Code NPR.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News. About 250 employees at the CDC are getting their jobs back, and PR's Rob Stein reports the workers have been on paid administrative leave since last year amid a legal battle with the Trump administration. CDC Director Erica Schwartz told employees that the agency will reinstate the workers who had been on leave since last year in response to a lawsuit challenging the cuts. The employees had worked on a range of health issues, including chronic diseases, birth defects, infectious diseases like AIDS, smoking, and reproductive health. They were among several thousand cut by the Trump administration. Independent public health experts remained alarmed by turmoil at the CDC, especially as dangerous diseases like measles have re-emerged. Rob Stein in peer news. S&P 500 jumped nearly 1.5% to finish its best three-day stretch since two Aprils ago, the Dow climbed nearly 1.25%, and the NASDAQ rose nearly 2%. This is NPR. are. An appeals court has overturned the murder convictions and ordered a new trial for a man who was sentenced to 130 years in prison for the killing of two teen girls in Delphi, Indiana, in 2017. The decision was announced today. for Richard Allen have argued that police use confessions gathered while he was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping up its defense spending and says it may seek to acquire nuclear-powered submarines, and PR's Anthony Kuhn reports on Japan's first major overhaul of its national security strategy in four years. Japan's cabinet approved a new national security strategy and related documents. They include plans to increase defense and related spending to 3 percent of GDP by 2031. That's less than the 5 percent that the Trump administration wants, but Japan is struggling with inflation in government debt. The new strategy did not include plans, which the government was considering, to change its non-nuclear policies to allow the U.S. military to bring nuclear weapons into Japan. It says it will decide by fiscal year 2027 whether to acquire nuclear-powered submarines. The documents retain language from the 2022 version, which listed China as the country's greatest strategic challenge. Anthony Kuhn, NPR News, Beijing. A floating data center powered by a wind turbine will operate off of Norway's coast to try to show how offshore wind can help meet a surging demand for electricity from AI. Aikido technology says ocean winds provide power and ocean waters will provide cooling to the system. It'll float off the coastline for about two years. This is NPR News. Want to hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News now, sponsor free through Amazon Music. or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
     "start": 0.0,
-    "end": 317.02,
+    "end": 304.06,
     "kind": "full_broadcast"
   }
 }
