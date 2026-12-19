@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 18 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "5pm ET, December 19 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,167 +10,164 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-18T23:42:35.898433+00:00",
+  "generated_at": "2026-12-19T23:01:27.233466+00:00",
   "episode": {
-    "id": "52a1d12a-ca5d-40d2-b17e-bd12e830e2de",
-    "title": "6pm ET, December 18 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/a3f9ed60cbd218856a94cea47d5c4216d831e0ccbb63f29115f7cdecc6859d54.mp3",
-    "date": "2026-12-18T23:09:51+00:00",
+    "id": "44cad725-4976-4a31-9404-246923f1f6e7",
+    "title": "5pm ET, December 19 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9fe82da37197f101674c1433815c424728bebf079ac77678b0fb9f44cd2aaa2c.mp3",
+    "date": "2026-12-19T22:09:26+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/d4058cfb-f965-46a5-b629-1c539826ad26/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=d4058cfb-f965-46a5-b629-1c539826ad26&feed=O9WlY7a5&t=podcast&e=nx-s1-20261218-1800-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "a3f9ed60cbd218856a94cea47d5c4216d831e0ccbb63f29115f7cdecc6859d54"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b6fcfbf0-e9b6-4f21-8993-418c3e4b09f4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b6fcfbf0-e9b6-4f21-8993-418c3e4b09f4&feed=O9WlY7a5&t=podcast&e=nx-s1-20261219-1700-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "9fe82da37197f101674c1433815c424728bebf079ac77678b0fb9f44cd2aaa2c"
   },
   "items": [
     {
-      "sentence": "father who died following a brutal subway ____",
+      "sentence": "administration cited terror in Somalia and welfare ____ refugees in",
       "meaning_context": {
-        "start": 5.28,
-        "end": 46.28,
-        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. The killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and",
+        "start": 4.76,
+        "end": 46.04,
+        "text": "headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. Secretary of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 23.28,
-      "context_end": 25.86,
-      "answer": "attack last",
-      "hint": "공격 관련 표현 · A… L… (2단어)",
+      "context_start": 22.28,
+      "context_end": 26.94,
+      "answer": "fraud among",
+      "hint": "해당 음성 구간의 표현 · F… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.3,
-      "end": 25.86
+      "start": 25.16,
+      "end": 25.84
     },
     {
-      "sentence": "of the city. Liang's cousin Jimmy Wu ____ crying as he",
+      "sentence": "the International Refugee Assistance Program says she's ____",
       "meaning_context": {
-        "start": 28.82,
-        "end": 69.62,
-        "text": "as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said And the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs",
+        "start": 25.84,
+        "end": 67.32,
+        "text": "refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Michelle Aslim,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 46.5,
-      "context_end": 50.4,
-      "answer": "broke down",
-      "hint": "해당 음성 구간의 표현 · B… D… (2단어)",
+      "context_start": 43.6,
+      "context_end": 47.08,
+      "answer": "already hearing",
+      "hint": "해당 음성 구간의 표현 · A… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 48.96,
-      "end": 49.46
+      "start": 46.32,
+      "end": 47.08
     },
     {
-      "sentence": "more ethanol and typically costs less than ____",
+      "sentence": "is raising concerns about the role of ____",
       "meaning_context": {
-        "start": 60.86,
-        "end": 101.74,
-        "text": "break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to President Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the",
+        "start": 53.26,
+        "end": 95.02,
+        "text": "terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Michelle Aslim, NPR News. A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The FAA alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 78.4,
-      "context_end": 81.62,
-      "answer": "regular gas",
-      "hint": "해당 음성 구간의 표현 · R… G… (2단어)",
+      "context_start": 70.52,
+      "context_end": 74.88,
+      "answer": "artificial intelligence",
+      "hint": "인공의 관련 표현 · A… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 80.88,
-      "end": 81.62
+      "start": 73.52,
+      "end": 74.88
     },
     {
-      "sentence": "summer. But that ban has been waived ____ since 2022,",
+      "sentence": "what it calls the smart system, a ____ that's intended to",
       "meaning_context": {
-        "start": 83.86,
-        "end": 125.14,
-        "text": "some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, and since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News. About 250 employees",
+        "start": 79.74,
+        "end": 119.88,
+        "text": "The whistleblower is Michael Regent. He works in air traffic management at the FAA. The FAA alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Transportation Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Joel Rose NPR News, Washington",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 101.74,
-      "context_end": 106.24,
-      "answer": "every summer",
-      "hint": "해당 음성 구간의 표현 · E… S… (2단어)",
+      "context_start": 96.98,
+      "context_end": 100.28,
+      "answer": "software tool",
+      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 104.12,
-      "end": 104.96
+      "start": 98.94,
+      "end": 99.58
     },
     {
-      "sentence": "since last year in response to a ____ the cuts.",
+      "sentence": "the strikes and says the Kremlin is ____ war on Ukraine",
       "meaning_context": {
-        "start": 123.36,
-        "end": 164.86,
-        "text": "About 250 employees at the CDC are getting their jobs back, and PR's Rob Stein reports the workers have been on paid administrative leave since last year amid a legal battle with the Trump administration. CDC Director Erica Schwartz told employees that the agency will reinstate the workers who had been on leave since last year in response to a lawsuit challenging the cuts. The employees had worked on a range of health issues, including chronic diseases, birth defects, infectious diseases like AIDS, smoking, and reproductive health. They were among several thousand cut by the Trump administration. Independent public health experts remained alarmed by turmoil at the CDC,",
+        "start": 112.6,
+        "end": 154.28,
+        "text": "fast. Duffy says he is committed to quote always having humans run our airspace. Joel Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 141.2,
-      "context_end": 144.96,
-      "answer": "lawsuit challenging",
-      "hint": "해당 음성 구간의 표현 · L… C… (2단어)",
+      "context_start": 130.82,
+      "context_end": 135.16,
+      "answer": "escalating its",
+      "hint": "해당 음성 구간의 표현 · E… I… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 143.4,
-      "end": 144.44
+      "start": 132.74,
+      "end": 133.82
     },
     {
-      "sentence": "appeals court has overturned the murder convictions ____ a new trial for",
+      "sentence": "flew the Panamanian flag. He said a ____ the ship as it",
       "meaning_context": {
-        "start": 170.4,
-        "end": 210.92,
-        "text": "Rob Stein in peer news. The S&P 500 jumped nearly 1.5% to finish its best three-day stretch since two Aprils ago, the Dow climbed nearly 1.25%, and the NASDAQ rose nearly 2%. This is NPR. are. An appeals court has overturned the murder convictions and ordered a new trial for a man who was sentenced to 130 years in prison for the killing of two teen girls in Delphi, Indiana, in 2017. The decision was announced today. Lawyers for Richard Allen have argued that police use confessions gathered while he was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping",
+        "start": 135.86,
+        "end": 176.46,
+        "text": "The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's Turkish captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.58,
-      "context_end": 191.84,
-      "answer": "and ordered",
-      "hint": "해당 음성 구간의 표현 · A… O… (2단어)",
+      "context_start": 153.04,
+      "context_end": 157.48,
+      "answer": "drone hit",
+      "hint": "해당 음성 구간의 표현 · D… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 190.14,
-      "end": 190.86
+      "start": 155.56,
+      "end": 156.14
     },
     {
-      "sentence": "approved a new national security strategy and ____ They include",
+      "sentence": "NATO's eastern flank as it continues to ____ on Ukraine.",
       "meaning_context": {
-        "start": 204.7,
-        "end": 245.84,
-        "text": "was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping up its defense spending and says it may seek to acquire nuclear-powered submarines, and PR's Anthony Kuhn reports on Japan's first major overhaul of its national security strategy in four years. Japan's cabinet approved a new national security strategy and related documents. They include plans to increase defense and related spending to 3 percent of GDP by 2031. That's less than the 5 percent that the Trump administration wants, but Japan is struggling with inflation in government debt. The new strategy did not include plans, which the government was considering, to change its non-nuclear policies to",
+        "start": 155.22,
+        "end": 196.44,
+        "text": "said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's Turkish captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on Ukraine. Joanna Kekeses, NPR News, Kyiv. And you're listening to NPR News from Washington. Democratic-led states are withdrawing National Guard troops from Washington, D.C., saying the troops aren't necessary, leaving President Trump more reliant",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 222.32,
-      "context_end": 226.74,
-      "answer": "related documents",
-      "hint": "해당 음성 구간의 표현 · R… D… (2단어)",
+      "context_start": 172.54,
+      "context_end": 176.94,
+      "answer": "wage war",
+      "hint": "전쟁 관련 표현 · W… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 224.78,
-      "end": 225.76
+      "start": 175.34,
+      "end": 176.08
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.52,
-    "end": 64.76,
-    "transcript": "killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York.",
+    "start": 11.74,
+    "end": 68.18,
+    "transcript": "of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News.",
     "keywords": [
       {
-        "label": "china · 중국",
+        "label": "trump · 트럼프",
         "terms": [
-          "china",
-          "chinese",
-          "중국"
+          "trump",
+          "트럼프"
         ]
       },
       {
-        "label": "trade · 무역",
+        "label": "president · 대통령",
         "terms": [
-          "trade",
-          "무역"
+          "president",
+          "대통령"
         ]
       },
       {
-        "label": "attack · 공격",
+        "label": "government · 정부",
         "terms": [
-          "attack",
-          "attacks",
-          "공격",
-          "공습"
+          "government",
+          "정부"
         ]
       }
     ],
@@ -180,32 +177,29 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.52,
-      "end": 64.76,
-      "transcript": "killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York.",
+      "start": 11.74,
+      "end": 68.18,
+      "transcript": "of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News.",
       "keywords": [
         {
-          "label": "china · 중국",
+          "label": "trump · 트럼프",
           "terms": [
-            "china",
-            "chinese",
-            "중국"
+            "trump",
+            "트럼프"
           ]
         },
         {
-          "label": "trade · 무역",
+          "label": "president · 대통령",
           "terms": [
-            "trade",
-            "무역"
+            "president",
+            "대통령"
           ]
         },
         {
-          "label": "attack · 공격",
+          "label": "government · 정부",
           "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
+            "government",
+            "정부"
           ]
         }
       ],
@@ -214,9 +208,9 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 65.02,
-      "end": 123.2,
-      "transcript": "A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News.",
+      "start": 68.9,
+      "end": 168.42,
+      "transcript": "A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's captain is missing.",
       "keywords": [
         {
           "label": "russia · 러시아",
@@ -234,12 +228,12 @@
           ]
         },
         {
-          "label": "prices · 물가",
+          "label": "attack · 공격",
           "terms": [
-            "prices",
-            "price",
-            "물가",
-            "가격"
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
           ]
         }
       ],
@@ -247,9 +241,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. killing of a New York City chef that sparked widespread outrage brought hundreds of people together in Brooklyn today. NPR's Cat Lawnster reports funeral services were held for 42-year-old Jackie Liang, a Chinese immigrant, husband and father who died following a brutal subway attack last month. The streets surrounding Liang's funeral were all blocked off as hundreds of people gathered to offer their final respects. Dozens of media outlets from all over the country and world broadcast as several notable speakers, including New York City Mayor Zorun Mamdani and New York Governor Kathy Hochul, took turns paying tribute to Liang, whose violent killing has shaken the Chinese immigrant community and much of the city. Liang's cousin Jimmy Wu broke down crying as he said he wishes he could trade all of the attention just to have Liang back. He said the family has still not told Liang's 75-year-old mother back in China about his killing. As they're afraid, it'll break her heart. Kat Lonsworth, NPR News, Brooklyn, New York. A sweeping farm bill that shapes the nation's agricultural and food assistance programs is heading to Trump's desk for his signature. NPR's Willow Rubin reports it also allows for the year-round sale of E15, a gasoline blend that contains more ethanol and typically costs less than regular gas. Most gasoline in the U.S. already has some ethanol, a biofuel derived from corn. E15 has, you guessed it, 15%. Cars newer than 2001 can use it safely. In warm weather, E15 can be a bit more volatile and create more smog, so historically it's been banned in the summer. But that ban has been waived every summer since 2022, when gas prices spiked after Russia invaded Ukraine. The latest change effectively makes that waiver permanent, since E15 has already been allowed year-round through waivers, this change won't affect typical gas prices much. Willa Rubin, NPR News. About 250 employees at the CDC are getting their jobs back, and PR's Rob Stein reports the workers have been on paid administrative leave since last year amid a legal battle with the Trump administration. CDC Director Erica Schwartz told employees that the agency will reinstate the workers who had been on leave since last year in response to a lawsuit challenging the cuts. The employees had worked on a range of health issues, including chronic diseases, birth defects, infectious diseases like AIDS, smoking, and reproductive health. They were among several thousand cut by the Trump administration. Independent public health experts remained alarmed by turmoil at the CDC, especially as dangerous diseases like measles have re-emerged. Rob Stein in peer news. S&P 500 jumped nearly 1.5% to finish its best three-day stretch since two Aprils ago, the Dow climbed nearly 1.25%, and the NASDAQ rose nearly 2%. This is NPR. are. An appeals court has overturned the murder convictions and ordered a new trial for a man who was sentenced to 130 years in prison for the killing of two teen girls in Delphi, Indiana, in 2017. The decision was announced today. for Richard Allen have argued that police use confessions gathered while he was suffering from psychosis. They say those confessions can't be used in a new trial. Japan is ramping up its defense spending and says it may seek to acquire nuclear-powered submarines, and PR's Anthony Kuhn reports on Japan's first major overhaul of its national security strategy in four years. Japan's cabinet approved a new national security strategy and related documents. They include plans to increase defense and related spending to 3 percent of GDP by 2031. That's less than the 5 percent that the Trump administration wants, but Japan is struggling with inflation in government debt. The new strategy did not include plans, which the government was considering, to change its non-nuclear policies to allow the U.S. military to bring nuclear weapons into Japan. It says it will decide by fiscal year 2027 whether to acquire nuclear-powered submarines. The documents retain language from the 2022 version, which listed China as the country's greatest strategic challenge. Anthony Kuhn, NPR News, Beijing. A floating data center powered by a wind turbine will operate off of Norway's coast to try to show how offshore wind can help meet a surging demand for electricity from AI. Aikido technology says ocean winds provide power and ocean waters will provide cooling to the system. It'll float off the coastline for about two years. This is NPR News. Want to hear this podcast without sponsor breaks? Amazon Prime members can listen to NPR News now, sponsor free through Amazon Music. or you can also support NPR's vital journalism and get NPR Plus at plus.npr.org. That's plus.npr.org.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News. A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on Ukraine. Joanna Kekeses, NPR News, Kyiv. And you're listening to NPR News from Washington. Democratic-led states are withdrawing National Guard troops from Washington, D.C., saying the troops aren't necessary, leaving President Trump more reliant on Republican-led states for that military support. Georgia and Iowa already pulled trips from D.C., but other states are making plans to do the same. But despite the withdrawals, the overall troop presence has only slightly decreased because of increased deployment from Republican-led states, including South Carolina. This holiday season, a lot of toy wish lists are leaning toward the whimsical and the downright silly. And here's Chloe Veltman reports Squishies are among the biggest sellers. Some of this year's most popular silly toys make silly noises like the bright green electronic yodeling pickle and the tiny but immensely annoying hidden cricket chirp. Some best sellers are less noisy. According to data analytics firm, Squishies are one of the fastest growing toy categories right now. Stores are selling these tactile objects in whimsical designs, like sticks of butter and piles of poop. James Zahn is a senior editor at Toy Insider. Maybe it's a reflection of the serious nature of the things that are going on in the world around us, but every few years we hit a year that is packed with novelties and things that veer a little bit onto the gross side of things. He says this is one of those years. Chloe Veltman, NPR News. And I'm Janine Herbst, NPR News in Washington.",
     "start": 0.0,
-    "end": 304.06,
+    "end": 284.72,
     "kind": "full_broadcast"
   }
 }
