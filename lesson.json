@@ -1,5 +1,5 @@
 {
-  "title": "5pm ET, December 19 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 20 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,152 +10,145 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-19T23:01:27.233466+00:00",
+  "generated_at": "2026-12-20T23:32:21.000070+00:00",
   "episode": {
-    "id": "44cad725-4976-4a31-9404-246923f1f6e7",
-    "title": "5pm ET, December 19 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9fe82da37197f101674c1433815c424728bebf079ac77678b0fb9f44cd2aaa2c.mp3",
-    "date": "2026-12-19T22:09:26+00:00",
+    "id": "81495993-84eb-4f53-a5cb-067891e20474",
+    "title": "6pm ET, December 20 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/1abd2434e5e27021456e333f94e10731a4ff666255a4c45d4e5ffacf319b9303.mp3",
+    "date": "2026-12-20T23:09:27+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/b6fcfbf0-e9b6-4f21-8993-418c3e4b09f4/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=b6fcfbf0-e9b6-4f21-8993-418c3e4b09f4&feed=O9WlY7a5&t=podcast&e=nx-s1-20261219-1700-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "9fe82da37197f101674c1433815c424728bebf079ac77678b0fb9f44cd2aaa2c"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/592e0b73-96ea-4825-9f06-f0fad89202f1/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=592e0b73-96ea-4825-9f06-f0fad89202f1&feed=O9WlY7a5&t=podcast&e=nx-s1-20261220-1800-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "1abd2434e5e27021456e333f94e10731a4ff666255a4c45d4e5ffacf319b9303"
   },
   "items": [
     {
-      "sentence": "administration cited terror in Somalia and welfare ____ refugees in",
+      "sentence": "rallied to oppose the defense bill, citing ____ the ballooning budget",
       "meaning_context": {
-        "start": 4.76,
-        "end": 46.04,
-        "text": "headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. Secretary of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says",
+        "start": 34.28,
+        "end": 75.82,
+        "text": "bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Democrats Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 22.28,
-      "context_end": 26.94,
-      "answer": "fraud among",
-      "hint": "해당 음성 구간의 표현 · F… A… (2단어)",
+      "context_start": 51.98,
+      "context_end": 56.48,
+      "answer": "concerns over",
+      "hint": "우려 관련 표현 · C… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.16,
-      "end": 25.84
+      "start": 54.58,
+      "end": 55.58
     },
     {
-      "sentence": "the International Refugee Assistance Program says she's ____",
+      "sentence": "News. Gaza's health ministry says 50 Palestinians ____ killed in Israeli attacks",
       "meaning_context": {
-        "start": 25.84,
-        "end": 67.32,
-        "text": "refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Michelle Aslim,",
+        "start": 65.1,
+        "end": 105.24,
+        "text": "Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News. Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 43.6,
-      "context_end": 47.08,
-      "answer": "already hearing",
-      "hint": "해당 음성 구간의 표현 · A… H… (2단어)",
+      "context_start": 81.14,
+      "context_end": 86.08,
+      "answer": "have been",
+      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 46.32,
-      "end": 47.08
+      "start": 84.28,
+      "end": 84.88
     },
     {
-      "sentence": "is raising concerns about the role of ____",
+      "sentence": "were killed on Friday by an Israeli ____ collecting firewood.",
       "meaning_context": {
-        "start": 53.26,
-        "end": 95.02,
-        "text": "terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Michelle Aslim, NPR News. A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The FAA alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for",
+        "start": 94.06,
+        "end": 135.14,
+        "text": "an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 70.52,
-      "context_end": 74.88,
-      "answer": "artificial intelligence",
-      "hint": "인공의 관련 표현 · A… I… (2단어)",
+      "context_start": 111.92,
+      "context_end": 115.92,
+      "answer": "drone while",
+      "hint": "해당 음성 구간의 표현 · D… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 73.52,
-      "end": 74.88
+      "start": 114.1,
+      "end": 114.76
     },
     {
-      "sentence": "what it calls the smart system, a ____ that's intended to",
+      "sentence": "The ____ the Nutcracker, uses an",
       "meaning_context": {
-        "start": 79.74,
-        "end": 119.88,
-        "text": "The whistleblower is Michael Regent. He works in air traffic management at the FAA. The FAA alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Transportation Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Joel Rose NPR News, Washington",
+        "start": 183.88,
+        "end": 224.84,
+        "text": "report. The AI team hired 11 extra agents to handle the added paperwork. Anthropic is the financial supporter of NPR, Jeff Brumfield, NPR News. It's a holiday-shortened trading week on Wall Street this week. You're listening to NPR News from Washington. The holiday staple, the Nutcracker, uses an instrument that audiences hear every holiday season but may not know what it is. And here's Jennifer Vinesco has more. The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 96.98,
-      "context_end": 100.28,
-      "answer": "software tool",
-      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
+      "context_start": 203.74,
+      "context_end": 206.86,
+      "answer": "holiday staple",
+      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 98.94,
-      "end": 99.58
+      "start": 203.92,
+      "end": 204.82
     },
     {
-      "sentence": "the strikes and says the Kremlin is ____ war on Ukraine",
+      "sentence": "playing this instrument and it's just so ____ the piano that I've",
       "meaning_context": {
-        "start": 112.6,
-        "end": 154.28,
-        "text": "fast. Duffy says he is committed to quote always having humans run our airspace. Joel Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian",
+        "start": 217.24,
+        "end": 256.6,
+        "text": "The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small hammers inside hit rows of metal bars. Hannah Kim is a principal pianist of the New York City Ballet Orchestra. I love playing this instrument and it's just so different from the piano that I've been playing my whole life. I had to change my way of my playing, my fingertips and everything, but every time I play this instrument I just feel like I'm in a fairy tale then. Kim says she plays 50 performances",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 130.82,
-      "context_end": 135.16,
-      "answer": "escalating its",
-      "hint": "해당 음성 구간의 표현 · E… I… (2단어)",
+      "context_start": 232.82,
+      "context_end": 238.04,
+      "answer": "different from",
+      "hint": "해당 음성 구간의 표현 · D… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 132.74,
-      "end": 133.82
+      "start": 235.74,
+      "end": 236.54
     },
     {
-      "sentence": "flew the Panamanian flag. He said a ____ the ship as it",
+      "sentence": "to notch the highest grossing opening of ____ taking the top spot",
       "meaning_context": {
-        "start": 135.86,
-        "end": 176.46,
-        "text": "The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's Turkish captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on",
+        "start": 251.16,
+        "end": 292.14,
+        "text": "a fairy tale then. Kim says she plays 50 performances of The Nutcracker each year. Jennifer Vanasco NPR News New York. At the weekend box office Marvel's Avengers Doomsday shrugged off poor reviews to notch the highest grossing opening of all time taking the top spot with an estimated $365 million in ticket sales. And in second place, Dune, Part 3, debuted with an estimated $78 million. Now, together, the twin blockbusters, dubbed Dune's Day, fueled a movie-going frenzy of historic proportions. Dune's Day nearly reached $1",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 153.04,
-      "context_end": 157.48,
-      "answer": "drone hit",
-      "hint": "해당 음성 구간의 표현 · D… H… (2단어)",
+      "context_start": 268.58,
+      "context_end": 273.06,
+      "answer": "all time",
+      "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 155.56,
-      "end": 156.14
+      "start": 271.18,
+      "end": 271.96
     },
     {
-      "sentence": "NATO's eastern flank as it continues to ____ on Ukraine.",
+      "sentence": "guests, and abundant table spreads, even the ____ wellness routines can get",
       "meaning_context": {
-        "start": 155.22,
-        "end": 196.44,
-        "text": "said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's Turkish captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on Ukraine. Joanna Kekeses, NPR News, Kyiv. And you're listening to NPR News from Washington. Democratic-led states are withdrawing National Guard troops from Washington, D.C., saying the troops aren't necessary, leaving President Trump more reliant",
+        "start": 291.0,
+        "end": 331.58,
+        "text": "nearly reached $1 billion worldwide, this despite the fact that no Marvel release has received worse reviews. I'm Janine Herbst, and you're listening to NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava, K-A-C-H,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 172.54,
-      "context_end": 176.94,
-      "answer": "wage war",
-      "hint": "전쟁 관련 표현 · W… W… (2단어)",
+      "context_start": 308.48,
+      "context_end": 312.9,
+      "answer": "most solid",
+      "hint": "해당 음성 구간의 표현 · M… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 175.34,
-      "end": 176.08
+      "start": 311.1,
+      "end": 311.74
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.74,
-    "end": 68.18,
-    "transcript": "of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News.",
+    "start": 28.22,
+    "end": 81.58,
+    "transcript": "For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News.",
     "keywords": [
-      {
-        "label": "trump · 트럼프",
-        "terms": [
-          "trump",
-          "트럼프"
-        ]
-      },
       {
         "label": "president · 대통령",
         "terms": [
@@ -164,10 +157,20 @@
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "election · 선거",
         "terms": [
-          "government",
-          "정부"
+          "election",
+          "선거"
+        ]
+      },
+      {
+        "label": "military · 군사",
+        "terms": [
+          "military",
+          "troops",
+          "군사",
+          "군대",
+          "군인"
         ]
       }
     ],
@@ -177,9 +180,43 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.74,
-      "end": 68.18,
-      "transcript": "of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News.",
+      "start": 28.22,
+      "end": 81.58,
+      "transcript": "For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News.",
+      "keywords": [
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        },
+        {
+          "label": "election · 선거",
+          "terms": [
+            "election",
+            "선거"
+          ]
+        },
+        {
+          "label": "military · 군사",
+          "terms": [
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 81.9,
+      "end": 176.06,
+      "transcript": "Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies of its predecessor. and a small but NPR news, Gaza. Eizencode is expected to meet with President Trump this week. A new report from Anthropic suggests AI agents are doing a significant amount of work at the company. NPR's Jeff Brumfield has more. AI agents now substantially outnumber employees, according to the report, and that's led to some rapid changes. In March, nearly all of the company's internal communications involved a human. Now 88% of communications are just agents talking to each other. Anthropic says the agents are particularly adept at scientific research and can even operate a microscope, but agents are not always more efficient.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -201,39 +238,31 @@
             "government",
             "정부"
           ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 68.9,
-      "end": 168.42,
-      "transcript": "A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's captain is missing.",
-      "keywords": [
+        },
         {
-          "label": "russia · 러시아",
+          "label": "military · 군사",
           "terms": [
-            "russia",
-            "russian",
-            "러시아"
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         },
         {
-          "label": "ukraine · 우크라이나",
+          "label": "company · 기업",
           "terms": [
-            "ukraine",
-            "우크라이나"
+            "company",
+            "companies",
+            "기업",
+            "회사"
           ]
         },
         {
-          "label": "attack · 공격",
+          "label": "police · 경찰",
           "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
+            "police",
+            "경찰"
           ]
         }
       ],
@@ -241,9 +270,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. of State Marco Rubio says Somali refugees who have yet to acquire a green card can be deported. Imperes Michelle Asle has more. The Trump administration cited terror in Somalia and welfare fraud among refugees in a statement announcing the decision. President and CEO of Global Refuge, Krish Omara Vignaraja, says she's confident the government will face legal challenges. For measures like this, over the course of a single year, all aimed at the same community, it is a pattern. Lori Ball Cooper with the International Refugee Assistance Program says she's already hearing about rising fears among Somali refugees. We have been talking all year with refugees who are now living in terror and often in the very terror that they fled, fearing the government is going to snatch them up and spirit them away. The State Department says more than 4,400 Somali refugees don't yet have green cards. Aslim, NPR News. A whistleblower at the FAA is raising concerns about the role of artificial intelligence in air traffic control. And Piers Joel Rose has more. The whistleblower is Michael Regent. He works in air traffic management at the FAA. The alleges that the agency's hasty rollout of its AI-enhanced air traffic software is making the public less safe. There's so much confusion surrounding who is responsible for what. The FAA has touted what it calls the smart system, a software tool that's intended to make the nation's airspace more efficient by optimizing flight routes. Secretary Sean Duffy said the agency would take the whistleblower's concerns seriously, but he also defended the smart system. No, I don't think this has been rolled out too fast. Duffy says he is committed to quote always having humans run our airspace. Rose NPR News, Washington Romania says a sea captain is missing after drones struck three commercial ships in the Black Sea and Here's Joanna kisses reports Romania is blaming Russia for the strikes and says the Kremlin is escalating its war on Ukraine The drone attacks took place on Friday near the Romanian port of Sulina close to the Ukrainian border Romania's internal affairs secretary, Ryad Arafat, told reporters that one of the vessels was the Orys Sophie, which flew the Panamanian flag. He said a drone hit the ship as it headed to the Ukrainian port of Ishmael to pick up cargo. The drone strike caused a fire. Thirteen crew members were rescued. The vessel's captain is missing. Russia has repeatedly violated the airspace of countries on NATO's eastern flank as it continues to wage war on Ukraine. Joanna Kekeses, NPR News, Kyiv. And you're listening to NPR News from Washington. Democratic-led states are withdrawing National Guard troops from Washington, D.C., saying the troops aren't necessary, leaving President Trump more reliant on Republican-led states for that military support. Georgia and Iowa already pulled trips from D.C., but other states are making plans to do the same. But despite the withdrawals, the overall troop presence has only slightly decreased because of increased deployment from Republican-led states, including South Carolina. This holiday season, a lot of toy wish lists are leaning toward the whimsical and the downright silly. And here's Chloe Veltman reports Squishies are among the biggest sellers. Some of this year's most popular silly toys make silly noises like the bright green electronic yodeling pickle and the tiny but immensely annoying hidden cricket chirp. Some best sellers are less noisy. According to data analytics firm, Squishies are one of the fastest growing toy categories right now. Stores are selling these tactile objects in whimsical designs, like sticks of butter and piles of poop. James Zahn is a senior editor at Toy Insider. Maybe it's a reflection of the serious nature of the things that are going on in the world around us, but every few years we hit a year that is packed with novelties and things that veer a little bit onto the gross side of things. He says this is one of those years. Chloe Veltman, NPR News. And I'm Janine Herbst, NPR News in Washington.",
+    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News. Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies of its predecessor. and a small but NPR news, Gaza. Eizencode is expected to meet with President Trump this week. A new report from Anthropic suggests AI agents are doing a significant amount of work at the company. NPR's Jeff Brumfield has more. AI agents now substantially outnumber employees, according to the report, and that's led to some rapid changes. In March, nearly all of the company's internal communications involved a human. Now 88% of communications are just agents talking to each other. Anthropic says the agents are particularly adept at scientific research and can even operate a microscope, but agents are not always more efficient. In one case, a team of agents started requiring every command to include a version number, planning memo, practice run, and a follow-up report. The AI team hired 11 extra agents to handle the added paperwork. Anthropic is the financial supporter of NPR, Jeff Brumfield, NPR News. It's a holiday-shortened trading week on Wall Street this week. You're listening to NPR News from Washington. The holiday staple, the Nutcracker, uses an instrument that audiences hear every holiday season but may not know what it is. And here's Jennifer Vinesco has more. The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small hammers inside hit rows of metal bars. Hannah Kim is a principal pianist of the New York City Ballet Orchestra. I love playing this instrument and it's just so different from the piano that I've been playing my whole life. I had to change my way of my playing, my fingertips and everything, but every time I play this instrument I just feel like I'm in a fairy tale then. Kim says she plays 50 performances of The Nutcracker each year. Vanasco NPR News New York. At the weekend box office Marvel's Avengers Doomsday shrugged off poor reviews to notch the highest grossing opening of all time taking the top spot with an estimated $365 million in ticket sales. And in second place, Dune, Part 3, debuted with an estimated $78 million. Now, together, the twin blockbusters, dubbed Dune's Day, fueled a movie-going frenzy of historic proportions. Dune's Day nearly reached $1 billion worldwide, this despite the fact that no Marvel release has received worse reviews. I'm Janine Herbst, and you're listening to NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava, K-A-C-H, A-V-A dot com, Code NPR.",
     "start": 0.0,
-    "end": 284.72,
+    "end": 333.66,
     "kind": "full_broadcast"
   }
 }
