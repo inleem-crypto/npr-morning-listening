@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 20 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, December 21 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,167 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-20T23:32:21.000070+00:00",
+  "generated_at": "2026-12-22T02:09:15.519622+00:00",
   "episode": {
-    "id": "81495993-84eb-4f53-a5cb-067891e20474",
-    "title": "6pm ET, December 20 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/1abd2434e5e27021456e333f94e10731a4ff666255a4c45d4e5ffacf319b9303.mp3",
-    "date": "2026-12-20T23:09:27+00:00",
+    "id": "009d711c-d2a6-4a07-bcb7-2c76536698d5",
+    "title": "8pm ET, December 21 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/aea515a56af288e0822c9aba2b8960deb31377bc189413e91ae6502aee45495b.mp3",
+    "date": "2026-12-22T01:09:38+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/592e0b73-96ea-4825-9f06-f0fad89202f1/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=592e0b73-96ea-4825-9f06-f0fad89202f1&feed=O9WlY7a5&t=podcast&e=nx-s1-20261220-1800-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "1abd2434e5e27021456e333f94e10731a4ff666255a4c45d4e5ffacf319b9303"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/252e9121-92d5-4431-a9ad-3aa01dee52c1/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=252e9121-92d5-4431-a9ad-3aa01dee52c1&feed=O9WlY7a5&t=podcast&e=nx-s1-20261221-2000-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "aea515a56af288e0822c9aba2b8960deb31377bc189413e91ae6502aee45495b"
   },
   "items": [
     {
-      "sentence": "rallied to oppose the defense bill, citing ____ the ballooning budget",
+      "sentence": "News in Washington, I'm Rylan Barton. A ____ designed to help low",
       "meaning_context": {
-        "start": 34.28,
-        "end": 75.82,
-        "text": "bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Democrats Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not",
+        "start": 6.96,
+        "end": 47.86,
+        "text": "management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. A federal program designed to help low-income working families pay for childcare may soon include subsidies for married, stay-at-home parents, NPR's Joe Hernandez reports. Stay-at-home parents would qualify for childcare subsidies if they are married and their spouse works at least 35 hours per week. The Trump administration says it would give families greater say over",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 51.98,
-      "context_end": 56.48,
-      "answer": "concerns over",
-      "hint": "우려 관련 표현 · C… O… (2단어)",
+      "context_start": 24.76,
+      "context_end": 28.76,
+      "answer": "federal program",
+      "hint": "연방정부의 관련 표현 · F… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 54.58,
-      "end": 55.58
+      "start": 27.06,
+      "end": 27.76
     },
     {
-      "sentence": "News. Gaza's health ministry says 50 Palestinians ____ killed in Israeli attacks",
+      "sentence": "stay-at-home parents against low-income ____ for the same resources.",
       "meaning_context": {
-        "start": 65.1,
-        "end": 105.24,
-        "text": "Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News. Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police,",
+        "start": 33.86,
+        "end": 74.92,
+        "text": "-at-home parents, NPR's Joe Hernandez reports. Stay-at-home parents would qualify for childcare subsidies if they are married and their spouse works at least 35 hours per week. The Trump administration says it would give families greater say over their childcare arrangements. But childcare advocates argue that it will pit stay-at-home parents against low-income working families for the same resources. Critics note that the program, as it is, doesn't have enough money. While around 1.6 million children currently get subsidies each month, the National Women's Law Center estimates that some 400,000 others are on waiting lists for aid. The proposed rule is open for public comment for 60 days. Joe Hernandez, NPR",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 81.14,
-      "context_end": 86.08,
-      "answer": "have been",
-      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
+      "context_start": 51.76,
+      "context_end": 56.04,
+      "answer": "working families",
+      "hint": "해당 음성 구간의 표현 · W… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 84.28,
-      "end": 84.88
+      "start": 53.92,
+      "end": 54.8
     },
     {
-      "sentence": "were killed on Friday by an Israeli ____ collecting firewood.",
+      "sentence": "days. Joe Hernandez, NPR News. The House ____ tougher export restrictions today,",
       "meaning_context": {
-        "start": 94.06,
-        "end": 135.14,
-        "text": "an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies",
+        "start": 56.74,
+        "end": 97.6,
+        "text": "Critics note that the program, as it is, doesn't have enough money. While around 1.6 million children currently get subsidies each month, the National Women's Law Center estimates that some 400,000 others are on waiting lists for aid. The proposed rule is open for public comment for 60 days. Joe Hernandez, NPR News. The House unanimously passed tougher export restrictions today, NPR's Maham Javed reports it comes after the smuggling scandal involving AI chipmaker NVIDIA. The Export Controls Modernization Act clamps down on chips sold to international customers. The bipartisan bill mandates tech companies to fit their chips with trackers, and it places restrictions on equipment used",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 111.92,
-      "context_end": 115.92,
-      "answer": "drone while",
-      "hint": "해당 음성 구간의 표현 · D… W… (2단어)",
+      "context_start": 72.82,
+      "context_end": 79.18,
+      "answer": "unanimously passed",
+      "hint": "해당 음성 구간의 표현 · U… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 114.1,
-      "end": 114.76
+      "start": 76.08,
+      "end": 77.22
     },
     {
-      "sentence": "The ____ the Nutcracker, uses an",
+      "sentence": "fit their chips with trackers, and it ____ on equipment used for",
       "meaning_context": {
-        "start": 183.88,
-        "end": 224.84,
-        "text": "report. The AI team hired 11 extra agents to handle the added paperwork. Anthropic is the financial supporter of NPR, Jeff Brumfield, NPR News. It's a holiday-shortened trading week on Wall Street this week. You're listening to NPR News from Washington. The holiday staple, the Nutcracker, uses an instrument that audiences hear every holiday season but may not know what it is. And here's Jennifer Vinesco has more. The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small",
+        "start": 75.34,
+        "end": 116.86,
+        "text": "The House unanimously passed tougher export restrictions today, NPR's Maham Javed reports it comes after the smuggling scandal involving AI chipmaker NVIDIA. The Export Controls Modernization Act clamps down on chips sold to international customers. The bipartisan bill mandates tech companies to fit their chips with trackers, and it places restrictions on equipment used for chip making. Emily Kilcreece, a former deputy assistant U.S. trade representative, says the bill will ensure that Congress has more oversight over administration decisions because it's really losing confidence in the administration's ability or willingness to do tougher export controls. The bill also increases the",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 203.74,
-      "context_end": 206.86,
-      "answer": "holiday staple",
-      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
+      "context_start": 93.24,
+      "context_end": 97.86,
+      "answer": "places restrictions",
+      "hint": "해당 음성 구간의 표현 · P… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 203.92,
-      "end": 204.82
+      "start": 95.54,
+      "end": 96.58
     },
     {
-      "sentence": "playing this instrument and it's just so ____ the piano that I've",
+      "sentence": "He aims to restore bipartisan U.S. ____ address Israel's international isolation",
       "meaning_context": {
-        "start": 217.24,
-        "end": 256.6,
-        "text": "The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small hammers inside hit rows of metal bars. Hannah Kim is a principal pianist of the New York City Ballet Orchestra. I love playing this instrument and it's just so different from the piano that I've been playing my whole life. I had to change my way of my playing, my fingertips and everything, but every time I play this instrument I just feel like I'm in a fairy tale then. Kim says she plays 50 performances",
+        "start": 118.32,
+        "end": 158.94,
+        "text": "control violations. Maham Javed, NPR News. Israel's new prime minister, Gadi Eisenkot, will meet President Trump tomorrow in Florida. It's his first major international appearance since taking office on December 10th. Eisenhower is a former military chief. He leads a fragile government after ousting Benjamin Netanyahu. He aims to restore bipartisan U.S. support and address Israel's international isolation domestically. His government is trying to reverse some of Netanyahu's unpopular policies, including judicial reforms. The West Coast is preparing for King Tides this week that forecasters say could bring extreme flooding. Ezra David Romero of member station KQED has more from Pacifica south of San Francisco which was hit",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 232.82,
-      "context_end": 238.04,
-      "answer": "different from",
-      "hint": "해당 음성 구간의 표현 · D… F… (2단어)",
+      "context_start": 136.54,
+      "context_end": 140.92,
+      "answer": "support and",
+      "hint": "지지 관련 표현 · S… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 235.74,
-      "end": 236.54
+      "start": 138.66,
+      "end": 138.9
     },
     {
-      "sentence": "to notch the highest grossing opening of ____ taking the top spot",
+      "sentence": "The city of Pacifica built a temporary ____ than a thousand feet",
       "meaning_context": {
-        "start": 251.16,
-        "end": 292.14,
-        "text": "a fairy tale then. Kim says she plays 50 performances of The Nutcracker each year. Jennifer Vanasco NPR News New York. At the weekend box office Marvel's Avengers Doomsday shrugged off poor reviews to notch the highest grossing opening of all time taking the top spot with an estimated $365 million in ticket sales. And in second place, Dune, Part 3, debuted with an estimated $78 million. Now, together, the twin blockbusters, dubbed Dune's Day, fueled a movie-going frenzy of historic proportions. Dune's Day nearly reached $1",
+        "start": 143.04,
+        "end": 184.26,
+        "text": "reverse some of Netanyahu's unpopular policies, including judicial reforms. The West Coast is preparing for King Tides this week that forecasters say could bring extreme flooding. Ezra David Romero of member station KQED has more from Pacifica south of San Francisco which was hit by king tides last month. The city of Pacifica built a temporary barrier more than a thousand feet long to block the waves pounding the shoreline. It's largely kept the water out but north of the mound waves are jumping the seawall landing on beach boulevard and homes. Watching them crash Pacifica resident Carlos Posado says he's nervous they'll wash away the these efforts. But I don't think that you can win against Mother Nature.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 268.58,
-      "context_end": 273.06,
-      "answer": "all time",
-      "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
+      "context_start": 161.04,
+      "context_end": 165.06,
+      "answer": "barrier more",
+      "hint": "해당 음성 구간의 표현 · B… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 271.18,
-      "end": 271.96
+      "start": 163.1,
+      "end": 164.14
     },
     {
-      "sentence": "guests, and abundant table spreads, even the ____ wellness routines can get",
+      "sentence": "reclaim what is hers. By Friday, king ____ be two and a",
       "meaning_context": {
-        "start": 291.0,
-        "end": 331.58,
-        "text": "nearly reached $1 billion worldwide, this despite the fact that no Marvel release has received worse reviews. I'm Janine Herbst, and you're listening to NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava, K-A-C-H,",
+        "start": 169.68,
+        "end": 210.66,
+        "text": "but north of the mound waves are jumping the seawall landing on beach boulevard and homes. Watching them crash Pacifica resident Carlos Posado says he's nervous they'll wash away the these efforts. But I don't think that you can win against Mother Nature. I think the ocean is just eventually going to reclaim what is hers. By Friday, king tides could be two and a half feet higher than normal because of temporary sea level rise from El Nino, swells, and later stormy weather. For NPR News, I'm Ezra David Romero in San Francisco. This is NPR News. Holiday travel demand in the U.S. is expected to remain strong despite a challenging year for the travel industry. AAA projects",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 308.48,
-      "context_end": 312.9,
-      "answer": "most solid",
-      "hint": "해당 음성 구간의 표현 · M… S… (2단어)",
+      "context_start": 186.64,
+      "context_end": 191.22,
+      "answer": "tides could",
+      "hint": "해당 음성 구간의 표현 · T… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 311.1,
-      "end": 311.74
+      "start": 189.92,
+      "end": 190.42
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 28.22,
-    "end": 81.58,
-    "transcript": "For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News.",
+    "start": 26.94,
+    "end": 75.34,
+    "transcript": "A federal program designed to help low-income working families pay for childcare may soon include subsidies for married, stay-at-home parents, NPR's Joe Hernandez reports. Stay-at-home parents would qualify for childcare subsidies if they are married and their spouse works at least 35 hours per week. The Trump administration says it would give families greater say over their childcare arrangements. But childcare advocates argue that it will pit stay-at-home parents against low-income working families for the same resources. note that the program, as it is, doesn't have enough money. While around 1.6 million children currently get subsidies each month, the National Women's Law Center estimates that some 400,000 others are on waiting lists for aid. The proposed rule is open for public comment for 60 days. Joe Hernandez, NPR News.",
     "keywords": [
       {
-        "label": "president · 대통령",
+        "label": "trump · 트럼프",
         "terms": [
-          "president",
-          "대통령"
-        ]
-      },
-      {
-        "label": "election · 선거",
-        "terms": [
-          "election",
-          "선거"
-        ]
-      },
-      {
-        "label": "military · 군사",
-        "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
+          "trump",
+          "트럼프"
         ]
       }
     ],
@@ -180,32 +163,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 28.22,
-      "end": 81.58,
-      "transcript": "For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News.",
+      "start": 26.94,
+      "end": 75.34,
+      "transcript": "A federal program designed to help low-income working families pay for childcare may soon include subsidies for married, stay-at-home parents, NPR's Joe Hernandez reports. Stay-at-home parents would qualify for childcare subsidies if they are married and their spouse works at least 35 hours per week. The Trump administration says it would give families greater say over their childcare arrangements. But childcare advocates argue that it will pit stay-at-home parents against low-income working families for the same resources. note that the program, as it is, doesn't have enough money. While around 1.6 million children currently get subsidies each month, the National Women's Law Center estimates that some 400,000 others are on waiting lists for aid. The proposed rule is open for public comment for 60 days. Joe Hernandez, NPR News.",
       "keywords": [
         {
-          "label": "president · 대통령",
+          "label": "trump · 트럼프",
           "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
-          "label": "election · 선거",
-          "terms": [
-            "election",
-            "선거"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "trump",
+            "트럼프"
           ]
         }
       ],
@@ -214,39 +180,31 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 81.9,
-      "end": 176.06,
-      "transcript": "Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies of its predecessor. and a small but NPR news, Gaza. Eizencode is expected to meet with President Trump this week. A new report from Anthropic suggests AI agents are doing a significant amount of work at the company. NPR's Jeff Brumfield has more. AI agents now substantially outnumber employees, according to the report, and that's led to some rapid changes. In March, nearly all of the company's internal communications involved a human. Now 88% of communications are just agents talking to each other. Anthropic says the agents are particularly adept at scientific research and can even operate a microscope, but agents are not always more efficient.",
+      "start": 75.34,
+      "end": 121.56,
+      "transcript": "The House unanimously passed tougher export restrictions today, NPR's Maham Javed reports it comes after the smuggling scandal involving AI chipmaker NVIDIA. The Export Controls Modernization Act clamps down on chips sold to international customers. The bipartisan bill mandates tech companies to fit their chips with trackers, and it places restrictions on equipment used for chip making. Emily Kilcreece, a former deputy assistant U.S. trade representative, says the bill will ensure that Congress has more oversight over administration decisions because it's really losing confidence in the administration's ability or willingness to do tougher export controls. The bill also increases the civil penalties for export control violations. Maham Javed, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "trade · 무역",
           "terms": [
-            "trump",
-            "트럼프"
+            "trade",
+            "무역"
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "nvidia · 엔비디아",
           "terms": [
-            "president",
-            "대통령"
+            "nvidia",
+            "엔비디아"
           ]
         },
         {
-          "label": "government · 정부",
+          "label": "confidence · 신뢰",
           "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "confidence",
+            "trust",
+            "신뢰",
+            "믿음"
           ]
         },
         {
@@ -257,22 +215,15 @@
             "기업",
             "회사"
           ]
-        },
-        {
-          "label": "police · 경찰",
-          "terms": [
-            "police",
-            "경찰"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. For the first time in 65 years, Congress hasn't passed its annual Defense Department spending bill. The bipartisan measure would have boosted the military's budget by $1 trillion. NPR's Jordan Marie Smith has more. For over six decades, the Department of Defense secured a yearly budget boost with ease. That all came to a halt early Sunday morning. Following a midterm election high, Kratz rallied to oppose the defense bill, citing concerns over the ballooning budget for President Trump's war in Iran. Packed into this year's spending bill were funds for various military advancements, like pay raises. Republican Senator Bill Cassidy announced the final vote against reconsidering the bill. The yeas are 56, the nays are 42. The motion, a point of reconsideration, is not agreed to. The vote ended a bit after 3 in the morning. — Jordan Marie Smith, NPR News. Gaza's health ministry says 50 Palestinians have been killed in Israeli attacks since its new prime minister, Gadi Eizenkot, took office. And Pirazanaz Baba has more. Among the latest victims were two women killed when an Israeli airstrike on Saturday hit their apartment in Central Gaza as they slipped. In a separate strike in southern Gaza, four people were killed, including three members of the Hamas-run civil police, when an Israeli aircraft hit a police site. Also, in eastern Gaza, two children, aged 13 and 15, were killed on Friday by an Israeli drone while collecting firewood. The Israeli military told NPR it was targeting Hamas operatives. Aizenkotu became prime minister 10 days ago, said the military continues to operate on all fronts. For Gaza's 2.1 million Palestinians, the question remains whether the new government will bring a change to the condition they live under or a continue to the policies of its predecessor. and a small but NPR news, Gaza. Eizencode is expected to meet with President Trump this week. A new report from Anthropic suggests AI agents are doing a significant amount of work at the company. NPR's Jeff Brumfield has more. AI agents now substantially outnumber employees, according to the report, and that's led to some rapid changes. In March, nearly all of the company's internal communications involved a human. Now 88% of communications are just agents talking to each other. Anthropic says the agents are particularly adept at scientific research and can even operate a microscope, but agents are not always more efficient. In one case, a team of agents started requiring every command to include a version number, planning memo, practice run, and a follow-up report. The AI team hired 11 extra agents to handle the added paperwork. Anthropic is the financial supporter of NPR, Jeff Brumfield, NPR News. It's a holiday-shortened trading week on Wall Street this week. You're listening to NPR News from Washington. The holiday staple, the Nutcracker, uses an instrument that audiences hear every holiday season but may not know what it is. And here's Jennifer Vinesco has more. The chalest sounds a bit like a music box, and it looks like an upright piano but instead of hitting strings, small hammers inside hit rows of metal bars. Hannah Kim is a principal pianist of the New York City Ballet Orchestra. I love playing this instrument and it's just so different from the piano that I've been playing my whole life. I had to change my way of my playing, my fingertips and everything, but every time I play this instrument I just feel like I'm in a fairy tale then. Kim says she plays 50 performances of The Nutcracker each year. Vanasco NPR News New York. At the weekend box office Marvel's Avengers Doomsday shrugged off poor reviews to notch the highest grossing opening of all time taking the top spot with an estimated $365 million in ticket sales. And in second place, Dune, Part 3, debuted with an estimated $78 million. Now, together, the twin blockbusters, dubbed Dune's Day, fueled a movie-going frenzy of historic proportions. Dune's Day nearly reached $1 billion worldwide, this despite the fact that no Marvel release has received worse reviews. I'm Janine Herbst, and you're listening to NPR News from Washington. This message comes from Kachava. Between long travel days, hosting out-of-town guests, and abundant table spreads, even the most solid wellness routines can get disrupted during the holidays. Keep it simple with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense. Just the highest quality ingredients. Go to kachava.com and use code NPR for 15% off your first order. That's Kachava, K-A-C-H, A-V-A dot com, Code NPR.",
+    "transcript": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full service wealth management, all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. A federal program designed to help low-income working families pay for childcare may soon include subsidies for married, stay-at-home parents, NPR's Joe Hernandez reports. Stay-at-home parents would qualify for childcare subsidies if they are married and their spouse works at least 35 hours per week. The Trump administration says it would give families greater say over their childcare arrangements. But childcare advocates argue that it will pit stay-at-home parents against low-income working families for the same resources. note that the program, as it is, doesn't have enough money. While around 1.6 million children currently get subsidies each month, the National Women's Law Center estimates that some 400,000 others are on waiting lists for aid. The proposed rule is open for public comment for 60 days. Joe Hernandez, NPR News. The House unanimously passed tougher export restrictions today, NPR's Maham Javed reports it comes after the smuggling scandal involving AI chipmaker NVIDIA. The Export Controls Modernization Act clamps down on chips sold to international customers. The bipartisan bill mandates tech companies to fit their chips with trackers, and it places restrictions on equipment used for chip making. Emily Kilcreece, a former deputy assistant U.S. trade representative, says the bill will ensure that Congress has more oversight over administration decisions because it's really losing confidence in the administration's ability or willingness to do tougher export controls. The bill also increases the civil penalties for export control violations. Maham Javed, NPR News. Israel's new prime minister, Gadi Eisenkot, will meet President Trump tomorrow in Florida. It's his first major international appearance since taking office on December 10th. Eisenhower is a former military chief. leads a fragile government after ousting Benjamin Netanyahu. He aims to restore bipartisan U.S. support and address Israel's international isolation domestically. His government is trying to reverse some of Netanyahu's unpopular policies, including judicial reforms. The West Coast is preparing for King Tides this week that forecasters say could bring extreme flooding. Ezra David Romero of member station KQED has more from Pacifica south of San Francisco which was hit by king tides last month. city of Pacifica built a temporary barrier more than a thousand feet long to block the waves pounding the shoreline. It's largely kept the water out but north of the mound waves are jumping the seawall landing on beach boulevard and homes. Watching them crash Pacifica resident Carlos Posado says he's nervous they'll wash away the these efforts. But I don't think that you can win against Mother Nature. think the ocean is just eventually going to reclaim what is hers. By Friday, king tides could be two and a half feet higher than normal because of temporary sea level rise from El Nino, swells, and later stormy weather. For NPR News, I'm Ezra David Romero in San Francisco. This is NPR News. Holiday travel demand in the U.S. is expected to remain strong despite a challenging year for the travel industry. AAA projects nearly 121.5 million people will travel 50 miles or more from home between Wednesday and January 3rd. The number's slightly fewer than last year's record. The FAA says Wednesday's likely to be the busiest day at airports. Airfares have risen due to increased jet fuel costs. SpaceX has conducted another launch of its massive new Starship rocket, as NPR's Jeff Bromfield reports, the launch went off without a hitch. Starship took off from its launch pad in South Texas. Minutes later, the ship's huge super-heavy booster came back to the pad, where it was caught by a pair of mechanical arms. And the booster has landed! Starship will stay in space for roughly a day before it too is scheduled to fly back to the launch pad and be caught. If this double catch is successful, it'd be a first. first. SpaceX hopes to one day use Starship to build orbital data centers for AI. Jeff Brumfield, NPR News. A New England seafood delicacy that has mostly been unavailable for more than a decade will return to supermarkets in limited amounts early next year. Northern shrimp, also known as main shrimp, were once a winter tradition, but regulators shut down the industry in 2014 because of the falling shrimp population. cited the warming of the waters off of New England is a key problem. A small research-based fishery will bring some of the shrimp to stores in January and February. I'm Rylan Barton, this is NPR News. This message comes from GiveWell, a research and grant-making organization dedicated to finding and funding highly cost-effective ways to help save and improve lives. Now, GiveWell is expanding to help even more people. Before you give this year, visit GiveWell.org to see where your money can do extraordinary good. Find out more or make a tax-deductible donation today at GiveWell.org. Select Podcast and NPR at checkout.",
     "start": 0.0,
-    "end": 333.66,
+    "end": 328.84,
     "kind": "full_broadcast"
   }
 }
