@@ -1,5 +1,5 @@
 {
-  "title": "7pm ET, December 22 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "7pm ET, December 23 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-23T00:28:44.089491+00:00",
+  "generated_at": "2026-12-24T00:17:33.768497+00:00",
   "episode": {
-    "id": "38eed56f-46c8-4964-a888-80660aefd22d",
-    "title": "7pm ET, December 22 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/999d48acb1da24f5dcc8417ae2940a9751042f91bb3944bdddd1cd52f915c823.mp3",
-    "date": "2026-12-23T00:10:01+00:00",
+    "id": "78786637-158a-4f31-8513-789bd2064491",
+    "title": "7pm ET, December 23 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/60b5b8cd457deab3c4445a8bd7502b60dc172f7076e39d222076aa3278968f41.mp3",
+    "date": "2026-12-24T00:09:43+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/5da6650a-1734-4c3e-b48d-9e04c616c819/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=5da6650a-1734-4c3e-b48d-9e04c616c819&feed=O9WlY7a5&t=podcast&e=nx-s1-20261222-1900-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "999d48acb1da24f5dcc8417ae2940a9751042f91bb3944bdddd1cd52f915c823"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c243b76d-975d-4e98-92c6-bda08b0852f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=c243b76d-975d-4e98-92c6-bda08b0852f0&feed=O9WlY7a5&t=podcast&e=nx-s1-20261223-1900-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "60b5b8cd457deab3c4445a8bd7502b60dc172f7076e39d222076aa3278968f41"
   },
   "items": [
     {
-      "sentence": "a deadline to leave the country or ____ Immigrants' rights groups",
+      "sentence": "bill today in Mar-a-Lago, Florida, ____ majorities in the House",
       "meaning_context": {
-        "start": 29.4,
-        "end": 70.54,
-        "text": "week of oil. left. After that, they have no oil. Trump and Eisenhower's predecessor, Benjamin Netanyahu, coordinated in attacking Iran last year. Netanyahu, earlier today, urged them to carry out new strikes. Eisenhower has signaled a less hardline tone. The Trump administration says it's giving thousands of Somali refugees in the U.S. a deadline to leave the country or face deportation. Immigrants' rights groups are already challenging the move in court. NPR's Michelle Aslem reports. In a social media post, Homeland Security Secretary Mark Wayne Mullins says Somali Somali refugees have until February 15 to, quote, self-deport, collect $3,000 and a free flight home or face immediate deportation. The post comes after a directive issued by Marco Rubio on Friday",
+        "start": 10.3,
+        "end": 51.36,
+        "text": "goal, life stage, amount to invest or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump signed the farm bill today in Mar-a-Lago, Florida, after bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 47.9,
-      "context_end": 51.68,
-      "answer": "face deportation",
-      "hint": "해당 음성 구간의 표현 · F… D… (2단어)",
+      "context_start": 28.5,
+      "context_end": 32.3,
+      "answer": "after bipartisan",
+      "hint": "해당 음성 구간의 표현 · A… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 49.5,
-      "end": 50.32
+      "start": 30.56,
+      "end": 31.16
     },
     {
-      "sentence": "flight home or face immediate deportation. The ____ after a directive issued",
+      "sentence": "extended after its expiration in 2023. One ____ for the delay was",
       "meaning_context": {
-        "start": 47.76,
-        "end": 88.26,
-        "text": ".S. a deadline to leave the country or face deportation. Immigrants' rights groups are already challenging the move in court. NPR's Michelle Aslem reports. In a social media post, Homeland Security Secretary Mark Wayne Mullins says Somali Somali refugees have until February 15 to, quote, self-deport, collect $3,000 and a free flight home or face immediate deportation. The post comes after a directive issued by Marco Rubio on Friday that labeled all Somali refugees without a green card a threat to U.S. foreign policy. The White House says this clears the way to deport more than 4,400 people. Refugees have already proven and won their cases for protection, including going through months to years of vetting and re-vetting. Hussein al-Bakri is a lawyer",
+        "start": 34.44,
+        "end": 75.0,
+        "text": "Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, Democrats pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 65.18,
-      "context_end": 69.34,
-      "answer": "post comes",
-      "hint": "해당 음성 구간의 표현 · P… C… (2단어)",
+      "context_start": 50.72,
+      "context_end": 55.94,
+      "answer": "recent reason",
+      "hint": "해당 음성 구간의 표현 · R… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 67.88,
-      "end": 68.24
+      "start": 54.46,
+      "end": 55.06
     },
     {
-      "sentence": "Refugee Assistance Project. They're part of a ____ the federal government over",
+      "sentence": "raising borrowing limits for farmers. And it ____ year-round sales of",
       "meaning_context": {
-        "start": 71.22,
-        "end": 112.22,
-        "text": "all Somali refugees without a green card a threat to U.S. foreign policy. The White House says this clears the way to deport more than 4,400 people. Refugees have already proven and won their cases for protection, including going through months to years of vetting and re-vetting. Hussein al-Bakri is a lawyer with the International Refugee Assistance Project. They're part of a lawsuit suing the federal government over the strategy. Michelle Haslam, NPR News. China is warning of possible countermeasures to protect its interests after Congress passed a bill restricting the export of advanced computer chips to China. President Trump hasn't signed it yet. China's Ministry of Commerce criticized the U.S. for overstretching national security. The U.S. still leads the world in AI",
+        "start": 57.32,
+        "end": 98.3,
+        "text": "Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, Democrats pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 88.96,
-      "context_end": 92.98,
-      "answer": "lawsuit suing",
-      "hint": "해당 음성 구간의 표현 · L… S… (2단어)",
+      "context_start": 75.3,
+      "context_end": 79.4,
+      "answer": "will allow",
+      "hint": "해당 음성 구간의 표현 · W… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 91.38,
-      "end": 91.94
+      "start": 77.78,
+      "end": 78.22
     },
     {
-      "sentence": "that could cause chaos for millions of ____",
+      "sentence": "Congressman Joaquin Castro. Castro says the Trump ____ largely transitioned it into",
       "meaning_context": {
-        "start": 110.32,
-        "end": 151.54,
-        "text": "The U.S. still leads the world in AI capabilities, but China is rapidly closing the gap. app, Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls. A major winter storm will bring heavy snow and severe thunderstorms to much of the country this week. NPR's Joel Rose reports that could cause chaos for millions of holiday travelers. The storm has already dumped five inches of snow in Seattle over the weekend, overwhelming the airport and forcing airlines to cancel hundreds of flights. Forecasters say it could bring more snow to the Midwest and the plains, followed by thunderstorms and rain in the southeast and east coast. Haley Berg is the chief economist with the travel website Hopper. As much as airlines invest",
+        "start": 78.22,
+        "end": 119.18,
+        "text": "year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas'",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 128.0,
-      "context_end": 131.14,
-      "answer": "holiday travelers",
-      "hint": "해당 음성 구간의 표현 · H… T… (2단어)",
+      "context_start": 95.28,
+      "context_end": 100.96,
+      "answer": "administration has",
+      "hint": "해당 음성 구간의 표현 · A… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 130.36,
-      "end": 131.14
+      "start": 98.3,
+      "end": 99.08
     },
     {
-      "sentence": "airlines invest in operational resilience, there is ____ they can",
+      "sentence": "last week as Texas' incoming Democratic governor ____ to end child immigration",
       "meaning_context": {
-        "start": 133.78,
-        "end": 175.04,
-        "text": "in Seattle over the weekend, overwhelming the airport and forcing airlines to cancel hundreds of flights. Forecasters say it could bring more snow to the Midwest and the plains, followed by thunderstorms and rain in the southeast and east coast. Haley Berg is the chief economist with the travel website Hopper. As much as airlines invest in operational resilience, there is often nothing they can do when bad weather hits. The Federal Aviation Administration says it's expecting the busiest Christmas travel week in decades, with more than 49,000 flights per day scheduled today and Wednesday. Joel Rose, NPR News, Washington. American's confidence in the economy retreated this month as concerns about inflation and the job market persist.",
+        "start": 100.64,
+        "end": 141.74,
+        "text": "into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. Castro says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 150.74,
-      "context_end": 155.04,
-      "answer": "often nothing",
-      "hint": "해당 음성 구간의 표현 · O… N… (2단어)",
+      "context_start": 117.52,
+      "context_end": 122.68,
+      "answer": "has pledged",
+      "hint": "해당 음성 구간의 표현 · H… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 153.98,
-      "end": 154.64
+      "start": 120.88,
+      "end": 121.62
     },
     {
-      "sentence": "conference board says its Consumer Confidence Index ____ out nearly all of",
+      "sentence": "Dallas, Minneapolis, St. Paul, Atlanta, Chicago and ____",
       "meaning_context": {
-        "start": 157.94,
-        "end": 199.3,
-        "text": "Aviation Administration says it's expecting the busiest Christmas travel week in decades, with more than 49,000 flights per day scheduled today and Wednesday. Joel Rose, NPR News, Washington. American's confidence in the economy retreated this month as concerns about inflation and the job market persist. The conference board says its Consumer Confidence Index fell, wiping out nearly all of November's gain as optimism over falling gas prices dwindled. This is NPR News. President Volodymyr Zelensky says Ukraine has successfully used its homegrown ballistic missile to hit a Russian military target for the first time. Ukrainian drones attacked a bridge connecting Russia occupied Kerson",
+        "start": 136.0,
+        "end": 176.5,
+        "text": "Children shouldn't be I'm Diego Mendel in San Antonio. A major winter storm is making travel messy for millions of people. NPR's Joel Rose reports thousands of flights have been delayed today. Major airports in Dallas, Minneapolis, St. Paul, Atlanta, Chicago and elsewhere have seen big delays due to snow and rain. Debbie Klein was waiting to pick up her father at Ronald Reagan Washington National Airport. So far, it's been delayed a half hour, but he's only coming from Myrtle Beach, so not bad. Mark Wilton was trying to get home to Charlotte, and his flight from Washington was delayed more than five hours. I'm not over happy,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 175.66,
-      "context_end": 179.86,
-      "answer": "fell wiping",
-      "hint": "해당 음성 구간의 표현 · F… W… (2단어)",
+      "context_start": 152.82,
+      "context_end": 156.7,
+      "answer": "elsewhere have",
+      "hint": "해당 음성 구간의 표현 · E… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 178.02,
-      "end": 178.96
+      "start": 156.06,
+      "end": 156.7
     },
     {
-      "sentence": "Refugee ____ chefs in Missoula, Montana",
+      "sentence": "France is moving next year's presidential election ____ by a week. Candidates",
       "meaning_context": {
-        "start": 187.16,
-        "end": 228.66,
-        "text": "President Volodymyr Zelensky says Ukraine has successfully used its homegrown ballistic missile to hit a Russian military target for the first time. Ukrainian drones attacked a bridge connecting Russia occupied Kerson and Crimea. This move is the latest strike aimed at restricting access to Crimea, which Russia annexed illegally in 2014. Refugee and immigrant chefs in Missoula, Montana prepared a sold-out meal for the community ahead of the holidays. Sheridan Wood from member station Montana Public Radio has more. A community center transformed into a street-style food market where more than 120 guests could sample dishes they don't usually have access to. Things like fitatal",
+        "start": 186.5,
+        "end": 227.32,
+        "text": "decades. Joel Rose, NPR News, Arlington, Virginia. Stocks rose today in Vidya and other big chip company stocks held firmer a day after their steep drops led Wall Street lower. Easing oil prices helps stocks of airlines fly higher. This is NPR. France is moving next year's presidential election dates forward by a week. Candidates complained because dates for a potential runoff election would coincide with the May Day weekend when annual labor demonstrations are expected. The first round will now be on April 11. The runoff will occur on April 25 if no candidate wins more than 50 percent. Ukraine's government is sending hundreds of cultural treasures to museums in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 207.62,
-      "context_end": 209.82,
-      "answer": "and immigrant",
-      "hint": "해당 음성 구간의 표현 · A… I… (2단어)",
+      "context_start": 204.46,
+      "context_end": 208.68,
+      "answer": "dates forward",
+      "hint": "해당 음성 구간의 표현 · D… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 207.62,
-      "end": 208.22
+      "start": 206.56,
+      "end": 207.28
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.5,
-    "end": 50.32,
-    "transcript": "President Trump met with Israel's new Prime Minister Gadi Eisenkot today. Trump said the two aren't planning a new attack on Iran. We'll see what happens. There's no immediate plan. I'm not looking for anything immediate. Iran is doing very poorly. have a 301 percent inflation rate. have no money. They have no oil. They have another week of oil. left. that, they have no oil. Trump and Eisenhower's predecessor, Benjamin Netanyahu, coordinated in attacking Iran last year. Netanyahu, earlier today, them to carry out new strikes. Eisenhower has signaled a less hardline tone. The Trump administration says it's giving thousands of Somali refugees in the U.S. a deadline to leave the country or face deportation.",
+    "start": 27.22,
+    "end": 86.04,
+    "transcript": "President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -162,23 +162,6 @@
           "president",
           "대통령"
         ]
-      },
-      {
-        "label": "inflation · 인플레이션",
-        "terms": [
-          "inflation",
-          "인플레이션",
-          "물가상승"
-        ]
-      },
-      {
-        "label": "attack · 공격",
-        "terms": [
-          "attack",
-          "attacks",
-          "공격",
-          "공습"
-        ]
       }
     ],
     "boundary": "reporter_handoff_estimate"
@@ -187,9 +170,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.5,
-      "end": 50.32,
-      "transcript": "President Trump met with Israel's new Prime Minister Gadi Eisenkot today. Trump said the two aren't planning a new attack on Iran. We'll see what happens. There's no immediate plan. I'm not looking for anything immediate. Iran is doing very poorly. have a 301 percent inflation rate. have no money. They have no oil. They have another week of oil. left. that, they have no oil. Trump and Eisenhower's predecessor, Benjamin Netanyahu, coordinated in attacking Iran last year. Netanyahu, earlier today, them to carry out new strikes. Eisenhower has signaled a less hardline tone. The Trump administration says it's giving thousands of Somali refugees in the U.S. a deadline to leave the country or face deportation.",
+      "start": 27.22,
+      "end": 86.04,
+      "transcript": "President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -204,23 +187,6 @@
             "president",
             "대통령"
           ]
-        },
-        {
-          "label": "inflation · 인플레이션",
-          "terms": [
-            "inflation",
-            "인플레이션",
-            "물가상승"
-          ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
@@ -228,32 +194,15 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 50.94,
-      "end": 95.2,
-      "transcript": "Immigrants' rights groups are already challenging the move in court. NPR's Michelle Aslem reports. In a social media post, Homeland Security Secretary Mark Wayne Mullins says Somali Somali refugees have until February 15 to, self-deport, collect $3,000 and a free flight home or face immediate deportation. The post comes after a directive issued by Marco Rubio on Friday that labeled all Somali refugees without a green card a threat to U.S. foreign policy. The White House says this clears the way to deport more than 4,400 people. have already proven and won their cases for protection, including going through months to years of vetting and re-vetting. Hussein al-Bakri is a lawyer with the International Refugee Assistance Project. They're part of a lawsuit suing the federal government over the strategy. Michelle Haslam, NPR News.",
+      "start": 86.04,
+      "end": 143.98,
+      "transcript": "— The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't I'm Mendel in San Antonio.",
       "keywords": [
         {
-          "label": "government · 정부",
+          "label": "trump · 트럼프",
           "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "court · 법원",
-          "terms": [
-            "court",
-            "judge",
-            "법원",
-            "판사"
-          ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
+            "trump",
+            "트럼프"
           ]
         }
       ],
@@ -261,9 +210,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump met with Israel's new Prime Minister Gadi Eisenkot today. Trump said the two aren't planning a new attack on Iran. We'll see what happens. There's no immediate plan. I'm not looking for anything immediate. Iran is doing very poorly. have a 301 percent inflation rate. have no money. They have no oil. They have another week of oil. left. that, they have no oil. Trump and Eisenhower's predecessor, Benjamin Netanyahu, coordinated in attacking Iran last year. Netanyahu, earlier today, them to carry out new strikes. Eisenhower has signaled a less hardline tone. The Trump administration says it's giving thousands of Somali refugees in the U.S. a deadline to leave the country or face deportation. Immigrants' rights groups are already challenging the move in court. NPR's Michelle Aslem reports. In a social media post, Homeland Security Secretary Mark Wayne Mullins says Somali Somali refugees have until February 15 to, self-deport, collect $3,000 and a free flight home or face immediate deportation. The post comes after a directive issued by Marco Rubio on Friday that labeled all Somali refugees without a green card a threat to U.S. foreign policy. The White House says this clears the way to deport more than 4,400 people. have already proven and won their cases for protection, including going through months to years of vetting and re-vetting. Hussein al-Bakri is a lawyer with the International Refugee Assistance Project. They're part of a lawsuit suing the federal government over the strategy. Michelle Haslam, NPR News. China is warning of possible countermeasures to protect its interests after Congress passed a bill restricting the export of advanced computer chips to China. Trump hasn't signed it yet. China's Ministry of Commerce criticized the U.S. for overstretching national security. The U.S. still leads the world in AI capabilities, but China is rapidly closing the gap. app, AI developers could face delays in new AI model rollouts due to tougher U.S. export controls. A major winter storm will bring heavy snow and severe thunderstorms to much of country this week. NPR's Joel Rose reports that could cause chaos for millions of holiday travelers. The storm has already dumped five inches of snow in Seattle over the weekend, overwhelming the airport and forcing airlines to cancel hundreds of flights. Forecasters say it could bring more snow to the Midwest and the plains, followed by thunderstorms and rain in the southeast and east coast. Haley Berg is the chief economist with the travel website Hopper. As much as airlines invest in operational resilience, there is often nothing they can do when bad weather hits. The Federal Aviation Administration says it's expecting the busiest Christmas travel week in decades, with more than,000 flights per day scheduled today and Wednesday. Joel Rose, NPR News, Washington. American's confidence in the economy retreated this month as concerns about inflation and the job market persist. The conference board says its Consumer Confidence Index fell, wiping out nearly all of November's gain as optimism over falling gas prices dwindled. This is NPR News. President Volodymyr Zelensky says Ukraine has successfully used its homegrown ballistic missile to hit a Russian military target for the first time. Ukrainian drones attacked a bridge connecting Russia occupied Kerson and Crimea. move is the latest strike aimed at restricting access to Crimea, which Russia annexed illegally in 2014. and immigrant chefs in Missoula, Montana prepared a sold-out meal for the community ahead of the holidays. Sheridan Wood from member station Montana Public Radio has more. A community center transformed into a street-style food market where more than 120 guests could sample dishes they don't usually have access to. Things like fitatal hummus from Syria, chapatis from the Democratic Republic of the Congo, and pokora from Afghanistan, all prepared by refugee and immigrant chefs. Eduardo Pevea from Venezuela served a Venezuelan Christmas dish called asado negro. To be able to feed the community and share a little bit of the culture And it is an amazing, amazing experience. Proceeds from the event go directly to supporting the chefs, and many guests said they got to eat the best food in town. For NPR News, I'm Sheridan Wood. An aging chimpanzee in Florida named Roger has become the first of his species to get a life-saving pacemaker. The 35-year-old received the implant in August, the Detroit Zoo, and saved the chimps announced a successful procedure late last week, saying they wanted to wait three months in order to make sure there were no setbacks. I'm Rylan Barton. This is NPR. This message comes from Grow Therapy. You're ready to start therapy. Now you need to find the right therapist. Grow Therapy makes that easy by recommending therapists with the right experience based on exactly what you're looking for. Because having the right outside perspective makes all the difference in seeing progress and change in your life. Grow Therapy accepts most major insurance plans, so your sessions are likely covered. Find your perfect therapist at GrowTherapy.com slash NPR. and coverage vary by state and insurance plan.",
+    "transcript": "This message comes from Schwab. Schwab, you can get everything from self-directed investing to full-service wealth management all in one place. No matter your investing goal, life stage, amount to invest or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't I'm Mendel in San Antonio. A major winter storm is making travel messy for millions of people. NPR's Joel Rose reports thousands of flights have been delayed today. Major airports in Dallas, Minneapolis, St. Paul, Atlanta, and elsewhere have seen big delays due to snow and rain. Debbie Klein was waiting to pick up her father at Ronald Reagan Washington National Airport. So far, it's been delayed a half hour, but he's only coming from Myrtle Beach, so not bad. Mark Wilton was trying to get home to Charlotte, and his flight from Washington was delayed more than five hours. I'm not over happy, but what are you going to do? I might have to drive it, but we'll see. The storm is arriving at the peak of what the FAA is calling the busiest Christmas week for air travel in decades. Rose, NPR News, Arlington, Stocks rose today in Vidya and other big chip company stocks held firmer a day after their steep drops led Wall Street lower. Easing oil prices helps stocks of airlines fly higher. is NPR. France is moving next year's presidential election dates forward by a week. Candidates complained because dates for a potential runoff election would coincide with the May Day weekend when annual labor demonstrations are expected. The first round will now be on April 11. The runoff will occur on April 25 if no candidate wins more than 50 percent. Ukraine's government is sending hundreds of cultural treasures to museums in other countries to protect them during the war with Russia, and PR's Chloe Veltman reports pieces are in the care of the Louvre in Paris, the National Gallery of Iceland and other museums. In a statement published on its website this week, Ukraine's Ministry of Culture says as of December 1, nearly 800 cultural objects have been shipped abroad for temporary safekeeping. The evacuated art includes valuable works from the National Art Museum of Ukraine and the Hanenko Museum. Artworks have been under heightened risk in Ukraine since Russia launched its invasion against its neighbor in 2022. The country's Ministry of Culture reports that by the end of last month, Russian attacks had damaged around 5,000 heritage sites and cultural institutions across the country. The Ukrainian parliament this week also announced a commission to investigate Russian crimes against culture and media. Chloe Weltman, News. A federal decision on whether to approve the first psychedelic drug for depression won't happen until next year, drugmaker Compass Pathway says that U.S. health officials have set a target date of early July for its experimental drug which is made from the active ingredient in magic mushrooms. Previously, the FDA appeared ready to act as soon as this month. I'm Rylan Barton. In Washington, this is NPR News. This message comes from Betterment. Dan Egan, VP of Finance and Investing, explains why Betterment was designed to take the time-consuming work out of smart investing. I was doing all of these things that were pretty straightforward to implement. I just needed to spend my time doing them. Betterment automates the same practices so that I know I'm doing portfolio management and goal-based planning without me having to spend hours of my life doing it. Learn more at Betterment.com. Investing involves risk. not guaranteed.",
     "start": 0.0,
-    "end": 317.54,
+    "end": 332.84,
     "kind": "full_broadcast"
   }
 }
