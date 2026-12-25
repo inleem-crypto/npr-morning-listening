@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 24 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 25 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,174 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-25T00:11:06.467184+00:00",
+  "generated_at": "2026-12-25T23:58:17.078241+00:00",
   "episode": {
-    "id": "5369174d-63cd-41ae-897a-86e16b11989e",
-    "title": "6pm ET, December 24 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/ffb4cc624ee13ba43a214dfaa30e596d8698c2109a38e0bdad8464d9b5d057c3.mp3",
-    "date": "2026-12-24T23:09:32+00:00",
+    "id": "cf5e897b-5b8d-4c21-9c01-7bd8c162ed5c",
+    "title": "6pm ET, December 25 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d2cce736655351cda8c7bd7d99c5a22210dfdb06289ca6ce89ca4aa9320dd397.mp3",
+    "date": "2026-12-25T23:09:28+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/86770c85-0b9b-49c9-91a4-5b4a78c5aa74/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=86770c85-0b9b-49c9-91a4-5b4a78c5aa74&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1800-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "ffb4cc624ee13ba43a214dfaa30e596d8698c2109a38e0bdad8464d9b5d057c3"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bd986b4e-a5ef-4330-b92e-0c7d7c54ff0e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=bd986b4e-a5ef-4330-b92e-0c7d7c54ff0e&feed=O9WlY7a5&t=podcast&e=nx-s1-20261225-1800-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "d2cce736655351cda8c7bd7d99c5a22210dfdb06289ca6ce89ca4aa9320dd397"
   },
   "items": [
     {
-      "sentence": "as well as the UK are also ____ call. Kremlin spokesman",
+      "sentence": "The 119th Congress ____ the signature legislative achievement",
       "meaning_context": {
-        "start": 39.42,
-        "end": 80.32,
-        "text": "Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, Ukrainian President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. Kremlin spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill",
+        "start": 11.96,
+        "end": 52.56,
+        "text": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th Congress muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 57.48,
-      "context_end": 62.02,
-      "answer": "backing this",
-      "hint": "해당 음성 구간의 표현 · B… T… (2단어)",
+      "context_start": 29.98,
+      "context_end": 34.0,
+      "answer": "muscled through",
+      "hint": "해당 음성 구간의 표현 · M… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 59.46,
-      "end": 60.28
+      "start": 31.8,
+      "end": 32.48
     },
     {
-      "sentence": "News, CAVE. New York's Governor Kathy Hochul ____ a bill extending the",
+      "sentence": "a presidential veto on a bill to ____ from the Epstein files.",
       "meaning_context": {
-        "start": 58.92,
-        "end": 99.86,
-        "text": "also backing this call. Kremlin spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a",
+        "start": 43.56,
+        "end": 84.64,
+        "text": "respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, Washington. 2026 saw an increase in ICE-related shootings. Federal immigration officers carrying out enforcement operations, shot more than a dozen people,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 75.04,
-      "context_end": 81.22,
-      "answer": "has signed",
-      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
+      "context_start": 61.66,
+      "context_end": 65.48,
+      "answer": "release more",
+      "hint": "해당 음성 구간의 표현 · R… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 79.02,
-      "end": 79.8
+      "start": 63.7,
+      "end": 64.24
     },
     {
-      "sentence": "data centers. She agreed to lower the ____ of data centers impacted",
+      "sentence": "during the Obama administration which saw a ____ of deportations. She says",
       "meaning_context": {
-        "start": 85.32,
-        "end": 125.58,
-        "text": "It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted. That disappointed some environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime,",
+        "start": 85.92,
+        "end": 127.14,
+        "text": "them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility. No question that there are too many people who are in the country without authorization, but I think certainly as we showed in the Obama administration, there is a way to do this without killing American citizens. Salaña says everything that happened in 2026",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 102.66,
-      "context_end": 106.76,
-      "answer": "size threshold",
-      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
+      "context_start": 103.84,
+      "context_end": 108.2,
+      "answer": "record number",
+      "hint": "해당 음성 구간의 표현 · R… N… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 104.76,
-      "end": 105.52
+      "start": 105.94,
+      "end": 106.6
     },
     {
-      "sentence": "Students ____ from homeschooling programs can",
+      "sentence": "have no water, electricity or food. He ____",
       "meaning_context": {
-        "start": 111.18,
-        "end": 152.1,
-        "text": "environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime, the moratorium remains in place. For NPR News, I'm Samuel King in Albany. Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges",
+        "start": 130.52,
+        "end": 171.06,
+        "text": "Martinez Beltran, NPR News, Austin, Texas. In Bethlehem on this Christmas day, the Latin Patriarch of Jerusalem celebrated mass at the Church of the Nativity. He had visited the Gaza Strip a few days earlier and talked about the dire humanitarian conditions there, saying they have no water, electricity or food. He also talked about Bethlehem's struggles in the years of war and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 131.2,
-      "context_end": 133.74,
-      "answer": "who graduate",
-      "hint": "해당 음성 구간의 표현 · W… G… (2단어)",
+      "context_start": 147.36,
+      "context_end": 150.96,
+      "answer": "also talked",
+      "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 131.42,
-      "end": 132.04
+      "start": 150.56,
+      "end": 150.96
     },
     {
-      "sentence": "students didn't have the same qualifications as ____ school grads, sometimes requiring",
+      "sentence": "the birthplace of Jesus, canceled public Christmas ____ the last several years",
       "meaning_context": {
-        "start": 136.26,
-        "end": 177.24,
-        "text": "college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to college. The legislation had bipartisan support and makes it easier for homeschoolers to",
+        "start": 153.66,
+        "end": 194.9,
+        "text": "and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace of Jesus, canceled public Christmas celebrations for the last several years because of the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 153.94,
-      "context_end": 158.98,
-      "answer": "other high",
-      "hint": "해당 음성 구간의 표현 · O… H… (2단어)",
+      "context_start": 170.62,
+      "context_end": 175.6,
+      "answer": "celebrations for",
+      "hint": "해당 음성 구간의 표현 · C… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 156.6,
-      "end": 157.1
+      "start": 173.76,
+      "end": 174.6
     },
     {
-      "sentence": "easier for homeschoolers to get accepted to ____ getting a higher education.",
+      "sentence": "as triple-digit temperatures are taxing energy ____ supplies.",
       "meaning_context": {
-        "start": 158.1,
-        "end": 198.76,
-        "text": "sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to college. The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This",
+        "start": 176.24,
+        "end": 216.54,
+        "text": "the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures are taxing energy and water supplies. NPR's Keri Kahn has more. In parts of Rio de Janeiro, the heat index, a combination of temperature and humidity, hit 105 degrees. Health officials say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 175.94,
-      "context_end": 179.94,
-      "answer": "and afford",
-      "hint": "해당 음성 구간의 표현 · A… A… (2단어)",
+      "context_start": 193.36,
+      "context_end": 197.5,
+      "answer": "and water",
+      "hint": "해당 음성 구간의 표현 · A… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 178.08,
-      "end": 178.64
+      "start": 196.3,
+      "end": 196.92
     },
     {
-      "sentence": "thousands of detainees who are subject to ____ orders.",
+      "sentence": "National Meteorological Institute issued a high-danger ____ for 16 states",
       "meaning_context": {
-        "start": 175.94,
-        "end": 217.22,
-        "text": "easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This after the federal agency in September abruptly stopped reporting where the immigrants are being held. The suit argued it made it far more difficult for lawyers and relatives to find the detainees and therefore interfered with their constitutional right to challenge final orders of deportation. Harry Potter",
+        "start": 208.42,
+        "end": 249.74,
+        "text": "say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate. Tens of thousands of residents have also had to deal with power outages, which cuts electricity to air conditioning and water pumps. Brazil's National Meteorological Institute issued a high-danger red alert for 16 states and the capital, Brasilia. The United Nations says this year's exceptional El Nino weather event will also likely lead to below-normal rainfall throughout much of northern South America, including the drought-stricken Amazon Basin. Kerry Khan, NPR News, Rio de Janeiro. Finnish President",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 193.5,
-      "context_end": 197.92,
-      "answer": "final deportation",
-      "hint": "해당 음성 구간의 표현 · F… D… (2단어)",
+      "context_start": 225.24,
+      "context_end": 230.88,
+      "answer": "red alert",
+      "hint": "해당 음성 구간의 표현 · R… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 196.24,
-      "end": 197.2
+      "start": 228.66,
+      "end": 229.28
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.68,
-    "end": 110.12,
-    "transcript": "first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted.",
+    "start": 11.96,
+    "end": 110.56,
+    "transcript": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "russia · 러시아",
-        "terms": [
-          "russia",
-          "russian",
-          "러시아"
-        ]
-      },
-      {
-        "label": "ukraine · 우크라이나",
-        "terms": [
-          "ukraine",
-          "우크라이나"
-        ]
-      },
-      {
-        "label": "officer · 임원",
-        "terms": [
-          "officer",
-          "executive",
-          "임원",
-          "책임자"
         ]
       },
       {
@@ -188,15 +164,23 @@
         ]
       },
       {
-        "label": "agreement · 합의",
+        "label": "killed · 사망",
         "terms": [
-          "agreement",
-          "deal",
-          "deals",
-          "합의",
-          "협정",
-          "거래",
-          "계약"
+          "killed",
+          "dead",
+          "death",
+          "deaths",
+          "사망",
+          "숨졌",
+          "사살"
+        ]
+      },
+      {
+        "label": "tariffs · 관세",
+        "terms": [
+          "tariffs",
+          "tariff",
+          "관세"
         ]
       }
     ],
@@ -206,39 +190,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.68,
-      "end": 110.12,
-      "transcript": "first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted.",
+      "start": 11.96,
+      "end": 110.56,
+      "transcript": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "russia · 러시아",
-          "terms": [
-            "russia",
-            "russian",
-            "러시아"
-          ]
-        },
-        {
-          "label": "ukraine · 우크라이나",
-          "terms": [
-            "ukraine",
-            "우크라이나"
-          ]
-        },
-        {
-          "label": "officer · 임원",
-          "terms": [
-            "officer",
-            "executive",
-            "임원",
-            "책임자"
           ]
         },
         {
@@ -249,50 +209,23 @@
           ]
         },
         {
-          "label": "agreement · 합의",
+          "label": "killed · 사망",
           "terms": [
-            "agreement",
-            "deal",
-            "deals",
-            "합의",
-            "협정",
-            "거래",
-            "계약"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 131.2,
-      "end": 181.84,
-      "transcript": "Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News.",
-      "keywords": [
-        {
-          "label": "support · 지지",
-          "terms": [
-            "support",
-            "지지",
-            "지원"
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
           ]
         },
         {
-          "label": "financial · 재무",
+          "label": "tariffs · 관세",
           "terms": [
-            "financial",
-            "finance",
-            "재무",
-            "금융"
-          ]
-        },
-        {
-          "label": "school · 학교",
-          "terms": [
-            "school",
-            "schools",
-            "학교"
+            "tariffs",
+            "tariff",
+            "관세"
           ]
         }
       ],
@@ -300,9 +233,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Janine Herbst. first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted. That disappointed some environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime, the moratorium remains in place. For NPR News, I'm Samuel King in Albany. Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This after the federal agency in September abruptly stopped reporting where the immigrants are being held. The suit argued it made it far more difficult for lawyers and relatives to find the detainees and therefore interfered with their constitutional right to challenge final orders of deportation. Harry Potter is getting a reboot on HBO. M.P.E.R.'s Chloe Veltman reports fans of J.K. Rowling's beloved book series about a boy magician, which went on to become a hit movie franchise, will get to experience the first episodes of a new TV adaptation on Christmas Day tomorrow. The new series, officially titled Harry Potter and the Philosopher's Stone for its first season, has been conceived as a decade-long book-by-book retelling of J.K. Rowling's seven novels. It stars 12-year-old Scottish actor Dominic McLoughlin. According to the BBC, TV version introduces brand new material not found in the books and movies. Like a subplot in which Hogwarts headmaster Dumbledore, played by John Lithgow, investigates the Gringotts break-in. The BBC says head writer Francesca Gardner came up with this story arc, not J.K. Rowling. Chloe Veltman, NPR News. Wall Street ended higher on this holiday short trading day. The Dow was up 432 points, the NASDAQ up 158, the S&P 500 up 52, Wall Street's closed tomorrow for Christmas Day. You're listening to NPR News. This message comes from Squarespace. You ever heard the story of Harry? He was a legend around here until one afternoon he left and never came back. Turns out Harry went and made himself a website using Squarespace, used Squarespace domains to buy artisanseatcushion.com and he built a beautiful site with an online store to sell his artisan seat cushions. Now, Harry's sitting on a fortune. Now, if our Harry can do it, anyone can. Build your business at squarespace.com. Use offer code EVERYTHING for 10% off your website or domain.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herst. Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility. No question that there are too many people who are in the country without authorization, but I think certainly as we showed in the Obama administration, there is a way to do this without killing American citizens. Salaña says everything that happened in 2026 cries out for reform and a change in leadership. Martinez Beltran, NPR News, Austin, In Bethlehem on this Christmas day, the Latin Patriarch of Jerusalem celebrated mass at the Church of the Nativity. He had visited the Gaza Strip a few days earlier and talked about the dire humanitarian conditions there, saying they have no water, electricity or food. He also talked about Bethlehem's struggles in the years of war and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace of Jesus, canceled public Christmas celebrations for the last several years because of the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures are taxing energy and water supplies. NPR's Keri Kahn has more. In parts of Rio de Janeiro, the heat index, a combination of temperature and humidity, hit 105 degrees. Health officials say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate. Tens of thousands of residents have also had to deal with power outages, which cuts electricity to air conditioning and water pumps. Brazil's National Meteorological Institute issued a high-danger red alert for 16 states and the capital, Brasilia. The United Nations says this year's exceptional El Nino weather event will also likely lead to below-normal rainfall throughout much of South America, including the drought-stricken Amazon Basin. Kerry Khan, NPR News, Rio de Janeiro. Finnish President Alexander Stubbe says an object shot down Wednesday in Finland's airspace was likely a Russian cruise missile, but he says there's no reason to believe it was a deliberate attack. Stubbe identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine. jets shot it down over central Finland. NATO Secretary General Mark Ruta expressed solidarity with Finland and Ukraine offered to help bolster Finland's air defenses, officials haven't commented on the incident. I'm Janine Herbst, NPR News, in Washington. This message comes from NPR sponsor Charles Schwab. Is there a right time to sell a stock? Are you taking the right risks with your portfolio? Financial decisions can be tricky, and often your own cognitive and emotional biases can lead you astray. Financial Decoder, an original podcast from Charles Schwab can help. Join host Mark Reapie as he offers practical solutions to help overcome the biases that may affect your investing decisions. Download the latest episode and subscribe at Schwab.com financial decoder",
     "start": 0.0,
-    "end": 317.28,
+    "end": 317.26,
     "kind": "full_broadcast"
   }
 }
