@@ -1,5 +1,5 @@
 {
-  "title": "7pm ET, December 23 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 24 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-24T00:17:33.768497+00:00",
+  "generated_at": "2026-12-25T00:11:06.467184+00:00",
   "episode": {
-    "id": "78786637-158a-4f31-8513-789bd2064491",
-    "title": "7pm ET, December 23 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/60b5b8cd457deab3c4445a8bd7502b60dc172f7076e39d222076aa3278968f41.mp3",
-    "date": "2026-12-24T00:09:43+00:00",
+    "id": "5369174d-63cd-41ae-897a-86e16b11989e",
+    "title": "6pm ET, December 24 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/ffb4cc624ee13ba43a214dfaa30e596d8698c2109a38e0bdad8464d9b5d057c3.mp3",
+    "date": "2026-12-24T23:09:32+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c243b76d-975d-4e98-92c6-bda08b0852f0/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=c243b76d-975d-4e98-92c6-bda08b0852f0&feed=O9WlY7a5&t=podcast&e=nx-s1-20261223-1900-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "60b5b8cd457deab3c4445a8bd7502b60dc172f7076e39d222076aa3278968f41"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/86770c85-0b9b-49c9-91a4-5b4a78c5aa74/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=86770c85-0b9b-49c9-91a4-5b4a78c5aa74&feed=O9WlY7a5&t=podcast&e=nx-s1-20261224-1800-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "ffb4cc624ee13ba43a214dfaa30e596d8698c2109a38e0bdad8464d9b5d057c3"
   },
   "items": [
     {
-      "sentence": "bill today in Mar-a-Lago, Florida, ____ majorities in the House",
+      "sentence": "as well as the UK are also ____ call. Kremlin spokesman",
       "meaning_context": {
-        "start": 10.3,
-        "end": 51.36,
-        "text": "goal, life stage, amount to invest or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump signed the farm bill today in Mar-a-Lago, Florida, after bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended",
+        "start": 39.42,
+        "end": 80.32,
+        "text": "Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, Ukrainian President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. Kremlin spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 28.5,
-      "context_end": 32.3,
-      "answer": "after bipartisan",
-      "hint": "해당 음성 구간의 표현 · A… B… (2단어)",
+      "context_start": 57.48,
+      "context_end": 62.02,
+      "answer": "backing this",
+      "hint": "해당 음성 구간의 표현 · B… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 30.56,
-      "end": 31.16
+      "start": 59.46,
+      "end": 60.28
     },
     {
-      "sentence": "extended after its expiration in 2023. One ____ for the delay was",
+      "sentence": "News, CAVE. New York's Governor Kathy Hochul ____ a bill extending the",
       "meaning_context": {
-        "start": 34.44,
-        "end": 75.0,
-        "text": "Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, Democrats pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example,",
+        "start": 58.92,
+        "end": 99.86,
+        "text": "also backing this call. Kremlin spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 50.72,
-      "context_end": 55.94,
-      "answer": "recent reason",
-      "hint": "해당 음성 구간의 표현 · R… R… (2단어)",
+      "context_start": 75.04,
+      "context_end": 81.22,
+      "answer": "has signed",
+      "hint": "해당 음성 구간의 표현 · H… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 54.46,
-      "end": 55.06
+      "start": 79.02,
+      "end": 79.8
     },
     {
-      "sentence": "raising borrowing limits for farmers. And it ____ year-round sales of",
+      "sentence": "data centers. She agreed to lower the ____ of data centers impacted",
       "meaning_context": {
-        "start": 57.32,
-        "end": 98.3,
-        "text": "Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, Democrats pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump",
+        "start": 85.32,
+        "end": 125.58,
+        "text": "It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted. That disappointed some environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 75.3,
-      "context_end": 79.4,
-      "answer": "will allow",
-      "hint": "해당 음성 구간의 표현 · W… A… (2단어)",
+      "context_start": 102.66,
+      "context_end": 106.76,
+      "answer": "size threshold",
+      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 77.78,
-      "end": 78.22
+      "start": 104.76,
+      "end": 105.52
     },
     {
-      "sentence": "Congressman Joaquin Castro. Castro says the Trump ____ largely transitioned it into",
+      "sentence": "Students ____ from homeschooling programs can",
       "meaning_context": {
-        "start": 78.22,
-        "end": 119.18,
-        "text": "year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas'",
+        "start": 111.18,
+        "end": 152.1,
+        "text": "environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime, the moratorium remains in place. For NPR News, I'm Samuel King in Albany. Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 95.28,
-      "context_end": 100.96,
-      "answer": "administration has",
-      "hint": "해당 음성 구간의 표현 · A… H… (2단어)",
+      "context_start": 131.2,
+      "context_end": 133.74,
+      "answer": "who graduate",
+      "hint": "해당 음성 구간의 표현 · W… G… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 98.3,
-      "end": 99.08
+      "start": 131.42,
+      "end": 132.04
     },
     {
-      "sentence": "last week as Texas' incoming Democratic governor ____ to end child immigration",
+      "sentence": "students didn't have the same qualifications as ____ school grads, sometimes requiring",
       "meaning_context": {
-        "start": 100.64,
-        "end": 141.74,
-        "text": "into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. Castro says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't",
+        "start": 136.26,
+        "end": 177.24,
+        "text": "college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to college. The legislation had bipartisan support and makes it easier for homeschoolers to",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 117.52,
-      "context_end": 122.68,
-      "answer": "has pledged",
-      "hint": "해당 음성 구간의 표현 · H… P… (2단어)",
+      "context_start": 153.94,
+      "context_end": 158.98,
+      "answer": "other high",
+      "hint": "해당 음성 구간의 표현 · O… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 120.88,
-      "end": 121.62
+      "start": 156.6,
+      "end": 157.1
     },
     {
-      "sentence": "Dallas, Minneapolis, St. Paul, Atlanta, Chicago and ____",
+      "sentence": "easier for homeschoolers to get accepted to ____ getting a higher education.",
       "meaning_context": {
-        "start": 136.0,
-        "end": 176.5,
-        "text": "Children shouldn't be I'm Diego Mendel in San Antonio. A major winter storm is making travel messy for millions of people. NPR's Joel Rose reports thousands of flights have been delayed today. Major airports in Dallas, Minneapolis, St. Paul, Atlanta, Chicago and elsewhere have seen big delays due to snow and rain. Debbie Klein was waiting to pick up her father at Ronald Reagan Washington National Airport. So far, it's been delayed a half hour, but he's only coming from Myrtle Beach, so not bad. Mark Wilton was trying to get home to Charlotte, and his flight from Washington was delayed more than five hours. I'm not over happy,",
+        "start": 158.1,
+        "end": 198.76,
+        "text": "sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to college. The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 152.82,
-      "context_end": 156.7,
-      "answer": "elsewhere have",
-      "hint": "해당 음성 구간의 표현 · E… H… (2단어)",
+      "context_start": 175.94,
+      "context_end": 179.94,
+      "answer": "and afford",
+      "hint": "해당 음성 구간의 표현 · A… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 156.06,
-      "end": 156.7
+      "start": 178.08,
+      "end": 178.64
     },
     {
-      "sentence": "France is moving next year's presidential election ____ by a week. Candidates",
+      "sentence": "thousands of detainees who are subject to ____ orders.",
       "meaning_context": {
-        "start": 186.5,
-        "end": 227.32,
-        "text": "decades. Joel Rose, NPR News, Arlington, Virginia. Stocks rose today in Vidya and other big chip company stocks held firmer a day after their steep drops led Wall Street lower. Easing oil prices helps stocks of airlines fly higher. This is NPR. France is moving next year's presidential election dates forward by a week. Candidates complained because dates for a potential runoff election would coincide with the May Day weekend when annual labor demonstrations are expected. The first round will now be on April 11. The runoff will occur on April 25 if no candidate wins more than 50 percent. Ukraine's government is sending hundreds of cultural treasures to museums in",
+        "start": 175.94,
+        "end": 217.22,
+        "text": "easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This after the federal agency in September abruptly stopped reporting where the immigrants are being held. The suit argued it made it far more difficult for lawyers and relatives to find the detainees and therefore interfered with their constitutional right to challenge final orders of deportation. Harry Potter",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 204.46,
-      "context_end": 208.68,
-      "answer": "dates forward",
-      "hint": "해당 음성 구간의 표현 · D… F… (2단어)",
+      "context_start": 193.5,
+      "context_end": 197.92,
+      "answer": "final deportation",
+      "hint": "해당 음성 구간의 표현 · F… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 206.56,
-      "end": 207.28
+      "start": 196.24,
+      "end": 197.2
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 27.22,
-    "end": 86.04,
-    "transcript": "President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News.",
+    "start": 11.68,
+    "end": 110.12,
+    "transcript": "first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,10 +157,46 @@
         ]
       },
       {
+        "label": "russia · 러시아",
+        "terms": [
+          "russia",
+          "russian",
+          "러시아"
+        ]
+      },
+      {
+        "label": "ukraine · 우크라이나",
+        "terms": [
+          "ukraine",
+          "우크라이나"
+        ]
+      },
+      {
+        "label": "officer · 임원",
+        "terms": [
+          "officer",
+          "executive",
+          "임원",
+          "책임자"
+        ]
+      },
+      {
         "label": "president · 대통령",
         "terms": [
           "president",
           "대통령"
+        ]
+      },
+      {
+        "label": "agreement · 합의",
+        "terms": [
+          "agreement",
+          "deal",
+          "deals",
+          "합의",
+          "협정",
+          "거래",
+          "계약"
         ]
       }
     ],
@@ -170,9 +206,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 27.22,
-      "end": 86.04,
-      "transcript": "President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News.",
+      "start": 11.68,
+      "end": 110.12,
+      "transcript": "first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -182,10 +218,46 @@
           ]
         },
         {
+          "label": "russia · 러시아",
+          "terms": [
+            "russia",
+            "russian",
+            "러시아"
+          ]
+        },
+        {
+          "label": "ukraine · 우크라이나",
+          "terms": [
+            "ukraine",
+            "우크라이나"
+          ]
+        },
+        {
+          "label": "officer · 임원",
+          "terms": [
+            "officer",
+            "executive",
+            "임원",
+            "책임자"
+          ]
+        },
+        {
           "label": "president · 대통령",
           "terms": [
             "president",
             "대통령"
+          ]
+        },
+        {
+          "label": "agreement · 합의",
+          "terms": [
+            "agreement",
+            "deal",
+            "deals",
+            "합의",
+            "협정",
+            "거래",
+            "계약"
           ]
         }
       ],
@@ -194,15 +266,33 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 86.04,
-      "end": 143.98,
-      "transcript": "— The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't I'm Mendel in San Antonio.",
+      "start": 131.2,
+      "end": 181.84,
+      "transcript": "Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "support · 지지",
           "terms": [
-            "trump",
-            "트럼프"
+            "support",
+            "지지",
+            "지원"
+          ]
+        },
+        {
+          "label": "financial · 재무",
+          "terms": [
+            "financial",
+            "finance",
+            "재무",
+            "금융"
+          ]
+        },
+        {
+          "label": "school · 학교",
+          "terms": [
+            "school",
+            "schools",
+            "학교"
           ]
         }
       ],
@@ -210,9 +300,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This message comes from Schwab. Schwab, you can get everything from self-directed investing to full-service wealth management all in one place. No matter your investing goal, life stage, amount to invest or know-how, you can invest your way with Schwab. This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump signed the farm bill today in Mar-a-Lago, Florida, bipartisan majorities in the House and Senate passed it, but as NPR's Danielle Kurtzleben reports, that happened only after an impasse over the program that helps feed poor Americans. Typically, Congress passes new farm bills every five years. But the last farm bill legislation was signed in 2018 during the first Trump administration. That bill had been periodically extended after its expiration in 2023. One recent reason for the delay was a change to the Supplemental Nutrition Assistance Program, or SNAP. Last year, the Republican Congress passed a law requiring states to help pay for that program, which has historically been federally funded. However, pushed for that change to be delayed by two years. The Farm Bill also updates agricultural programs, for example, by raising borrowing limits for farmers. And it will allow year-round sales of E15, a gasoline blend that contains up to 15 percent ethanol. Danielle Kurtzleben, NPR News. — The number of children detained at a South Texas immigration detention center called Dilley has fallen from hundreds at the beginning of the year to 34, according to Democratic Congressman Joaquin Castro. Castro says the Trump administration has largely transitioned it into a facility for women detained without children — more than 800 of them. Texas Public Radio's Diego Medel reports. — Congressman Joaquin Castro said it's unclear whether fewer children are being detained or families are being sent elsewhere. ICE recently opened another Family Detention Center in Alexandria, Louisiana last week as Texas' incoming Democratic governor has pledged to end child immigration detention in the state. says he plans to conduct an oversight visit to the new facility. We're gonna keep fighting to make sure that dilly is not replicated in Louisiana or any other state in our nation because Children shouldn't I'm Mendel in San Antonio. A major winter storm is making travel messy for millions of people. NPR's Joel Rose reports thousands of flights have been delayed today. Major airports in Dallas, Minneapolis, St. Paul, Atlanta, and elsewhere have seen big delays due to snow and rain. Debbie Klein was waiting to pick up her father at Ronald Reagan Washington National Airport. So far, it's been delayed a half hour, but he's only coming from Myrtle Beach, so not bad. Mark Wilton was trying to get home to Charlotte, and his flight from Washington was delayed more than five hours. I'm not over happy, but what are you going to do? I might have to drive it, but we'll see. The storm is arriving at the peak of what the FAA is calling the busiest Christmas week for air travel in decades. Rose, NPR News, Arlington, Stocks rose today in Vidya and other big chip company stocks held firmer a day after their steep drops led Wall Street lower. Easing oil prices helps stocks of airlines fly higher. is NPR. France is moving next year's presidential election dates forward by a week. Candidates complained because dates for a potential runoff election would coincide with the May Day weekend when annual labor demonstrations are expected. The first round will now be on April 11. The runoff will occur on April 25 if no candidate wins more than 50 percent. Ukraine's government is sending hundreds of cultural treasures to museums in other countries to protect them during the war with Russia, and PR's Chloe Veltman reports pieces are in the care of the Louvre in Paris, the National Gallery of Iceland and other museums. In a statement published on its website this week, Ukraine's Ministry of Culture says as of December 1, nearly 800 cultural objects have been shipped abroad for temporary safekeeping. The evacuated art includes valuable works from the National Art Museum of Ukraine and the Hanenko Museum. Artworks have been under heightened risk in Ukraine since Russia launched its invasion against its neighbor in 2022. The country's Ministry of Culture reports that by the end of last month, Russian attacks had damaged around 5,000 heritage sites and cultural institutions across the country. The Ukrainian parliament this week also announced a commission to investigate Russian crimes against culture and media. Chloe Weltman, News. A federal decision on whether to approve the first psychedelic drug for depression won't happen until next year, drugmaker Compass Pathway says that U.S. health officials have set a target date of early July for its experimental drug which is made from the active ingredient in magic mushrooms. Previously, the FDA appeared ready to act as soon as this month. I'm Rylan Barton. In Washington, this is NPR News. This message comes from Betterment. Dan Egan, VP of Finance and Investing, explains why Betterment was designed to take the time-consuming work out of smart investing. I was doing all of these things that were pretty straightforward to implement. I just needed to spend my time doing them. Betterment automates the same practices so that I know I'm doing portfolio management and goal-based planning without me having to spend hours of my life doing it. Learn more at Betterment.com. Investing involves risk. not guaranteed.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in I'm Janine Herbst. first day of a short Christmas truce between Russia and Ukraine largely appears to be holding despite both sides reporting violations on the frontlines of battle. NPR's Joanna Kekisis reports Ukraine and its allies are pushing to extend the ceasefire. President Trump brokered the three short cease-fires, which each last 48 hours. and Ukraine have agreed to pause fighting for Christmas, New Year's, and the Eastern Orthodox Christmas, celebrated January 6th and 7th. Writing on social media, President Volodymyr Zelensky says he is pushing for the truce period to last two continuous weeks from December 24th to January 7th. Several European Union countries as well as the UK are also backing this call. spokesman Dmitry Peskov told reporters that Moscow has not made any decisions on extending the ceasefire. Moscow and Kiev both say they recorded violations on the front line overnight. Joanna Kekesys, NPR News, CAVE. New York's Governor Kathy Hochul has signed a bill extending the state's data center moratorium through 2027. It follows a First in the Nation executive order by HOCL earlier this year. From New York Public News Network, Samuel King has more. Lawmakers reached a deal on data centers just before a midnight deadline for HOCL to sign or veto the bill. It's a little tougher than HOCL's existing executive order pausing data centers. She agreed to lower the size threshold of data centers impacted by the moratorium, but not as much as state legislators wanted. That disappointed some environmental groups. The law would also end sales tax breaks for new, large data centers and require more community investments from developers once the moratorium is lifted. The New York legislature will consider the changes during its session early next year. In the meantime, the moratorium remains in place. For NPR News, I'm Samuel King in Albany. Students who graduate from homeschooling programs can now qualify for federal financial aid for college, according to new legislation. As NPR's Janaki Meffa reports, this helps homeschooling students pursue college degrees. Technically, homeschooling graduates already did qualify for federal student aid, but the old law was a little fuzzy. Some colleges interpreted that law to mean that these students didn't have the same qualifications as other high school grads, sometimes requiring them to take extra exams. Now, the Homeschool Graduation Recognition Act makes clear that as long as students finish their K-12 education. In accordance with their state's requirements, they should qualify for federal financial aid when they go to The legislation had bipartisan support and makes it easier for homeschoolers to get accepted to and afford getting a higher education. Jenaki Mehta, NPR News. You're listening to NPR News from Washington. A federal judge says U.S. Immigration and Customs Enforcement has to reveal where it's holding thousands of detainees who are subject to final deportation orders. This after the federal agency in September abruptly stopped reporting where the immigrants are being held. The suit argued it made it far more difficult for lawyers and relatives to find the detainees and therefore interfered with their constitutional right to challenge final orders of deportation. Harry Potter is getting a reboot on HBO. M.P.E.R.'s Chloe Veltman reports fans of J.K. Rowling's beloved book series about a boy magician, which went on to become a hit movie franchise, will get to experience the first episodes of a new TV adaptation on Christmas Day tomorrow. The new series, officially titled Harry Potter and the Philosopher's Stone for its first season, has been conceived as a decade-long book-by-book retelling of J.K. Rowling's seven novels. It stars 12-year-old Scottish actor Dominic McLoughlin. According to the BBC, TV version introduces brand new material not found in the books and movies. Like a subplot in which Hogwarts headmaster Dumbledore, played by John Lithgow, investigates the Gringotts break-in. The BBC says head writer Francesca Gardner came up with this story arc, not J.K. Rowling. Chloe Veltman, NPR News. Wall Street ended higher on this holiday short trading day. The Dow was up 432 points, the NASDAQ up 158, the S&P 500 up 52, Wall Street's closed tomorrow for Christmas Day. You're listening to NPR News. This message comes from Squarespace. You ever heard the story of Harry? He was a legend around here until one afternoon he left and never came back. Turns out Harry went and made himself a website using Squarespace, used Squarespace domains to buy artisanseatcushion.com and he built a beautiful site with an online store to sell his artisan seat cushions. Now, Harry's sitting on a fortune. Now, if our Harry can do it, anyone can. Build your business at squarespace.com. Use offer code EVERYTHING for 10% off your website or domain.",
     "start": 0.0,
-    "end": 332.84,
+    "end": 317.28,
     "kind": "full_broadcast"
   }
 }
