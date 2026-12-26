@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 25 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 26 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,157 +10,168 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-25T23:58:17.078241+00:00",
+  "generated_at": "2026-12-26T23:40:06.240562+00:00",
   "episode": {
-    "id": "cf5e897b-5b8d-4c21-9c01-7bd8c162ed5c",
-    "title": "6pm ET, December 25 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/d2cce736655351cda8c7bd7d99c5a22210dfdb06289ca6ce89ca4aa9320dd397.mp3",
-    "date": "2026-12-25T23:09:28+00:00",
+    "id": "c0a58a6a-0a77-48ce-86aa-d722a0f9b6ef",
+    "title": "6pm ET, December 26 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9c2a87d94bc8d7f7e103d87e175ff3280680f3db7bef3b23048ad94879d73fdf.mp3",
+    "date": "2026-12-26T23:09:35+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bd986b4e-a5ef-4330-b92e-0c7d7c54ff0e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=bd986b4e-a5ef-4330-b92e-0c7d7c54ff0e&feed=O9WlY7a5&t=podcast&e=nx-s1-20261225-1800-long&p=500005&d=280&size=4586728",
-    "audio_sha256": "d2cce736655351cda8c7bd7d99c5a22210dfdb06289ca6ce89ca4aa9320dd397"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/59a834be-eb12-4c7a-86c9-072864cb549a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=59a834be-eb12-4c7a-86c9-072864cb549a&feed=O9WlY7a5&t=podcast&e=nx-s1-20261226-1800-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "9c2a87d94bc8d7f7e103d87e175ff3280680f3db7bef3b23048ad94879d73fdf"
   },
   "items": [
     {
-      "sentence": "The 119th Congress ____ the signature legislative achievement",
+      "sentence": "campaigned on during the midterm elections. They ____ to reverse the Republican",
       "meaning_context": {
-        "start": 11.96,
-        "end": 52.56,
-        "text": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th Congress muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump",
+        "start": 13.24,
+        "end": 53.82,
+        "text": "of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 29.98,
-      "context_end": 34.0,
-      "answer": "muscled through",
-      "hint": "해당 음성 구간의 표현 · M… T… (2단어)",
+      "context_start": 30.62,
+      "context_end": 34.8,
+      "answer": "are looking",
+      "hint": "해당 음성 구간의 표현 · A… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 31.8,
-      "end": 32.48
+      "start": 33.28,
+      "end": 33.58
     },
     {
-      "sentence": "a presidential veto on a bill to ____ from the Epstein files.",
+      "sentence": "on some issues early on, like the ____ deadline in March to",
       "meaning_context": {
-        "start": 43.56,
-        "end": 84.64,
-        "text": "respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, Washington. 2026 saw an increase in ICE-related shootings. Federal immigration officers carrying out enforcement operations, shot more than a dozen people,",
+        "start": 35.1,
+        "end": 76.36,
+        "text": "Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Barbara Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 61.66,
-      "context_end": 65.48,
-      "answer": "release more",
-      "hint": "해당 음성 구간의 표현 · R… M… (2단어)",
+      "context_start": 53.34,
+      "context_end": 57.36,
+      "answer": "next funding",
+      "hint": "해당 음성 구간의 표현 · N… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 63.7,
-      "end": 64.24
+      "start": 55.5,
+      "end": 56.14
     },
     {
-      "sentence": "during the Obama administration which saw a ____ of deportations. She says",
+      "sentence": "in neighboring Kuwait. The militia says it ____ base because it was",
       "meaning_context": {
-        "start": 85.92,
-        "end": 127.14,
-        "text": "them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility. No question that there are too many people who are in the country without authorization, but I think certainly as we showed in the Obama administration, there is a way to do this without killing American citizens. Salaña says everything that happened in 2026",
+        "start": 55.18,
+        "end": 95.74,
+        "text": "like the next funding deadline in March to avoid another government shutdown. Barbara Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 103.84,
-      "context_end": 108.2,
-      "answer": "record number",
-      "hint": "해당 음성 구간의 표현 · R… N… (2단어)",
+      "context_start": 72.5,
+      "context_end": 76.62,
+      "answer": "targeted that",
+      "hint": "해당 음성 구간의 표현 · T… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 105.94,
-      "end": 106.6
+      "start": 75.16,
+      "end": 75.82
     },
     {
-      "sentence": "have no water, electricity or food. He ____",
+      "sentence": "U.S. has not commented on that ____ it was condemned widely",
       "meaning_context": {
-        "start": 130.52,
-        "end": 171.06,
-        "text": "Martinez Beltran, NPR News, Austin, Texas. In Bethlehem on this Christmas day, the Latin Patriarch of Jerusalem celebrated mass at the Church of the Nativity. He had visited the Gaza Strip a few days earlier and talked about the dire humanitarian conditions there, saying they have no water, electricity or food. He also talked about Bethlehem's struggles in the years of war and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace",
+        "start": 92.26,
+        "end": 133.56,
+        "text": "militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S. has not commented on that attack, but it was condemned widely in Iraq, including by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 147.36,
-      "context_end": 150.96,
-      "answer": "also talked",
-      "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
+      "context_start": 110.66,
+      "context_end": 114.64,
+      "answer": "attack but",
+      "hint": "공격 관련 표현 · A… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 150.56,
-      "end": 150.96
+      "start": 112.46,
+      "end": 113.34
     },
     {
-      "sentence": "the birthplace of Jesus, canceled public Christmas ____ the last several years",
+      "sentence": "four dozen cities and counties, will raise ____ wages in the new",
       "meaning_context": {
-        "start": 153.66,
-        "end": 194.9,
-        "text": "and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace of Jesus, canceled public Christmas celebrations for the last several years because of the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures",
+        "start": 115.74,
+        "end": 156.5,
+        "text": "by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, Arizona, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 170.62,
-      "context_end": 175.6,
-      "answer": "celebrations for",
-      "hint": "해당 음성 구간의 표현 · C… F… (2단어)",
+      "context_start": 133.56,
+      "context_end": 137.38,
+      "answer": "their minimum",
+      "hint": "해당 음성 구간의 표현 · T… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 173.76,
-      "end": 174.6
+      "start": 135.96,
+      "end": 136.46
     },
     {
-      "sentence": "as triple-digit temperatures are taxing energy ____ supplies.",
+      "sentence": "Economic Policy Institute estimates that January 1st ____ lift the pay of",
       "meaning_context": {
-        "start": 176.24,
-        "end": 216.54,
-        "text": "the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures are taxing energy and water supplies. NPR's Keri Kahn has more. In parts of Rio de Janeiro, the heat index, a combination of temperature and humidity, hit 105 degrees. Health officials say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate.",
+        "start": 143.96,
+        "end": 185.22,
+        "text": "states raising their minimum wage on January 1st include Colorado, Nebraska, Arizona, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. Meanwhile, Democratic leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 193.36,
-      "context_end": 197.5,
-      "answer": "and water",
-      "hint": "해당 음성 구간의 표현 · A… W… (2단어)",
+      "context_start": 161.04,
+      "context_end": 165.78,
+      "answer": "raises will",
+      "hint": "해당 음성 구간의 표현 · R… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 196.3,
-      "end": 196.92
+      "start": 164.0,
+      "end": 164.92
     },
     {
-      "sentence": "National Meteorological Institute issued a high-danger ____ for 16 states",
+      "sentence": "The film The Odyssey ____ making year-end top",
       "meaning_context": {
-        "start": 208.42,
-        "end": 249.74,
-        "text": "say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate. Tens of thousands of residents have also had to deal with power outages, which cuts electricity to air conditioning and water pumps. Brazil's National Meteorological Institute issued a high-danger red alert for 16 states and the capital, Brasilia. The United Nations says this year's exceptional El Nino weather event will also likely lead to below-normal rainfall throughout much of northern South America, including the drought-stricken Amazon Basin. Kerry Khan, NPR News, Rio de Janeiro. Finnish President",
+        "start": 169.2,
+        "end": 210.02,
+        "text": "Democratic leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News from Washington. The film The Odyssey has been making year-end top 10 lists. Now a new exhibition at the Metropolitan Museum of Art in New York has been digging further into that ancient Greek world depicted in the movie, as NPR's Jennifer Finesco reports. The exhibition Across Wine Dark Seas looks at life in the pre-classical era when",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 225.24,
-      "context_end": 230.88,
-      "answer": "red alert",
-      "hint": "해당 음성 구간의 표현 · R… A… (2단어)",
+      "context_start": 187.46,
+      "context_end": 191.28,
+      "answer": "has been",
+      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 228.66,
-      "end": 229.28
+      "start": 189.16,
+      "end": 189.88
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.96,
-    "end": 110.56,
-    "transcript": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility.",
+    "start": 11.68,
+    "end": 110.96,
+    "transcript": "As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S.",
     "keywords": [
       {
-        "label": "trump · 트럼프",
+        "label": "support · 지지",
         "terms": [
-          "trump",
-          "트럼프"
+          "support",
+          "지지",
+          "지원"
         ]
       },
       {
-        "label": "president · 대통령",
+        "label": "government · 정부",
         "terms": [
-          "president",
-          "대통령"
+          "government",
+          "정부"
+        ]
+      },
+      {
+        "label": "military · 군사",
+        "terms": [
+          "military",
+          "troops",
+          "군사",
+          "군대",
+          "군인"
         ]
       },
       {
@@ -173,6 +184,15 @@
           "사망",
           "숨졌",
           "사살"
+        ]
+      },
+      {
+        "label": "attack · 공격",
+        "terms": [
+          "attack",
+          "attacks",
+          "공격",
+          "공습"
         ]
       },
       {
@@ -190,22 +210,33 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.96,
-      "end": 110.56,
-      "transcript": "Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility.",
+      "start": 11.68,
+      "end": 110.96,
+      "transcript": "As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S.",
       "keywords": [
         {
-          "label": "trump · 트럼프",
+          "label": "support · 지지",
           "terms": [
-            "trump",
-            "트럼프"
+            "support",
+            "지지",
+            "지원"
           ]
         },
         {
-          "label": "president · 대통령",
+          "label": "government · 정부",
           "terms": [
-            "president",
-            "대통령"
+            "government",
+            "정부"
+          ]
+        },
+        {
+          "label": "military · 군사",
+          "terms": [
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         },
         {
@@ -221,6 +252,15 @@
           ]
         },
         {
+          "label": "attack · 공격",
+          "terms": [
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
+          ]
+        },
+        {
           "label": "tariffs · 관세",
           "terms": [
             "tariffs",
@@ -230,12 +270,41 @@
         }
       ],
       "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 128.63,
+      "end": 182.96,
+      "transcript": "As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News.",
+      "keywords": [
+        {
+          "label": "president · 대통령",
+          "terms": [
+            "president",
+            "대통령"
+          ]
+        },
+        {
+          "label": "agreement · 합의",
+          "terms": [
+            "agreement",
+            "deal",
+            "deals",
+            "합의",
+            "협정",
+            "거래",
+            "계약"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herst. Congress is preparing for a change in power in January with newly empowered Democrats planning to pass a flurry of legislation and pushback on President Trump. NPR's Sam Greenglass reports this is an area where the outgoing Republican-controlled Congress struggled. The 119th muscled through the signature legislative achievement of President Trump's second term, a sweeping tax and spending measure, and did send bipartisan bills on permitting and housing to the president's desk. But in most respects, this Congress took a backseat to the White House despite being a co-equal branch, failing or in some cases declining to push back as Trump trampled lawmakers' authority over war powers, appropriations, and tariffs. Though in one of their final acts this session, lawmakers overwhelmingly overrode a presidential veto on a bill to release more from the Epstein files. How much Republicans join ascendant Democrats in asserting their power in the new Congress is not yet clear. Sam Greenglass, NPR News, 2026 saw an increase in ICE-related shootings. immigration officers carrying out enforcement operations, shot more than a dozen people, at least four of them fatally. Empiers Saria Martinez Beltran has more. Compared to 2025, 2026 was more violent and deadly. This year at least four people have been killed by federal immigration agents in Minnesota, Maine and Texas. That's compared to two last year. Sarah Salania led ICE during the Obama administration which saw a record number of deportations. She says ICE under Trump has lost credibility. No question that there are too many people who are in the country without authorization, but I think certainly as we showed in the Obama administration, there is a way to do this without killing American citizens. Salaña says everything that happened in 2026 cries out for reform and a change in leadership. Martinez Beltran, NPR News, Austin, In Bethlehem on this Christmas day, the Latin Patriarch of Jerusalem celebrated mass at the Church of the Nativity. He had visited the Gaza Strip a few days earlier and talked about the dire humanitarian conditions there, saying they have no water, electricity or food. He also talked about Bethlehem's struggles in the years of war and conflict. We don't know when the wars will end, what the future holds for our young people. When Bethlehem will come fully back to life, life, or when our communities will be able to look to tomorrow without fear. The West Bank City, revered by Christians as the birthplace of Jesus, canceled public Christmas celebrations for the last several years because of the war in Gaza. Wall Street was closed today in honor of the Christmas holiday. You're listening to NPR News from Washington. In Brazil, extreme heat in multiple states has prompted health officials to issue health warnings as triple-digit temperatures are taxing energy and water supplies. NPR's Keri Kahn has more. In parts of Rio de Janeiro, the heat index, a combination of temperature and humidity, hit 105 degrees. Health officials say they are issuing their highest alerts ever, urging residents to refrain from outdoor activities, find cool shelter, and hydrate. Tens of thousands of residents have also had to deal with power outages, which cuts electricity to air conditioning and water pumps. Brazil's National Meteorological Institute issued a high-danger red alert for 16 states and the capital, Brasilia. The United Nations says this year's exceptional El Nino weather event will also likely lead to below-normal rainfall throughout much of South America, including the drought-stricken Amazon Basin. Kerry Khan, NPR News, Rio de Janeiro. Finnish President Alexander Stubbe says an object shot down Wednesday in Finland's airspace was likely a Russian cruise missile, but he says there's no reason to believe it was a deliberate attack. Stubbe identified the missile as a Kh-101, a weapon used in Russian attacks on Ukraine. jets shot it down over central Finland. NATO Secretary General Mark Ruta expressed solidarity with Finland and Ukraine offered to help bolster Finland's air defenses, officials haven't commented on the incident. I'm Janine Herbst, NPR News, in Washington. This message comes from NPR sponsor Charles Schwab. Is there a right time to sell a stock? Are you taking the right risks with your portfolio? Financial decisions can be tricky, and often your own cognitive and emotional biases can lead you astray. Financial Decoder, an original podcast from Charles Schwab can help. Join host Mark Reapie as he offers practical solutions to help overcome the biases that may affect your investing decisions. Download the latest episode and subscribe at Schwab.com financial decoder",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S. has not commented on that attack, but it was condemned widely in Iraq, including by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News from Washington. The film The Odyssey has been making year-end top 10 lists. Now a new exhibition at the Metropolitan Museum of Art in New York has been digging further into that ancient Greek world depicted in the movie, as NPR's Jennifer Finesco reports. The exhibition Across Wine Dark Seas looks at life in the pre-classical era when The Odyssey was first recorded. Sea travel brought ancient Greek artists in contact with people across the region, including from the Balkans, North Africa, and West Asia. Lead Curator of the exhibition, Sean Hemingway, says this cultural exchange sparked innovation and creativity. So the Greeks were being exposed to the artwork of all these different cultures, their different cultural practices, and they were borrowing selectively from these cultures and working some of their ideas into their own work, just like artists do today. The exhibition features pottery, bronzes, jewelry, and other items that were borrowed from 11 countries. Vanasco, NPR News, New York. The FAA wants to limit the number of flights at San Diego International Airport, calling it one of the most delay-prone airports in the country. Carriers have signaled an intent to increase operations, according to the FAA, which would exceed the airport's capacity this coming summer. Southwest Airlines is the largest carrier in San Diego, followed by Alaska Airlines. The FAA has taken similar steps to address congestion at other major airports, imposing a roughly 10 percent cut on flights at Chicago's O'Hare International during the peak season. I'm Janine Herbst, NPR News, in Washington. This message comes from Squarespace. With Squarespace, you can do more than just build a website. You can build a business. Squarespace helps restaurants and hotels showcase signature offerings and experiences. And with Squarespace, consultants and photographers can create invoices to collect well-earned payments. You can even send email newsletters to keep in touch with your loyal customers. Done! So grow your business at squarespace.com. Get started with offer code MAKEITREAL for 10% off your website or domain.",
     "start": 0.0,
-    "end": 317.26,
+    "end": 315.34,
     "kind": "full_broadcast"
   }
 }
