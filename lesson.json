@@ -1,5 +1,5 @@
 {
-  "title": "6pm ET, December 26 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "6pm ET, December 27 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,145 +10,160 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-26T23:40:06.240562+00:00",
+  "generated_at": "2026-12-27T23:49:58.322928+00:00",
   "episode": {
-    "id": "c0a58a6a-0a77-48ce-86aa-d722a0f9b6ef",
-    "title": "6pm ET, December 26 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9c2a87d94bc8d7f7e103d87e175ff3280680f3db7bef3b23048ad94879d73fdf.mp3",
-    "date": "2026-12-26T23:09:35+00:00",
+    "id": "5a0d3886-9ccf-48a3-8567-e831239804b3",
+    "title": "6pm ET, December 27 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/dbbdf6ad54391dea408d99ae494143c815e536a23960acfdcee77fb40b4defac.mp3",
+    "date": "2026-12-27T23:09:32+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/59a834be-eb12-4c7a-86c9-072864cb549a/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=59a834be-eb12-4c7a-86c9-072864cb549a&feed=O9WlY7a5&t=podcast&e=nx-s1-20261226-1800-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "9c2a87d94bc8d7f7e103d87e175ff3280680f3db7bef3b23048ad94879d73fdf"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/bc3f59ca-9e8e-438a-95d9-e5dab899f87e/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=bc3f59ca-9e8e-438a-95d9-e5dab899f87e&feed=O9WlY7a5&t=podcast&e=nx-s1-20261227-1800-long&p=500005&d=280&size=4586728",
+    "audio_sha256": "dbbdf6ad54391dea408d99ae494143c815e536a23960acfdcee77fb40b4defac"
   },
   "items": [
     {
-      "sentence": "campaigned on during the midterm elections. They ____ to reverse the Republican",
+      "sentence": "support in Congress from both parties. Trump ____ he had reservations, but",
       "meaning_context": {
-        "start": 13.24,
-        "end": 53.82,
-        "text": "of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some",
+        "start": 12.7,
+        "end": 54.2,
+        "text": "says he now won't sign a bill passed by Congress that would limit access of AI chips to China. The bill will become law anyway, but Trump shifting his stance is significant. And Piers Deepa Shiverom has more. Just days ago, Trump said he would sign the bill, which had huge support in Congress from both parties. Trump told reporters he had reservations, but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 30.62,
-      "context_end": 34.8,
-      "answer": "are looking",
-      "hint": "해당 음성 구간의 표현 · A… L… (2단어)",
+      "context_start": 30.34,
+      "context_end": 35.3,
+      "answer": "told reporters",
+      "hint": "해당 음성 구간의 표현 · T… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 33.28,
-      "end": 33.58
+      "start": 32.94,
+      "end": 33.7
     },
     {
-      "sentence": "on some issues early on, like the ____ deadline in March to",
+      "sentence": "opinion shows the administration's inconsistency on AI ____ policy, as Trump administration",
       "meaning_context": {
-        "start": 35.1,
-        "end": 76.36,
-        "text": "Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Barbara Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because",
+        "start": 35.18,
+        "end": 75.92,
+        "text": "but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency on AI and tech policy, as Trump administration officials have differing opinions on the matter. Deepa Shivaram, NPR News. Democrats will take control of both chambers of Congress a week from today, reshaping the balance of power in Washington for the final two years of President Trump's term. NPR's Sage Miller reports on the political landscape",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 53.34,
-      "context_end": 57.36,
-      "answer": "next funding",
-      "hint": "해당 음성 구간의 표현 · N… F… (2단어)",
+      "context_start": 51.82,
+      "context_end": 57.38,
+      "answer": "and tech",
+      "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 55.5,
-      "end": 56.14
+      "start": 55.04,
+      "end": 55.68
     },
     {
-      "sentence": "in neighboring Kuwait. The militia says it ____ base because it was",
+      "sentence": "cap on the amount of voters that ____ That wasn't the case",
       "meaning_context": {
-        "start": 55.18,
-        "end": 95.74,
-        "text": "like the next funding deadline in March to avoid another government shutdown. Barbara Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S.",
+        "start": 78.76,
+        "end": 119.72,
+        "text": "the biggest electoral win for Democrats since the 1970s when the Watergate scandal broke. The majority of the country shifted 14 points to the left, according to an NPR data analysis. Jim Curry is a political science professor at the University of Notre Dame. He says past elections would lead campaigns to believe there's a cap on the amount of voters that are persuadable. That wasn't the case for this midterm election. — That cap got blown off. More voters were persuadable. More people were willing to either stay home or switch who they were voting for or show up. — Curry says the challenge now for Democrats is to figure out how to keep those persuadable voters on their side. Sage Miller, NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 72.5,
-      "context_end": 76.62,
-      "answer": "targeted that",
-      "hint": "해당 음성 구간의 표현 · T… T… (2단어)",
+      "context_start": 97.46,
+      "context_end": 100.96,
+      "answer": "are persuadable",
+      "hint": "해당 음성 구간의 표현 · A… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 75.16,
-      "end": 75.82
+      "start": 98.94,
+      "end": 99.62
     },
     {
-      "sentence": "U.S. has not commented on that ____ it was condemned widely",
+      "sentence": "— Israeli strikes in Lebanon and Gaza ____ senior members of Hezbollah",
       "meaning_context": {
-        "start": 92.26,
-        "end": 133.56,
-        "text": "militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S. has not commented on that attack, but it was condemned widely in Iraq, including by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with",
+        "start": 102.38,
+        "end": 143.36,
+        "text": "— That cap got blown off. More voters were persuadable. More people were willing to either stay home or switch who they were voting for or show up. — Curry says the challenge now for Democrats is to figure out how to keep those persuadable voters on their side. Sage Miller, NPR News. — Israeli strikes in Lebanon and Gaza have killed senior members of Hezbollah and Hamas. Lebanese officials are accusing Israel of violating a U.S.-brokered ceasefire that took effect in June. In viewers, Daniel Estrin has more from Tel Aviv. The Israeli military on Saturday killed the top military chief of Hezbollah near the Lebanese capital and a senior Hamas militant in Gaza.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 110.66,
-      "context_end": 114.64,
-      "answer": "attack but",
-      "hint": "공격 관련 표현 · A… B… (2단어)",
+      "context_start": 120.36,
+      "context_end": 124.62,
+      "answer": "have killed",
+      "hint": "해당 음성 구간의 표현 · H… K… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 112.46,
-      "end": 113.34
+      "start": 122.48,
+      "end": 123.14
     },
     {
-      "sentence": "four dozen cities and counties, will raise ____ wages in the new",
+      "sentence": "These are the highest-profile attacks Israel ____ out since Prime Minister",
       "meaning_context": {
-        "start": 115.74,
-        "end": 156.5,
-        "text": "by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, Arizona, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage",
+        "start": 126.54,
+        "end": 166.86,
+        "text": "Lebanese officials are accusing Israel of violating a U.S.-brokered ceasefire that took effect in June. In viewers, Daniel Estrin has more from Tel Aviv. The Israeli military on Saturday killed the top military chief of Hezbollah near the Lebanese capital and a senior Hamas militant in Gaza. These are the highest-profile attacks Israel has carried out since Prime Minister Gadi Eisenkot took office nearly three weeks ago. Eisenkot called them very significant moves to, quote, immediately remove threats to Israel. He said these strikes disproved the quote lies about his policies on the use of force His predecessor Benjamin Netanyahu has alleged Isincote would be weak",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 133.56,
-      "context_end": 137.38,
-      "answer": "their minimum",
-      "hint": "해당 음성 구간의 표현 · T… M… (2단어)",
+      "context_start": 144.14,
+      "context_end": 148.2,
+      "answer": "has carried",
+      "hint": "해당 음성 구간의 표현 · H… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 135.96,
-      "end": 136.46
+      "start": 146.3,
+      "end": 146.78
     },
     {
-      "sentence": "Economic Policy Institute estimates that January 1st ____ lift the pay of",
+      "sentence": "escalation following Israel's strike on the Hezbollah ____ and",
       "meaning_context": {
-        "start": 143.96,
-        "end": 185.22,
-        "text": "states raising their minimum wage on January 1st include Colorado, Nebraska, Arizona, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. Meanwhile, Democratic leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News",
+        "start": 154.14,
+        "end": 195.44,
+        "text": "to, quote, immediately remove threats to Israel. He said these strikes disproved the quote lies about his policies on the use of force His predecessor Benjamin Netanyahu has alleged Isincote would be weak on security Meanwhile Lebanon's president is warning of a dangerous escalation following Israel's strike on the Hezbollah military chief and Continuing Israeli strikes in Lebanon Israel says it coordinated the strike with the US Daniel Estrin NPR News Tel Aviv You're listening to NPR News Ukrainian President Zelensky says his forces successfully struck a military target in Russia earlier today using",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 161.04,
-      "context_end": 165.78,
-      "answer": "raises will",
-      "hint": "해당 음성 구간의 표현 · R… W… (2단어)",
+      "context_start": 171.2,
+      "context_end": 175.64,
+      "answer": "military chief",
+      "hint": "군의 관련 표현 · M… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 164.0,
-      "end": 164.92
+      "start": 174.22,
+      "end": 175.08
     },
     {
-      "sentence": "The film The Odyssey ____ making year-end top",
+      "sentence": "earlier today using both ballistic and cruise ____ in Ukraine.",
       "meaning_context": {
-        "start": 169.2,
-        "end": 210.02,
-        "text": "Democratic leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News from Washington. The film The Odyssey has been making year-end top 10 lists. Now a new exhibition at the Metropolitan Museum of Art in New York has been digging further into that ancient Greek world depicted in the movie, as NPR's Jennifer Finesco reports. The exhibition Across Wine Dark Seas looks at life in the pre-classical era when",
+        "start": 176.66,
+        "end": 217.86,
+        "text": "strikes in Lebanon Israel says it coordinated the strike with the US Daniel Estrin NPR News Tel Aviv You're listening to NPR News Ukrainian President Zelensky says his forces successfully struck a military target in Russia earlier today using both ballistic and cruise missiles made in Ukraine. He says that's a first. The target was a plant about 75 miles from Ukraine's border that produces components Russia uses in its missiles. Ukraine has been targeting infrastructure and oil refineries deep inside Russia, but in the past has used drones or missiles from other countries. Zelensky says on social media that he has been pushing",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.46,
-      "context_end": 191.28,
-      "answer": "has been",
-      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
+      "context_start": 193.54,
+      "context_end": 198.48,
+      "answer": "missiles made",
+      "hint": "해당 음성 구간의 표현 · M… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 189.16,
-      "end": 189.88
+      "start": 196.82,
+      "end": 197.78
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 11.68,
-    "end": 110.96,
-    "transcript": "As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S.",
+    "start": 11.9,
+    "end": 61.64,
+    "transcript": "President Trump says he now won't sign a bill passed by Congress that would limit access of AI chips to China. The bill will become law anyway, but Trump shifting his stance is significant. And Piers Deepa Shiverom has more. Just days ago, Trump said he would sign the bill, which had huge support in Congress from both parties. Trump told reporters he had reservations, but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency on AI and tech policy, as Trump administration officials have differing opinions on the matter. Deepa Shivaram, NPR News.",
     "keywords": [
+      {
+        "label": "trump · 트럼프",
+        "terms": [
+          "trump",
+          "트럼프"
+        ]
+      },
+      {
+        "label": "china · 중국",
+        "terms": [
+          "china",
+          "chinese",
+          "중국"
+        ]
+      },
       {
         "label": "support · 지지",
         "terms": [
@@ -158,49 +173,10 @@
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "president · 대통령",
         "terms": [
-          "government",
-          "정부"
-        ]
-      },
-      {
-        "label": "military · 군사",
-        "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
-        ]
-      },
-      {
-        "label": "killed · 사망",
-        "terms": [
-          "killed",
-          "dead",
-          "death",
-          "deaths",
-          "사망",
-          "숨졌",
-          "사살"
-        ]
-      },
-      {
-        "label": "attack · 공격",
-        "terms": [
-          "attack",
-          "attacks",
-          "공격",
-          "공습"
-        ]
-      },
-      {
-        "label": "tariffs · 관세",
-        "terms": [
-          "tariffs",
-          "tariff",
-          "관세"
+          "president",
+          "대통령"
         ]
       }
     ],
@@ -210,10 +186,25 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 11.68,
-      "end": 110.96,
-      "transcript": "As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S.",
+      "start": 11.9,
+      "end": 61.64,
+      "transcript": "President Trump says he now won't sign a bill passed by Congress that would limit access of AI chips to China. The bill will become law anyway, but Trump shifting his stance is significant. And Piers Deepa Shiverom has more. Just days ago, Trump said he would sign the bill, which had huge support in Congress from both parties. Trump told reporters he had reservations, but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency on AI and tech policy, as Trump administration officials have differing opinions on the matter. Deepa Shivaram, NPR News.",
       "keywords": [
+        {
+          "label": "trump · 트럼프",
+          "terms": [
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "china · 중국",
+          "terms": [
+            "china",
+            "chinese",
+            "중국"
+          ]
+        },
         {
           "label": "support · 지지",
           "terms": [
@@ -223,49 +214,10 @@
           ]
         },
         {
-          "label": "government · 정부",
+          "label": "president · 대통령",
           "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
-          ]
-        },
-        {
-          "label": "killed · 사망",
-          "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
-          ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
-          ]
-        },
-        {
-          "label": "tariffs · 관세",
-          "terms": [
-            "tariffs",
-            "tariff",
-            "관세"
+            "president",
+            "대통령"
           ]
         }
       ],
@@ -274,9 +226,9 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 128.63,
-      "end": 182.96,
-      "transcript": "As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News.",
+      "start": 63.14,
+      "end": 119.72,
+      "transcript": "will take control of both chambers of Congress a week from today, reshaping the balance of power in Washington for the final two years of President Trump's term. NPR's Sage Miller reports on the political landscape and how it's shifted. It was the biggest electoral win for Democrats since the 1970s when the Watergate scandal broke. The majority of the country shifted 14 points to the left, according to an NPR data analysis. Jim Curry is a political science professor at the University of Notre Dame. He says past elections would lead campaigns to believe there's a cap on the amount of voters that are persuadable. That wasn't the case for this midterm election. — That cap got blown off. More voters were persuadable. More people were willing to either stay home or switch who they were voting for or show up. — says the challenge now for Democrats is to figure out how to keep those persuadable voters on their side. Miller, NPR News.",
       "keywords": [
         {
           "label": "president · 대통령",
@@ -286,15 +238,10 @@
           ]
         },
         {
-          "label": "agreement · 합의",
+          "label": "election · 선거",
           "terms": [
-            "agreement",
-            "deal",
-            "deals",
-            "합의",
-            "협정",
-            "거래",
-            "계약"
+            "election",
+            "선거"
           ]
         }
       ],
@@ -302,9 +249,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. As Democrats prepare to take control of Congress in the new year, they're mapping out plans for their first 100 days in power. As NPR's Barbara Sprunt reports, early action is expected on the war in Iran and healthcare. House and Senate leaders are planning to work in tandem to advance an agenda that delivers on the affordability issues they campaigned on during the midterm elections. They are looking to reverse the Republican-led Medicaid cuts, repeal tariffs, and work to end military intervention in Iran. Other priorities could include banning stock trading by government officials, putting guardrails on AI and data centers, along with raising the federal minimum wage. Democrats will need Republican support, particularly in the Senate, on some issues early on, like the next funding deadline in March to avoid another government shutdown. Sprent, NPR News, Washington. A powerful Iranian-backed militia in Iraq is warning residents near the U.S. embassy to evacuate days after a deadly drone strike on a U.S. airbase in neighboring Kuwait. The militia says it targeted that base because it was recently used by the U.S. to attack Iraq. NPR's Ava Trawi has more. Kuwait confirmed its air defenses had countered hostile drones on Thursday, and a day later a powerful Iranian proxy said it was behind that attack. The Iran-backed militia Kata'ib Hezbollah says it was targeting a U.S. air base in Kuwait in response to a drone strike earlier this week in southern Iraq that killed an Iraqi and a number of Iranians described as advisers in official local statements. The Iranians are suspected of being members of Iran's Revolutionary Guard. The U.S. has not commented on that attack, but it was condemned widely in Iraq, including by Prime Minister Ali al-Zaidi, who called it a violation of his country's sovereignty. Al-Zaidi, meanwhile, was just in Kuwait last week in an effort to repair strained ties. Aye-yaup Atraoui, NPR News. As people around the country deal with the rising cost of living, 16 states, along with four dozen cities and counties, will raise their minimum wages in the new year. As NPR's Andrea Hsu reports, there's also pressure on Congress to raise the federal minimum wage. The states raising their minimum wage on January 1st include Colorado, Nebraska, and Maine. Those are all states where it had already hit $15 an hour. That's more than twice the federal minimum wage of $7.25 an hour, which remains the floor in 20 states. The Economic Policy Institute estimates that January 1st raises will lift the pay of some 6.5 million workers. leaders on Capitol Hill say raising the federal minimum wage is a priority they plan to tackle early in the new year. It has been stuck at $7.25 since 2009 when Barack Obama was president. Andrea Hsu, NPR News. You're listening to NPR News from Washington. The film The Odyssey has been making year-end top 10 lists. Now a new exhibition at the Metropolitan Museum of Art in New York has been digging further into that ancient Greek world depicted in the movie, as NPR's Jennifer Finesco reports. The exhibition Across Wine Dark Seas looks at life in the pre-classical era when The Odyssey was first recorded. Sea travel brought ancient Greek artists in contact with people across the region, including from the Balkans, North Africa, and West Asia. Lead Curator of the exhibition, Sean Hemingway, says this cultural exchange sparked innovation and creativity. So the Greeks were being exposed to the artwork of all these different cultures, their different cultural practices, and they were borrowing selectively from these cultures and working some of their ideas into their own work, just like artists do today. The exhibition features pottery, bronzes, jewelry, and other items that were borrowed from 11 countries. Vanasco, NPR News, New York. The FAA wants to limit the number of flights at San Diego International Airport, calling it one of the most delay-prone airports in the country. Carriers have signaled an intent to increase operations, according to the FAA, which would exceed the airport's capacity this coming summer. Southwest Airlines is the largest carrier in San Diego, followed by Alaska Airlines. The FAA has taken similar steps to address congestion at other major airports, imposing a roughly 10 percent cut on flights at Chicago's O'Hare International during the peak season. I'm Janine Herbst, NPR News, in Washington. This message comes from Squarespace. With Squarespace, you can do more than just build a website. You can build a business. Squarespace helps restaurants and hotels showcase signature offerings and experiences. And with Squarespace, consultants and photographers can create invoices to collect well-earned payments. You can even send email newsletters to keep in touch with your loyal customers. Done! So grow your business at squarespace.com. Get started with offer code MAKEITREAL for 10% off your website or domain.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. President Trump says he now won't sign a bill passed by Congress that would limit access of AI chips to China. The bill will become law anyway, but Trump shifting his stance is significant. And Piers Deepa Shiverom has more. Just days ago, Trump said he would sign the bill, which had huge support in Congress from both parties. Trump told reporters he had reservations, but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency on AI and tech policy, as Trump administration officials have differing opinions on the matter. Deepa Shivaram, NPR News. will take control of both chambers of Congress a week from today, reshaping the balance of power in Washington for the final two years of President Trump's term. NPR's Sage Miller reports on the political landscape and how it's shifted. It was the biggest electoral win for Democrats since the 1970s when the Watergate scandal broke. The majority of the country shifted 14 points to the left, according to an NPR data analysis. Jim Curry is a political science professor at the University of Notre Dame. He says past elections would lead campaigns to believe there's a cap on the amount of voters that are persuadable. That wasn't the case for this midterm election. — That cap got blown off. More voters were persuadable. More people were willing to either stay home or switch who they were voting for or show up. — says the challenge now for Democrats is to figure out how to keep those persuadable voters on their side. Miller, NPR News. — Israeli strikes in Lebanon and Gaza have killed senior members of Hezbollah and Hamas. officials are accusing Israel of violating a U.S.-brokered ceasefire that took effect in June. In viewers, Daniel Estrin has more from Tel Aviv. The Israeli military on Saturday killed the top military chief of Hezbollah near the Lebanese capital and a senior Hamas militant in Gaza. are the highest-profile attacks Israel has carried out since Prime Minister Gadi Eisenkot took office nearly three weeks ago. Eisenkot called them very significant moves to, immediately remove threats to Israel. He said these strikes disproved the quote lies about his policies on the use of force His predecessor Benjamin Netanyahu has alleged Isincote would be weak on security Meanwhile Lebanon's president is warning of a dangerous escalation following Israel's strike on the Hezbollah military chief and Continuing Israeli strikes in Lebanon Israel says it coordinated the strike with the US Daniel Estrin NPR News Tel Aviv You're listening to NPR News Ukrainian President Zelensky says his forces successfully struck a military target in Russia earlier today using both ballistic and cruise missiles made in Ukraine. He says that's a first. The target was a plant about 75 miles from Ukraine's border that produces components Russia uses in its missiles. Ukraine has been targeting infrastructure and oil refineries deep inside Russia, but in the past has used drones or missiles from other countries. Zelensky says on social media that he has been pushing hard for Ukraine to make its own ballistic missiles. Hundreds of movie reviewers have published lists of the top films of 2026, including those at NPR. NPR's Bob Mandela says a consensus is building around several of them. Our NPR list of the year's best movies includes The Odyssey, Christopher Nolan's Greek epic filmed in IMAX, Love, a Korean drama about two couples involved in making a film, and You Can See Everything, an unconventional documentary about disgraced Theranos founder Elizabeth Holmes. You really feel you did nothing wrong? I did not. So how are you where you are right now? I don't feel like I understand that. Those titles are among the ones that pop up most on best movie lists this year, according to the online publication IndieWire, which surveys about 100 major critics worldwide, and the website CriticsTop10, which surveys an even broader list of influencers. Bob Mundello, NPR News. And I'm Janine Herbst, NPR News, in Washington.",
     "start": 0.0,
-    "end": 315.34,
+    "end": 284.66,
     "kind": "full_broadcast"
   }
 }
