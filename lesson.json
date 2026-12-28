@@ -37,7 +37,9 @@
       "hint": "해당 음성 구간의 표현 · T… R… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 32.94,
-      "end": 33.7
+      "end": 33.7,
+      "korean_hint": "기자들에게 말했다",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "opinion shows the administration's inconsistency on AI ____ policy, as Trump administration",
@@ -54,7 +56,9 @@
       "hint": "해당 음성 구간의 표현 · A… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 55.04,
-      "end": 55.68
+      "end": 55.68,
+      "korean_hint": "그리고 기술 (AI에 이어지는 분야)",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "cap on the amount of voters that ____ That wasn't the case",
@@ -71,7 +75,9 @@
       "hint": "해당 음성 구간의 표현 · A… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 98.94,
-      "end": 99.62
+      "end": 99.62,
+      "korean_hint": "설득할 수 있는 상태이다",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "— Israeli strikes in Lebanon and Gaza ____ senior members of Hezbollah",
@@ -88,7 +94,9 @@
       "hint": "해당 음성 구간의 표현 · H… K… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 122.48,
-      "end": 123.14
+      "end": 123.14,
+      "korean_hint": "사망하게 했다 (현재완료)",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "These are the highest-profile attacks Israel ____ out since Prime Minister",
@@ -105,7 +113,9 @@
       "hint": "해당 음성 구간의 표현 · H… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 146.3,
-      "end": 146.78
+      "end": 146.78,
+      "korean_hint": "수행해 왔다 (뒤의 ‘out’과 연결)",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "escalation following Israel's strike on the Hezbollah ____ and",
@@ -122,7 +132,9 @@
       "hint": "군의 관련 표현 · M… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 174.22,
-      "end": 175.08
+      "end": 175.08,
+      "korean_hint": "군사 분야 최고 책임자",
+      "korean_hint_source": "context_reviewed"
     },
     {
       "sentence": "earlier today using both ballistic and cruise ____ in Ukraine.",
@@ -139,7 +151,9 @@
       "hint": "해당 음성 구간의 표현 · M… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
       "start": 196.82,
-      "end": 197.78
+      "end": 197.78,
+      "korean_hint": "제조된 미사일 (뒤의 제조 장소와 연결)",
+      "korean_hint_source": "context_reviewed"
     }
   ],
   "summaryReview": {
@@ -250,7 +264,7 @@
   ],
   "fullTranscript": {
     "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. President Trump says he now won't sign a bill passed by Congress that would limit access of AI chips to China. The bill will become law anyway, but Trump shifting his stance is significant. And Piers Deepa Shiverom has more. Just days ago, Trump said he would sign the bill, which had huge support in Congress from both parties. Trump told reporters he had reservations, but he said he was not going to veto it and would later sign it into law. But now Trump in a post on social media says the legislation is not necessary and does quote serious damage to U.S. relations with China. The bill will still become law without the president's signature, but Trump's changing opinion shows the administration's inconsistency on AI and tech policy, as Trump administration officials have differing opinions on the matter. Deepa Shivaram, NPR News. will take control of both chambers of Congress a week from today, reshaping the balance of power in Washington for the final two years of President Trump's term. NPR's Sage Miller reports on the political landscape and how it's shifted. It was the biggest electoral win for Democrats since the 1970s when the Watergate scandal broke. The majority of the country shifted 14 points to the left, according to an NPR data analysis. Jim Curry is a political science professor at the University of Notre Dame. He says past elections would lead campaigns to believe there's a cap on the amount of voters that are persuadable. That wasn't the case for this midterm election. — That cap got blown off. More voters were persuadable. More people were willing to either stay home or switch who they were voting for or show up. — says the challenge now for Democrats is to figure out how to keep those persuadable voters on their side. Miller, NPR News. — Israeli strikes in Lebanon and Gaza have killed senior members of Hezbollah and Hamas. officials are accusing Israel of violating a U.S.-brokered ceasefire that took effect in June. In viewers, Daniel Estrin has more from Tel Aviv. The Israeli military on Saturday killed the top military chief of Hezbollah near the Lebanese capital and a senior Hamas militant in Gaza. are the highest-profile attacks Israel has carried out since Prime Minister Gadi Eisenkot took office nearly three weeks ago. Eisenkot called them very significant moves to, immediately remove threats to Israel. He said these strikes disproved the quote lies about his policies on the use of force His predecessor Benjamin Netanyahu has alleged Isincote would be weak on security Meanwhile Lebanon's president is warning of a dangerous escalation following Israel's strike on the Hezbollah military chief and Continuing Israeli strikes in Lebanon Israel says it coordinated the strike with the US Daniel Estrin NPR News Tel Aviv You're listening to NPR News Ukrainian President Zelensky says his forces successfully struck a military target in Russia earlier today using both ballistic and cruise missiles made in Ukraine. He says that's a first. The target was a plant about 75 miles from Ukraine's border that produces components Russia uses in its missiles. Ukraine has been targeting infrastructure and oil refineries deep inside Russia, but in the past has used drones or missiles from other countries. Zelensky says on social media that he has been pushing hard for Ukraine to make its own ballistic missiles. Hundreds of movie reviewers have published lists of the top films of 2026, including those at NPR. NPR's Bob Mandela says a consensus is building around several of them. Our NPR list of the year's best movies includes The Odyssey, Christopher Nolan's Greek epic filmed in IMAX, Love, a Korean drama about two couples involved in making a film, and You Can See Everything, an unconventional documentary about disgraced Theranos founder Elizabeth Holmes. You really feel you did nothing wrong? I did not. So how are you where you are right now? I don't feel like I understand that. Those titles are among the ones that pop up most on best movie lists this year, according to the online publication IndieWire, which surveys about 100 major critics worldwide, and the website CriticsTop10, which surveys an even broader list of influencers. Bob Mundello, NPR News. And I'm Janine Herbst, NPR News, in Washington.",
-    "start": 0.0,
+    "start": 0,
     "end": 284.66,
     "kind": "full_broadcast"
   }
