@@ -1,5 +1,5 @@
 {
-  "title": "4pm ET, December 28 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "9pm ET, December 28 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,159 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-28T21:18:32.482483+00:00",
+  "generated_at": "2026-12-29T02:58:14.458602+00:00",
   "episode": {
-    "id": "d775e365-a7dd-43be-90b1-3eb84ab13382",
-    "title": "4pm ET, December 28 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/568e335c3b339eb4b9176840082b06bc86c07e2bff6404f8df468a6062c00c56.mp3",
-    "date": "2026-12-28T21:12:52+00:00",
+    "id": "efad253f-188b-4d33-939b-09825a69114e",
+    "title": "9pm ET, December 28 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/f911a01ef565ff7bfe341642cff9c88234c900e3c66a3f81f7aad17ae57adf9e.mp3",
+    "date": "2026-12-29T02:12:50+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/8c85e81a-fcdc-4b0a-9760-ff8d97790881/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=8c85e81a-fcdc-4b0a-9760-ff8d97790881&feed=O9WlY7a5&t=podcast&e=nx-s1-20261228-1600-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "568e335c3b339eb4b9176840082b06bc86c07e2bff6404f8df468a6062c00c56"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9c1d7fe3-c0ea-4b21-b0bb-990174b27412/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=9c1d7fe3-c0ea-4b21-b0bb-990174b27412&feed=O9WlY7a5&t=podcast&e=nx-s1-20261228-2100-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "f911a01ef565ff7bfe341642cff9c88234c900e3c66a3f81f7aad17ae57adf9e"
   },
   "items": [
     {
-      "sentence": "Amid ____ dancing, Cuban Americans chanted",
+      "sentence": "The way ____ be de-escalation, dialogue,",
       "meaning_context": {
-        "start": 63.18,
-        "end": 104.1,
-        "text": "against ICE. Quill Lawrence, NPR News. The Trump administration's military strike on a Cuban military facility has been met with celebrations in South Florida, home of the nation's largest Cuban exile community. Danny Rivera with WLRN reports from Miami. Amid music and dancing, Cuban Americans chanted freedom and thanked President Trump for the military strike in Havana. Artist Luis Manuel Otero Alcantara served five years as a political prisoner connected to his role in nationwide protests in 2021. He was exiled to Miami earlier this year. When he heard news of the strike, he described it as a mixture of happiness",
+        "start": 4.78,
+        "end": 45.9,
+        "text": "headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 82.46,
-      "context_end": 85.52,
-      "answer": "music and",
-      "hint": "해당 음성 구간의 표현 · M… A… (2단어)",
+      "context_start": 24.9,
+      "context_end": 27.94,
+      "answer": "forward must",
+      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 83.06,
-      "end": 83.66
+      "start": 25.08,
+      "end": 25.76
     },
     {
-      "sentence": "step towards freedom. He said, thankfully, no ____ killed and the only",
+      "sentence": "says there is no evidence of a ____ Cuba",
       "meaning_context": {
-        "start": 98.64,
-        "end": 139.46,
-        "text": "earlier this year. When he heard news of the strike, he described it as a mixture of happiness and worry. It's one of the most important things in the world. Worry, he says, because he still has friends and family members on the island. And happiness because it's an important step towards freedom. He said, thankfully, no one was killed and the only thing destroyed was weapons. For NPR News, I'm Danny Rivera in Miami. Senate Democratic Leader Chuck Schumer says that the relevant lawmakers of both parties were not briefed ahead of the administration's strikes on Cuba. Cuba. That is contrary to a claim made by President Trump during his news conference earlier today. And PR's Eric",
+        "start": 31.06,
+        "end": 72.08,
+        "text": "military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 115.78,
-      "context_end": 120.14,
-      "answer": "one was",
-      "hint": "해당 음성 구간의 표현 · O… W… (2단어)",
+      "context_start": 49.64,
+      "context_end": 52.26,
+      "answer": "threat from",
+      "hint": "해당 음성 구간의 표현 · T… F… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 118.8,
-      "end": 119.14
+      "start": 51.3,
+      "end": 51.86
     },
     {
-      "sentence": "government. But for the most part, Republicans ____ quiet. Democrats in both",
+      "sentence": "when it's time to end the reckless ____ war of choice in",
       "meaning_context": {
-        "start": 131.06,
-        "end": 171.7,
-        "text": "the administration's strikes on Cuba. Cuba. That is contrary to a claim made by President Trump during his news conference earlier today. And PR's Eric McDaniel has the story. Some Republicans have applauded the strike, celebrating what they view as the next chapter in a long-term effort to free the Cuban people from the country's authoritarian government. But for the most part, Republicans have been quiet. Democrats in both the House and Senate have heavily criticized the White House for failing to brief Congress ahead of the military action. Despite Congress's central constitutional role in declaring war in regulating military conflicts. GOP Senator John Curtis of Utah echoed that criticism arguing that congressional consultation ultimately leads to more successful military",
+        "start": 49.2,
+        "end": 90.78,
+        "text": "Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran. U.S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 148.5,
-      "context_end": 153.34,
-      "answer": "have been",
-      "hint": "해당 음성 구간의 표현 · H… B… (2단어)",
+      "context_start": 66.88,
+      "context_end": 71.7,
+      "answer": "and costly",
+      "hint": "해당 음성 구간의 표현 · A… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 151.08,
-      "end": 151.58
+      "start": 69.44,
+      "end": 70.28
     },
     {
-      "sentence": "Incoming House Speaker Hakeem Jeffries posted on ____ saying House Democrats will",
+      "sentence": "Hialeah Mayor Brian Calvo, a Cuban-American, ____ city to play a",
       "meaning_context": {
-        "start": 156.46,
-        "end": 197.1,
-        "text": "brief Congress ahead of the military action. Despite Congress's central constitutional role in declaring war in regulating military conflicts. GOP Senator John Curtis of Utah echoed that criticism arguing that congressional consultation ultimately leads to more successful military campaigns Eric McDaniel and PR News. Incoming House Speaker Hakeem Jeffries posted on social media saying House Democrats will immediately put a war powers resolution to a vote. You're listening to NPR. New research finds that forest elephants are shaping and helping to protect tropical rainforests in Central Africa. As NPR's Ping Wang reports,",
+        "start": 102.88,
+        "end": 143.62,
+        "text": "action in Cuba as he waits to see what role it will play in the event of regime change. From member station WLRN, Joshua Ceballos reports. Hialeah has the largest proportion of Cubans and Cuban-Americans of any US city, and its residents have long called for an end to the country's communist regime. Hialeah Mayor Brian Calvo, a Cuban-American, expects his city to play a role as a nexus between the US and Cuba. It's a good day. People have been waiting 68 years for something to happen with Cuba, and I think the fact that the president acted in a way that pushed forward American interests, I think, is a positive thing. Calvo says he is monitoring the situation and will advocate for free and fair elections, the release",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 174.34,
-      "context_end": 178.98,
-      "answer": "social media",
-      "hint": "해당 음성 구간의 표현 · S… M… (2단어)",
+      "context_start": 120.24,
+      "context_end": 124.24,
+      "answer": "expects his",
+      "hint": "해당 음성 구간의 표현 · E… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 176.66,
-      "end": 177.38
+      "start": 123.08,
+      "end": 123.56
     },
     {
-      "sentence": "a researcher at Northern Arizona University, says ____ eat affects how",
+      "sentence": "navigate uncertainty over further military escalation. Flight ____",
       "meaning_context": {
-        "start": 187.52,
-        "end": 228.36,
-        "text": "research finds that forest elephants are shaping and helping to protect tropical rainforests in Central Africa. As NPR's Ping Wang reports, it's due to their diets. African forest elephants trample through dense tropical rainforests, foraging for fruits and leaves. Jana Keeney, a researcher at Northern Arizona University, says what they eat affects how the forest grows. Forest elephants do change their environments so they are kind of engineers of those forests. They disperse seeds from these really tall trees. The elephants also graze and trample plants on the ground giving these tall trees more water and nutrients. The tall trees store a lot of carbon.",
+        "start": 140.3,
+        "end": 181.64,
+        "text": "and will advocate for free and fair elections, the release of political prisoners, and the end to the humanitarian crisis on the island. For NPR News, I'm Joshua Sabaios in Miami. The U.S. attack on Cuba disrupted flights across the Americas and the Caribbean today, as travelers navigate uncertainty over further military escalation. Flight cancellations have piled up at major U.S. gateways to the island, including Miami, travel to and from nearby countries including Jamaica and Mexico is also being disrupted as airlines scramble to reroute flights that could lead many travelers stranded. The disruptions come on top of severe weather and snarling flights across much of North America. U.S. stocks fell",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 205.34,
-      "context_end": 209.34,
-      "answer": "what they",
-      "hint": "해당 음성 구간의 표현 · W… T… (2단어)",
+      "context_start": 156.18,
+      "context_end": 161.38,
+      "answer": "cancellations have",
+      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 207.92,
-      "end": 208.3
+      "start": 160.56,
+      "end": 161.38
     },
     {
-      "sentence": "carbon. In fact, Keeney and her colleagues ____ areas with lots of",
+      "sentence": ",000, Israel said that it's targeting Hamas ____ militants who pose a",
       "meaning_context": {
-        "start": 210.1,
-        "end": 251.28,
-        "text": "Forest elephants do change their environments so they are kind of engineers of those forests. They disperse seeds from these really tall trees. The elephants also graze and trample plants on the ground giving these tall trees more water and nutrients. The tall trees store a lot of carbon. In fact, Keeney and her colleagues found that areas with lots of forest elephants stored nearly 30% more carbon than areas without them. She says it highlights the importance of conserving this critically endangered species. The research was conducted on the Congo Basin and published in the Proceedings of the National Academy of Sciences. Ping Huang, NPR News. The movie year has been full of",
+        "start": 176.36,
+        "end": 216.78,
+        "text": "weather and snarling flights across much of North America. U.S. stocks fell today. You're listening to NPR News from Washington. Gaza health officials say the Palestinian death toll from the Israel-Hamas war has reached 75,000, Israel said that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 228.08,
-      "context_end": 232.12,
-      "answer": "found that",
-      "hint": "해당 음성 구간의 표현 · F… T… (2단어)",
+      "context_start": 193.86,
+      "context_end": 197.64,
+      "answer": "and other",
+      "hint": "해당 음성 구간의 표현 · A… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 230.64,
-      "end": 231.16
+      "start": 196.4,
+      "end": 196.74
     },
     {
-      "sentence": "The Odyssey, and Obsession. Some of the ____ didn't do so well",
+      "sentence": "to hit the San Francisco Bay area ____",
       "meaning_context": {
-        "start": 239.18,
-        "end": 279.7,
-        "text": "this critically endangered species. The research was conducted on the Congo Basin and published in the Proceedings of the National Academy of Sciences. Ping Huang, NPR News. The movie year has been full of winners and some losers. The smash hits included Spider-Man Brand New Day, The Odyssey, and Obsession. Some of the movies that didn't do so well included Digger, Madden, and The Bride. Digger cost at least $150 million to make in another $100 million to market, but global sales were only about $51 million. Madden cost about $75 million to make and was released straight to Prime Video. And the Warner Bros. release of the",
+        "start": 196.02,
+        "end": 236.96,
+        "text": "Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week, with the most intense conditions starting this afternoon. for member station KQED in San Francisco, Paula Cibullo reports. The National Weather Service predicts steady showers this week with four to eight inches of rain for most Bay Area cities. High winds are expected through tomorrow afternoon with gusts of up to 45 miles per",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 256.56,
-      "context_end": 260.44,
-      "answer": "movies that",
-      "hint": "해당 음성 구간의 표현 · M… T… (2단어)",
+      "context_start": 214.36,
+      "context_end": 216.78,
+      "answer": "this week",
+      "hint": "해당 음성 구간의 표현 · T… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 259.22,
-      "end": 259.66
+      "start": 216.22,
+      "end": 216.78
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 12.48,
-    "end": 65.48,
-    "transcript": "President Trump said at a news conference today that U.S. strikes on Cuba overnight destroyed a stockpile of drones, missiles, and torpedoes. NPR's Quill Lawrence reports Cuba has not retaliated for the attack. Trump said the U.S. had been aware for months of a growing Cuban stockpile of munitions that might be able to interrupt international shipping or attack Florida or the U.S. base on Guantanamo Bay, Joint Chiefs Chairman General Dan Kane said the U.S. still has air, sea, and ground forces ready nearby. On Guantanamo Bay, prior to the strike, on the orders of the secretary, the U.S. military deployed additional defensive forces onto the installation. Kane said Cuba did not return fire during the overnight airstrikes. He said small precision bombs were used to minimize loss of life. life. Trump called the Cuban government repressive. He also claimed Cuban agents were behind protests in the U.S. against ICE. Quill Lawrence, NPR News.",
+    "start": 10.4,
+    "end": 108.24,
+    "transcript": "Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "return · 복귀",
-        "terms": [
-          "return",
-          "returning",
-          "복귀",
-          "돌아"
         ]
       },
       {
@@ -173,13 +164,6 @@
         ]
       },
       {
-        "label": "government · 정부",
-        "terms": [
-          "government",
-          "정부"
-        ]
-      },
-      {
         "label": "military · 군사",
         "terms": [
           "military",
@@ -187,6 +171,14 @@
           "군사",
           "군대",
           "군인"
+        ]
+      },
+      {
+        "label": "security · 안보",
+        "terms": [
+          "security",
+          "안보",
+          "보안"
         ]
       },
       {
@@ -205,24 +197,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 12.48,
-      "end": 65.48,
-      "transcript": "President Trump said at a news conference today that U.S. strikes on Cuba overnight destroyed a stockpile of drones, missiles, and torpedoes. NPR's Quill Lawrence reports Cuba has not retaliated for the attack. Trump said the U.S. had been aware for months of a growing Cuban stockpile of munitions that might be able to interrupt international shipping or attack Florida or the U.S. base on Guantanamo Bay, Joint Chiefs Chairman General Dan Kane said the U.S. still has air, sea, and ground forces ready nearby. On Guantanamo Bay, prior to the strike, on the orders of the secretary, the U.S. military deployed additional defensive forces onto the installation. Kane said Cuba did not return fire during the overnight airstrikes. He said small precision bombs were used to minimize loss of life. life. Trump called the Cuban government repressive. He also claimed Cuban agents were behind protests in the U.S. against ICE. Quill Lawrence, NPR News.",
+      "start": 10.4,
+      "end": 108.24,
+      "transcript": "Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "return · 복귀",
-          "terms": [
-            "return",
-            "returning",
-            "복귀",
-            "돌아"
           ]
         },
         {
@@ -233,13 +216,6 @@
           ]
         },
         {
-          "label": "government · 정부",
-          "terms": [
-            "government",
-            "정부"
-          ]
-        },
-        {
           "label": "military · 군사",
           "terms": [
             "military",
@@ -247,6 +223,14 @@
             "군사",
             "군대",
             "군인"
+          ]
+        },
+        {
+          "label": "security · 안보",
+          "terms": [
+            "security",
+            "안보",
+            "보안"
           ]
         },
         {
@@ -260,58 +244,12 @@
         }
       ],
       "boundary": "reporter_handoff_estimate"
-    },
-    {
-      "kind": "keyword_rubric",
-      "article": 2,
-      "start": 66.06,
-      "end": 132.86,
-      "transcript": "The Trump administration's military strike on a Cuban military facility has been met with celebrations in South Florida, home of the nation's largest Cuban exile community. Danny Rivera with WLRN reports from Miami. Amid music and dancing, Cuban Americans chanted freedom and thanked President Trump for the military strike in Havana. Luis Manuel Otero Alcantara served five years as a political prisoner connected to his role in nationwide protests in 2021. He was exiled to Miami earlier this year. When he heard news of the strike, he described it as a mixture of happiness and worry. It's one of the most important things in the world. Worry, he says, because he still has friends and family members on the island. And happiness because it's an important step towards freedom. He said, no one was killed and the only thing destroyed was weapons. For NPR News, I'm Danny Rivera in Miami. Senate Democratic Leader Chuck Schumer says that the relevant lawmakers of both parties were not briefed ahead of the administration's strikes on Cuba. Cuba.",
-      "keywords": [
-        {
-          "label": "trump · 트럼프",
-          "terms": [
-            "trump",
-            "트럼프"
-          ]
-        },
-        {
-          "label": "president · 대통령",
-          "terms": [
-            "president",
-            "대통령"
-          ]
-        },
-        {
-          "label": "military · 군사",
-          "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
-          ]
-        },
-        {
-          "label": "killed · 사망",
-          "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
-          ]
-        }
-      ],
-      "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Lyndi Kenyon. President Trump said at a news conference today that U.S. strikes on Cuba overnight destroyed a stockpile of drones, missiles, and torpedoes. NPR's Quill Lawrence reports Cuba has not retaliated for the attack. Trump said the U.S. had been aware for months of a growing Cuban stockpile of munitions that might be able to interrupt international shipping or attack Florida or the U.S. base on Guantanamo Bay, Joint Chiefs Chairman General Dan Kane said the U.S. still has air, sea, and ground forces ready nearby. On Guantanamo Bay, prior to the strike, on the orders of the secretary, the U.S. military deployed additional defensive forces onto the installation. Kane said Cuba did not return fire during the overnight airstrikes. He said small precision bombs were used to minimize loss of life. life. Trump called the Cuban government repressive. He also claimed Cuban agents were behind protests in the U.S. against ICE. Quill Lawrence, NPR News. The Trump administration's military strike on a Cuban military facility has been met with celebrations in South Florida, home of the nation's largest Cuban exile community. Danny Rivera with WLRN reports from Miami. Amid music and dancing, Cuban Americans chanted freedom and thanked President Trump for the military strike in Havana. Luis Manuel Otero Alcantara served five years as a political prisoner connected to his role in nationwide protests in 2021. He was exiled to Miami earlier this year. When he heard news of the strike, he described it as a mixture of happiness and worry. It's one of the most important things in the world. Worry, he says, because he still has friends and family members on the island. And happiness because it's an important step towards freedom. He said, no one was killed and the only thing destroyed was weapons. For NPR News, I'm Danny Rivera in Miami. Senate Democratic Leader Chuck Schumer says that the relevant lawmakers of both parties were not briefed ahead of the administration's strikes on Cuba. Cuba. That is contrary to a claim made by President Trump during his news conference earlier today. And PR's Eric McDaniel has the story. Some Republicans have applauded the strike, celebrating what they view as the next chapter in a long-term effort to free the Cuban people from the country's authoritarian government. But for the most part, Republicans have been quiet. Democrats in both the House and Senate have heavily criticized the White House for failing to brief Congress ahead of the military action. Despite Congress's central constitutional role in declaring war in regulating military conflicts. Senator John Curtis of Utah echoed that criticism arguing that congressional consultation ultimately leads to more successful military campaigns Eric McDaniel and PR News. Incoming House Speaker Hakeem Jeffries posted on social media saying House Democrats will immediately put a war powers resolution to a vote. You're listening to NPR. New research finds that forest elephants are shaping and helping to protect tropical rainforests in Central Africa. As NPR's Ping Wang reports, it's due to their diets. African forest elephants trample through dense tropical rainforests, foraging for fruits and leaves. Jana Keeney, a researcher at Northern Arizona University, says what they eat affects how the forest grows. Forest elephants do change their environments so they are kind of engineers of those forests. They disperse seeds from these really tall trees. The elephants also graze and trample plants on the ground giving these tall trees more water and nutrients. The tall trees store a lot of carbon. In fact, Keeney and her colleagues found that areas with lots of forest elephants stored nearly 30% more carbon than areas without them. She says it highlights the importance of conserving this critically endangered species. The research was conducted on the Congo Basin and published in the Proceedings of the National Academy of Sciences. Huang, NPR News. The movie year has been full of winners and some losers. The smash hits included Spider-Man Brand New Day, The Odyssey, and Obsession. Some of the movies that didn't do so well included Digger, Madden, and The Bride. Digger cost at least $150 million to make in another $100 million to market, but global sales were only about $51 million. Madden cost about $75 million to make and was released straight to Prime Video. And the Warner Bros. release of the bride cost at least $80 million to make. But gross much less. I'm Lyndsey Kenyon, NPR News.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change. From member station WLRN, Joshua Ceballos reports. Hialeah has the largest proportion of Cubans and Cuban-Americans of any US city, and its residents have long called for an end to the country's communist regime. Hialeah Mayor Brian Calvo, a Cuban-American, expects his city to play a role as a nexus between the US and Cuba. It's a good day. People have been waiting 68 years for something to happen with Cuba, and I think the fact that the president acted in a way that pushed forward American interests, I think, is a positive thing. Calvo says he is monitoring the situation and will advocate for free and fair elections, the release of political prisoners, and the end to the humanitarian crisis on the island. For NPR News, I'm Joshua Sabaios in Miami. The U.S. attack on Cuba disrupted flights across the Americas and the Caribbean today, as travelers navigate uncertainty over further military escalation. Flight cancellations have piled up at major U.S. gateways to the island, including Miami, travel to and from nearby countries including Jamaica and Mexico is also being disrupted as airlines scramble to reroute flights that could lead many travelers stranded. The disruptions come on top of severe weather and snarling flights across much of North America. U.S. stocks fell today. You're listening to NPR News from Washington. Gaza health officials say the Palestinian death toll from the Israel-Hamas war has reached 75,000, Israel said that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week, with the most intense conditions starting this afternoon. for member station KQED in San Francisco, Cibullo reports. The National Weather Service predicts steady showers this week with four to eight inches of rain for most Bay Area cities. High winds are expected through tomorrow afternoon with gusts of up to 45 miles per hour in coastal areas. Carla Short is the director of San Francisco's Public Works Department. She says her biggest concern is falling trees due to oversaturated soil. just really want to people to try not to drive in the rain, drive very slowly because if a tree is blocking the road, you may not see it. The Bay Area and the Central Coast are under flood watch through Friday night. For NPR News, I'm Paula Cebullo in San Francisco. The Sri Lankan Navy rescued an elephant that swam out to sea and was struggling to remain afloat. wrote on social media that divers towed the elephant back to shore in an operation lasting about an hour. The Navy said the rescue is similar to an incident in 2017 involving an elephant that was rescued after being swept about 10 miles out to sea. I'm Rylan Barton, this is NPR News.",
     "start": 0.0,
-    "end": 285.62,
+    "end": 285.5,
     "kind": "full_broadcast"
   }
 }
