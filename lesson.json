@@ -1,5 +1,5 @@
 {
-  "title": "9pm ET, December 28 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, December 29 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,144 +10,144 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-29T02:58:14.458602+00:00",
+  "generated_at": "2026-12-30T01:21:36.393287+00:00",
   "episode": {
-    "id": "efad253f-188b-4d33-939b-09825a69114e",
-    "title": "9pm ET, December 28 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/f911a01ef565ff7bfe341642cff9c88234c900e3c66a3f81f7aad17ae57adf9e.mp3",
-    "date": "2026-12-29T02:12:50+00:00",
+    "id": "ff188ce0-7125-4199-b194-5a37761c6612",
+    "title": "8pm ET, December 29 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/7b141bc8dd25dd730e3f538d93d52e53c153ea17971e95de8437611e68e4c8bb.mp3",
+    "date": "2026-12-30T01:12:41+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/9c1d7fe3-c0ea-4b21-b0bb-990174b27412/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=9c1d7fe3-c0ea-4b21-b0bb-990174b27412&feed=O9WlY7a5&t=podcast&e=nx-s1-20261228-2100-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "f911a01ef565ff7bfe341642cff9c88234c900e3c66a3f81f7aad17ae57adf9e"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c5336f71-e1cc-4c61-97d0-94dbe5714900/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=c5336f71-e1cc-4c61-97d0-94dbe5714900&feed=O9WlY7a5&t=podcast&e=nx-s1-20261229-2000-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "7b141bc8dd25dd730e3f538d93d52e53c153ea17971e95de8437611e68e4c8bb"
   },
   "items": [
     {
-      "sentence": "The way ____ be de-escalation, dialogue,",
+      "sentence": "force to defend American citizens. And we'll ____ means necessary to advance",
       "meaning_context": {
-        "start": 4.78,
-        "end": 45.9,
-        "text": "headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take",
+        "start": 5.3,
+        "end": 46.48,
+        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. The United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. Some military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 24.9,
-      "context_end": 27.94,
-      "answer": "forward must",
-      "hint": "해당 음성 구간의 표현 · F… M… (2단어)",
+      "context_start": 22.14,
+      "context_end": 28.34,
+      "answer": "use whatever",
+      "hint": "해당 음성 구간의 표현 · U… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.08,
-      "end": 25.76
+      "start": 25.74,
+      "end": 26.46
     },
     {
-      "sentence": "says there is no evidence of a ____ Cuba",
+      "sentence": "For Cuba's part, its ambassador, Ernesto Soberon, ____ that his country has",
       "meaning_context": {
-        "start": 31.06,
-        "end": 72.08,
-        "text": "military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran.",
+        "start": 36.24,
+        "end": 76.72,
+        "text": "Some military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 49.64,
-      "context_end": 52.26,
-      "answer": "threat from",
-      "hint": "해당 음성 구간의 표현 · T… F… (2단어)",
+      "context_start": 52.36,
+      "context_end": 58.1,
+      "answer": "strongly denied",
+      "hint": "해당 음성 구간의 표현 · S… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 51.3,
-      "end": 51.86
+      "start": 55.92,
+      "end": 56.82
     },
     {
-      "sentence": "when it's time to end the reckless ____ war of choice in",
+      "sentence": "intimidated. He said Cuba's military is at ____ readiness",
       "meaning_context": {
-        "start": 49.2,
-        "end": 90.78,
-        "text": "Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran. U.S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent",
+        "start": 54.12,
+        "end": 95.2,
+        "text": "its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Yan Kamensin Brumby reports. Taiwan is Taiwan, said President Lai, pushing back against",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 66.88,
-      "context_end": 71.7,
-      "answer": "and costly",
-      "hint": "해당 음성 구간의 표현 · A… C… (2단어)",
+      "context_start": 71.2,
+      "context_end": 75.56,
+      "answer": "full combat",
+      "hint": "해당 음성 구간의 표현 · F… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 69.44,
-      "end": 70.28
+      "start": 73.96,
+      "end": 75.0
     },
     {
-      "sentence": "Hialeah Mayor Brian Calvo, a Cuban-American, ____ city to play a",
+      "sentence": "is already an independent nation. Wang Dingyu, ____ of Taiwan's Foreign Affairs",
       "meaning_context": {
-        "start": 102.88,
-        "end": 143.62,
-        "text": "action in Cuba as he waits to see what role it will play in the event of regime change. From member station WLRN, Joshua Ceballos reports. Hialeah has the largest proportion of Cubans and Cuban-Americans of any US city, and its residents have long called for an end to the country's communist regime. Hialeah Mayor Brian Calvo, a Cuban-American, expects his city to play a role as a nexus between the US and Cuba. It's a good day. People have been waiting 68 years for something to happen with Cuba, and I think the fact that the president acted in a way that pushed forward American interests, I think, is a positive thing. Calvo says he is monitoring the situation and will advocate for free and fair elections, the release",
+        "start": 89.82,
+        "end": 130.3,
+        "text": "Yan Kamensin Brumby reports. Taiwan is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation. Wang Dingyu, senior member of Taiwan's Foreign Affairs and National Defense Committee said on social media, quote, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 120.24,
-      "context_end": 124.24,
-      "answer": "expects his",
-      "hint": "해당 음성 구간의 표현 · E… H… (2단어)",
+      "context_start": 106.64,
+      "context_end": 111.46,
+      "answer": "senior member",
+      "hint": "해당 음성 구간의 표현 · S… M… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 123.08,
-      "end": 123.56
+      "start": 109.76,
+      "end": 110.16
     },
     {
-      "sentence": "navigate uncertainty over further military escalation. Flight ____",
+      "sentence": "provided new details today about the police ____ killed",
       "meaning_context": {
-        "start": 140.3,
-        "end": 181.64,
-        "text": "and will advocate for free and fair elections, the release of political prisoners, and the end to the humanitarian crisis on the island. For NPR News, I'm Joshua Sabaios in Miami. The U.S. attack on Cuba disrupted flights across the Americas and the Caribbean today, as travelers navigate uncertainty over further military escalation. Flight cancellations have piled up at major U.S. gateways to the island, including Miami, travel to and from nearby countries including Jamaica and Mexico is also being disrupted as airlines scramble to reroute flights that could lead many travelers stranded. The disruptions come on top of severe weather and snarling flights across much of North America. U.S. stocks fell",
+        "start": 114.38,
+        "end": 155.16,
+        "text": "quote, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin. Oregon investigators provided new details today about the police shooting that killed a 26 year old woman outside a grocery store earlier this month. Oregon Public Broadcasting's Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 156.18,
-      "context_end": 161.38,
-      "answer": "cancellations have",
-      "hint": "해당 음성 구간의 표현 · C… H… (2단어)",
+      "context_start": 131.8,
+      "context_end": 135.12,
+      "answer": "shooting that",
+      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 160.56,
-      "end": 161.38
+      "start": 134.32,
+      "end": 134.94
     },
     {
-      "sentence": ",000, Israel said that it's targeting Hamas ____ militants who pose a",
+      "sentence": "Investigators said the ____ two warnings and then",
       "meaning_context": {
-        "start": 176.36,
-        "end": 216.78,
-        "text": "weather and snarling flights across much of North America. U.S. stocks fell today. You're listening to NPR News from Washington. Gaza health officials say the Palestinian death toll from the Israel-Hamas war has reached 75,000, Israel said that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week,",
+        "start": 140.5,
+        "end": 181.28,
+        "text": "Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman was rummaging in her bag and had asked the officer twice if he was armed. Investigators said the officer gave two warnings and then fired three shots. Investigators also named the officer, 25-year-old Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, Oregon. The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 193.86,
-      "context_end": 197.64,
-      "answer": "and other",
-      "hint": "해당 음성 구간의 표현 · A… O… (2단어)",
+      "context_start": 160.18,
+      "context_end": 162.5,
+      "answer": "officer gave",
+      "hint": "해당 음성 구간의 표현 · O… G… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 196.4,
-      "end": 196.74
+      "start": 160.68,
+      "end": 161.26
     },
     {
-      "sentence": "to hit the San Francisco Bay area ____",
+      "sentence": "AI ____ will testify before the",
       "meaning_context": {
-        "start": 196.02,
-        "end": 236.96,
-        "text": "Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week, with the most intense conditions starting this afternoon. for member station KQED in San Francisco, Paula Cibullo reports. The National Weather Service predicts steady showers this week with four to eight inches of rain for most Bay Area cities. High winds are expected through tomorrow afternoon with gusts of up to 45 miles per",
+        "start": 167.42,
+        "end": 208.64,
+        "text": "Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, Oregon. The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy Brennelson. U.S. stocks closed lower today. This is NPR. AI company leaders will testify before the Democratic-led House Energy and Commerce Committee in February. The committee's incoming chair, New Jersey Democrat Frank Pallone, said the witnesses include anthropics Dario Amade, Mark Zuckerberg of Meta and Elon Musk of SpaceX. Pallone says Congress is ready to deliver strong and enforceable AI guardrails. A new congressional report",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 214.36,
-      "context_end": 216.78,
-      "answer": "this week",
-      "hint": "해당 음성 구간의 표현 · T… W… (2단어)",
+      "context_start": 187.14,
+      "context_end": 189.72,
+      "answer": "company leaders",
+      "hint": "지도자들 관련 표현 · C… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 216.22,
-      "end": 216.78
+      "start": 187.78,
+      "end": 188.56
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.4,
-    "end": 108.24,
-    "transcript": "Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change.",
+    "start": 10.48,
+    "end": 108.36,
+    "transcript": "President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation.",
     "keywords": [
       {
         "label": "trump · 트럼프",
@@ -157,10 +157,32 @@
         ]
       },
       {
+        "label": "china · 중국",
+        "terms": [
+          "china",
+          "chinese",
+          "중국"
+        ]
+      },
+      {
+        "label": "taiwan · 대만",
+        "terms": [
+          "taiwan",
+          "대만"
+        ]
+      },
+      {
         "label": "president · 대통령",
         "terms": [
           "president",
           "대통령"
+        ]
+      },
+      {
+        "label": "government · 정부",
+        "terms": [
+          "government",
+          "정부"
         ]
       },
       {
@@ -172,23 +194,6 @@
           "군대",
           "군인"
         ]
-      },
-      {
-        "label": "security · 안보",
-        "terms": [
-          "security",
-          "안보",
-          "보안"
-        ]
-      },
-      {
-        "label": "attack · 공격",
-        "terms": [
-          "attack",
-          "attacks",
-          "공격",
-          "공습"
-        ]
       }
     ],
     "boundary": "reporter_handoff_estimate"
@@ -197,9 +202,9 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.4,
-      "end": 108.24,
-      "transcript": "Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change.",
+      "start": 10.48,
+      "end": 108.36,
+      "transcript": "President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -209,10 +214,32 @@
           ]
         },
         {
+          "label": "china · 중국",
+          "terms": [
+            "china",
+            "chinese",
+            "중국"
+          ]
+        },
+        {
+          "label": "taiwan · 대만",
+          "terms": [
+            "taiwan",
+            "대만"
+          ]
+        },
+        {
           "label": "president · 대통령",
           "terms": [
             "president",
             "대통령"
+          ]
+        },
+        {
+          "label": "government · 정부",
+          "terms": [
+            "government",
+            "정부"
           ]
         },
         {
@@ -224,32 +251,15 @@
             "군대",
             "군인"
           ]
-        },
-        {
-          "label": "security · 안보",
-          "terms": [
-            "security",
-            "안보",
-            "보안"
-          ]
-        },
-        {
-          "label": "attack · 공격",
-          "terms": [
-            "attack",
-            "attacks",
-            "공격",
-            "공습"
-          ]
         }
       ],
       "boundary": "reporter_handoff_estimate"
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. Outgoing U.N. Secretary General Antonio Guterres condemned this morning's U.S. strikes on Cuba, saying they were in violation of international law. The last thing our world needs is another military confrontation. The way forward must be de-escalation, dialogue, and diplomacy. Yes. The Trump administration says it bombed military facilities that contained attack drones that could threaten the U.S. The U.N. Security Council set an emergency session for tomorrow morning at Cuba's request. Meanwhile, congressional Democrats say they will take new action against President Trump's war powers when they take control of Congress next week. Incoming House Speaker Hakeem Jeffries says there is no evidence of a threat from Cuba and that Congress wasn't properly notified before the strikes. Our country is in the midst of a devastating affordability crisis, and the American people are drowning in this failed economy. The last thing that we need is military aggression against Cuba when it's time to end the reckless and costly war of choice in Iran..S. ambassador to the U.N. Mike Waltz, who's slated to become President Trump's press secretary next week, said lawmakers were notified. Secretary Rubio called all the way down the gang of eight list. not all of them answered at, you know, the middle of the night, several did. And he's looped around today with subsequent notification. That was U.N. U.N. U.S. to the U.N., Mike Waltz, talking to Fox News. mayor of Miami's largest Cuban enclave says his city is celebrating U.S. military action in Cuba as he waits to see what role it will play in the event of regime change. From member station WLRN, Joshua Ceballos reports. Hialeah has the largest proportion of Cubans and Cuban-Americans of any US city, and its residents have long called for an end to the country's communist regime. Hialeah Mayor Brian Calvo, a Cuban-American, expects his city to play a role as a nexus between the US and Cuba. It's a good day. People have been waiting 68 years for something to happen with Cuba, and I think the fact that the president acted in a way that pushed forward American interests, I think, is a positive thing. Calvo says he is monitoring the situation and will advocate for free and fair elections, the release of political prisoners, and the end to the humanitarian crisis on the island. For NPR News, I'm Joshua Sabaios in Miami. The U.S. attack on Cuba disrupted flights across the Americas and the Caribbean today, as travelers navigate uncertainty over further military escalation. Flight cancellations have piled up at major U.S. gateways to the island, including Miami, travel to and from nearby countries including Jamaica and Mexico is also being disrupted as airlines scramble to reroute flights that could lead many travelers stranded. The disruptions come on top of severe weather and snarling flights across much of North America. U.S. stocks fell today. You're listening to NPR News from Washington. Gaza health officials say the Palestinian death toll from the Israel-Hamas war has reached 75,000, Israel said that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations that include occasional attacks. The war began with the Hamas-led attack on southern Israel on October 7, 2023, which killed around 1,200 people, and in which 251 others were taken hostage. Meteorologists say heavy storms will continue to hit the San Francisco Bay area this week, with the most intense conditions starting this afternoon. for member station KQED in San Francisco, Cibullo reports. The National Weather Service predicts steady showers this week with four to eight inches of rain for most Bay Area cities. High winds are expected through tomorrow afternoon with gusts of up to 45 miles per hour in coastal areas. Carla Short is the director of San Francisco's Public Works Department. She says her biggest concern is falling trees due to oversaturated soil. just really want to people to try not to drive in the rain, drive very slowly because if a tree is blocking the road, you may not see it. The Bay Area and the Central Coast are under flood watch through Friday night. For NPR News, I'm Paula Cebullo in San Francisco. The Sri Lankan Navy rescued an elephant that swam out to sea and was struggling to remain afloat. wrote on social media that divers towed the elephant back to shore in an operation lasting about an hour. The Navy said the rescue is similar to an incident in 2017 involving an elephant that was rescued after being swept about 10 miles out to sea. I'm Rylan Barton, this is NPR News.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation. Wang Dingyu, senior member of Taiwan's Foreign Affairs and National Defense Committee said on social media, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin. Oregon investigators provided new details today about the police shooting that killed a 26 year old woman outside a grocery store earlier this month. Public Broadcasting's Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman was rummaging in her bag and had asked the officer twice if he was armed. said the officer gave two warnings and then fired three shots. Investigators also named the officer, 25-year-old Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy Brennelson. U.S. closed lower today. is NPR. AI company leaders will testify before the Democratic-led House Energy and Commerce Committee in February. The committee's incoming chair, New Jersey Democrat Frank Pallone, said the witnesses include anthropics Dario Amade, Mark Zuckerberg of Meta and Elon Musk of SpaceX. Pallone says Congress is ready to deliver strong and enforceable AI guardrails. A new congressional report looks at one organization in charge of collecting and distributing donated organs. Scott Massione from member station WYPR reports investigators looked at allegations of unethical practices that put patients at risk. The report highlights a situation where the Oregon procurement officials at the New Jersey sharing network pushed doctors to continue harvesting organs from a person whose heart had restarted. The procedure stopped, Jennifer Erickson at the Federation of American Scientists says the outcome could have been worse. What was made clear in Technicolor today is that patients are at risk as long as the New Jersey sharing network leadership is in place. They need to immediately be removed. The report states some organs did not reach the people most in need aid, and that New Jersey's sharing network employees used outdated records that identified people as donors who removed their names from the list. Lawmakers are now calling for the organization to lose its certification. For NPR News, I'm Scott Massioni. Two F-16 jets collided on the ground at Tucson International Airport today, causing fires on both aircraft. The FAA says the collision occurred after an air traffic controller instructed one F-16 to stop, and then a second one rear-ended it. The officials say crew members were undergoing medical evaluation. I'm Rylan Barton. This is NPR News from Washington. This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab.",
     "start": 0.0,
-    "end": 285.5,
+    "end": 302.8,
     "kind": "full_broadcast"
   }
 }
