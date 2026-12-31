@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, December 29 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "7pm ET, December 30 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,165 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-30T01:21:36.393287+00:00",
+  "generated_at": "2026-12-31T01:01:44.030157+00:00",
   "episode": {
-    "id": "ff188ce0-7125-4199-b194-5a37761c6612",
-    "title": "8pm ET, December 29 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/7b141bc8dd25dd730e3f538d93d52e53c153ea17971e95de8437611e68e4c8bb.mp3",
-    "date": "2026-12-30T01:12:41+00:00",
+    "id": "723aa8d3-caa5-485f-9ce5-4403f96524a8",
+    "title": "7pm ET, December 30 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9d1ef5e88b83ace4de61d8a548cb5a258887ef4088b0e0866a0d01a5e50c383a.mp3",
+    "date": "2026-12-31T00:13:18+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/c5336f71-e1cc-4c61-97d0-94dbe5714900/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=c5336f71-e1cc-4c61-97d0-94dbe5714900&feed=O9WlY7a5&t=podcast&e=nx-s1-20261229-2000-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "7b141bc8dd25dd730e3f538d93d52e53c153ea17971e95de8437611e68e4c8bb"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ffa59c98-921a-4278-b1a4-a2404a48ebca/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=ffa59c98-921a-4278-b1a4-a2404a48ebca&feed=O9WlY7a5&t=podcast&e=nx-s1-20261230-1900-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "9d1ef5e88b83ace4de61d8a548cb5a258887ef4088b0e0866a0d01a5e50c383a"
   },
   "items": [
     {
-      "sentence": "force to defend American citizens. And we'll ____ means necessary to advance",
+      "sentence": "low, but it's important to say that ____ aren't that many outspoken",
       "meaning_context": {
-        "start": 5.3,
-        "end": 46.48,
-        "text": "every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. The United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. Some military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U",
+        "start": 13.34,
+        "end": 54.3,
+        "text": "speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 22.14,
-      "context_end": 28.34,
-      "answer": "use whatever",
-      "hint": "해당 음성 구간의 표현 · U… W… (2단어)",
+      "context_start": 31.1,
+      "context_end": 35.24,
+      "answer": "there just",
+      "hint": "해당 음성 구간의 표현 · T… J… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 25.74,
-      "end": 26.46
+      "start": 33.4,
+      "end": 33.8
     },
     {
-      "sentence": "For Cuba's part, its ambassador, Ernesto Soberon, ____ that his country has",
+      "sentence": "under National Park Service protection. The Tulsa ____ it took place had",
       "meaning_context": {
-        "start": 36.24,
-        "end": 76.72,
-        "text": "Some military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote,",
+        "start": 41.32,
+        "end": 82.26,
+        "text": "of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 52.36,
-      "context_end": 58.1,
-      "answer": "strongly denied",
-      "hint": "해당 음성 구간의 표현 · S… D… (2단어)",
+      "context_start": 58.64,
+      "context_end": 62.78,
+      "answer": "neighborhood where",
+      "hint": "해당 음성 구간의 표현 · N… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 55.92,
-      "end": 56.82
+      "start": 61.38,
+      "end": 62.08
     },
     {
-      "sentence": "intimidated. He said Cuba's military is at ____ readiness",
+      "sentence": "insurance companies think twice about covering them, ____ patients in a tough",
       "meaning_context": {
-        "start": 54.12,
-        "end": 95.2,
-        "text": "its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Yan Kamensin Brumby reports. Taiwan is Taiwan, said President Lai, pushing back against",
+        "start": 96.22,
+        "end": 137.44,
+        "text": "says that's good news for a lot of patients. It is exciting to see a high number like 61, but we also have to remember that the median price of new drugs is over $200,000 per year or at list prices. High drug prices can make insurance companies think twice about covering them, which puts patients in a tough position. Pharmaceutical companies sometimes offer patient assistance, so it's always a good idea to see if they can help. Sydney Lupkin, NPR News. Instead of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 71.2,
-      "context_end": 75.56,
-      "answer": "full combat",
-      "hint": "해당 음성 구간의 표현 · F… C… (2단어)",
+      "context_start": 113.8,
+      "context_end": 118.12,
+      "answer": "which puts",
+      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 73.96,
-      "end": 75.0
+      "start": 116.36,
+      "end": 117.08
     },
     {
-      "sentence": "is already an independent nation. Wang Dingyu, ____ of Taiwan's Foreign Affairs",
+      "sentence": "weather system is partly driven by the ____ that El Nino",
       "meaning_context": {
-        "start": 89.82,
-        "end": 130.3,
-        "text": "Yan Kamensin Brumby reports. Taiwan is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation. Wang Dingyu, senior member of Taiwan's Foreign Affairs and National Defense Committee said on social media, quote, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin.",
+        "start": 132.76,
+        "end": 173.38,
+        "text": "A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 106.64,
-      "context_end": 111.46,
-      "answer": "senior member",
-      "hint": "해당 음성 구간의 표현 · S… M… (2단어)",
+      "context_start": 150.22,
+      "context_end": 154.22,
+      "answer": "higher temperatures",
+      "hint": "해당 음성 구간의 표현 · H… T… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 109.76,
-      "end": 110.16
+      "start": 152.6,
+      "end": 153.48
     },
     {
-      "sentence": "provided new details today about the police ____ killed",
+      "sentence": "time since its founding in 1890, no ____ has",
       "meaning_context": {
-        "start": 114.38,
-        "end": 155.16,
-        "text": "quote, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin. Oregon investigators provided new details today about the police shooting that killed a 26 year old woman outside a grocery store earlier this month. Oregon Public Broadcasting's Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman",
+        "start": 163.98,
+        "end": 204.52,
+        "text": "Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Scott Newman, NPR News. And organizers have postponed the Rose Bowl Parade on New Year's Day in Pasadena, California due to severe weather. The first time since its founding in 1890, no new date has been set. It's NPR. Mining company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 131.8,
-      "context_end": 135.12,
-      "answer": "shooting that",
-      "hint": "해당 음성 구간의 표현 · S… T… (2단어)",
+      "context_start": 181.3,
+      "context_end": 184.68,
+      "answer": "new date",
+      "hint": "해당 음성 구간의 표현 · N… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 134.32,
-      "end": 134.94
+      "start": 183.82,
+      "end": 184.44
     },
     {
-      "sentence": "Investigators said the ____ two warnings and then",
+      "sentence": "funds aim to provide immediate support to ____ and individuals impacted",
       "meaning_context": {
-        "start": 140.5,
-        "end": 181.28,
-        "text": "Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman was rummaging in her bag and had asked the officer twice if he was armed. Investigators said the officer gave two warnings and then fired three shots. Investigators also named the officer, 25-year-old Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, Oregon. The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy",
+        "start": 187.72,
+        "end": 229.5,
+        "text": "company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country in recent history. The funds aim to provide immediate support to farmers, businesses, and individuals impacted by the spills. The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans'",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 160.18,
-      "context_end": 162.5,
-      "answer": "officer gave",
-      "hint": "해당 음성 구간의 표현 · O… G… (2단어)",
+      "context_start": 206.2,
+      "context_end": 210.28,
+      "answer": "farmers businesses",
+      "hint": "해당 음성 구간의 표현 · F… B… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 160.68,
-      "end": 161.26
+      "start": 208.14,
+      "end": 209.0
     },
     {
-      "sentence": "AI ____ will testify before the",
+      "sentence": "that Virginia Evans' debut novel, The Correspondent, ____ either in the top",
       "meaning_context": {
-        "start": 167.42,
-        "end": 208.64,
-        "text": "Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, Oregon. The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy Brennelson. U.S. stocks closed lower today. This is NPR. AI company leaders will testify before the Democratic-led House Energy and Commerce Committee in February. The committee's incoming chair, New Jersey Democrat Frank Pallone, said the witnesses include anthropics Dario Amade, Mark Zuckerberg of Meta and Elon Musk of SpaceX. Pallone says Congress is ready to deliver strong and enforceable AI guardrails. A new congressional report",
+        "start": 211.84,
+        "end": 252.02,
+        "text": "The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans' debut novel, The Correspondent, was consistently either in the top spot or somewhere near it. It's an epistolarian novel about a woman in her 70s writing letters to her friends, family, and strangers, and it was a word of mouth hit when it was published in 2025. Besides word of mouth, major screen adaptations fueled a rise in checkouts for books such as heated rivalry,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 187.14,
-      "context_end": 189.72,
-      "answer": "company leaders",
-      "hint": "지도자들 관련 표현 · C… L… (2단어)",
+      "context_start": 228.36,
+      "context_end": 233.48,
+      "answer": "was consistently",
+      "hint": "해당 음성 구간의 표현 · W… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 187.78,
-      "end": 188.56
+      "start": 231.48,
+      "end": 232.22
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.48,
-    "end": 108.36,
-    "transcript": "President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation.",
+    "start": 10.3,
+    "end": 98.06,
+    "transcript": "Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "china · 중국",
-        "terms": [
-          "china",
-          "chinese",
-          "중국"
-        ]
-      },
-      {
-        "label": "taiwan · 대만",
-        "terms": [
-          "taiwan",
-          "대만"
         ]
       },
       {
@@ -186,13 +171,15 @@
         ]
       },
       {
-        "label": "military · 군사",
+        "label": "killed · 사망",
         "terms": [
-          "military",
-          "troops",
-          "군사",
-          "군대",
-          "군인"
+          "killed",
+          "dead",
+          "death",
+          "deaths",
+          "사망",
+          "숨졌",
+          "사살"
         ]
       }
     ],
@@ -202,30 +189,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.48,
-      "end": 108.36,
-      "transcript": "President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation.",
+      "start": 10.3,
+      "end": 98.06,
+      "transcript": "Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "china · 중국",
-          "terms": [
-            "china",
-            "chinese",
-            "중국"
-          ]
-        },
-        {
-          "label": "taiwan · 대만",
-          "terms": [
-            "taiwan",
-            "대만"
           ]
         },
         {
@@ -243,13 +215,32 @@
           ]
         },
         {
-          "label": "military · 군사",
+          "label": "killed · 사망",
           "terms": [
-            "military",
-            "troops",
-            "군사",
-            "군대",
-            "군인"
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
+          ]
+        }
+      ],
+      "boundary": "reporter_handoff_estimate"
+    },
+    {
+      "kind": "keyword_rubric",
+      "article": 2,
+      "start": 126.06,
+      "end": 175.3,
+      "transcript": "of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Newman, NPR News.",
+      "keywords": [
+        {
+          "label": "climate · 기후",
+          "terms": [
+            "climate",
+            "기후"
           ]
         }
       ],
@@ -257,9 +248,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Rylan Barton. President Trump today defended the U.S. strike on Cuba during a news conference with leaders of several Latin American countries. United States will never seek permission to defend itself, and we will never apologize for using force to defend American citizens. And we'll use whatever means necessary to advance our new and strengthened Monroe Doctrine and ensure a hemisphere that's free from foreign enemies and adversaries. military experts have questioned whether the drones targeted by the strikes posed an imminent threat to the U.S. Trump downplayed the severity of the attack, saying there were no deaths. Earlier today, the U.N. Security Council took no action during an emergency meeting about the strike, and P.R.S. Kerry Khan has more. For Cuba's part, its ambassador, Ernesto Soberon, strongly denied that his country has an offensive arsenal, but he added Cuba will never, quote, relinquish its sovereign right to defend itself. And we don't like to be threatened and we don't like to be intimidated. He said Cuba's military is at full combat readiness and, quote, ready to fight until victory or if necessary, death, he added. NPR's Kerry Khan reporting, Taiwan's president pushed back against President Trump's recent suggestion that the independently governed island was part of China. Kamensin Brumby reports. is Taiwan, said President Lai, pushing back against multiple suggestions by President Trump in recent weeks that Taiwan is a part of China. Beijing claims Taiwan a democratic island with its own government, military and economy as its own. Taiwan said it is already an independent nation. Wang Dingyu, senior member of Taiwan's Foreign Affairs and National Defense Committee said on social media, President Trump got it wrong, adding that Taiwan is not a part of China. The comments come as new polling data from the Chicago Council on Global Affairs released this week shows American support for U.S. involvement in a China-Taiwan conflict has fallen. For NPI News, I'm Jan Kamentenbrin. Oregon investigators provided new details today about the police shooting that killed a 26 year old woman outside a grocery store earlier this month. Public Broadcasting's Troy Brennelson reports. The Oregon State Police say Katie Timmerman was not armed when the Burns Police Department officer shot and killed her in a grocery store parking lot on December 15th. They said the incident was captured on the officer's body camera. They say Timmerman was rummaging in her bag and had asked the officer twice if he was armed. said the officer gave two warnings and then fired three shots. Investigators also named the officer, 25-year-old Dustin Beers, who obtained his official police certification two years ago. Beers is the son of a city councilor in nearby Heinz, The Heinz city government stated it has no role in the investigation. For NPR News, I'm Troy Brennelson. U.S. closed lower today. is NPR. AI company leaders will testify before the Democratic-led House Energy and Commerce Committee in February. The committee's incoming chair, New Jersey Democrat Frank Pallone, said the witnesses include anthropics Dario Amade, Mark Zuckerberg of Meta and Elon Musk of SpaceX. Pallone says Congress is ready to deliver strong and enforceable AI guardrails. A new congressional report looks at one organization in charge of collecting and distributing donated organs. Scott Massione from member station WYPR reports investigators looked at allegations of unethical practices that put patients at risk. The report highlights a situation where the Oregon procurement officials at the New Jersey sharing network pushed doctors to continue harvesting organs from a person whose heart had restarted. The procedure stopped, Jennifer Erickson at the Federation of American Scientists says the outcome could have been worse. What was made clear in Technicolor today is that patients are at risk as long as the New Jersey sharing network leadership is in place. They need to immediately be removed. The report states some organs did not reach the people most in need aid, and that New Jersey's sharing network employees used outdated records that identified people as donors who removed their names from the list. Lawmakers are now calling for the organization to lose its certification. For NPR News, I'm Scott Massioni. Two F-16 jets collided on the ground at Tucson International Airport today, causing fires on both aircraft. The FAA says the collision occurred after an air traffic controller instructed one F-16 to stop, and then a second one rear-ended it. The officials say crew members were undergoing medical evaluation. I'm Rylan Barton. This is NPR News from Washington. This message comes from Schwab. At Schwab, you can get everything from self-directed investing to full-service wealth management all in one place. No matter your investing goal, life stage, amount to invest, or know-how, you can invest your way with Schwab.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients. It is exciting to see a high number like 61, but we also have to remember that the median price of new drugs is over $200,000 per year or at list prices. High drug prices can make insurance companies think twice about covering them, which puts patients in a tough position. companies sometimes offer patient assistance, so it's always a good idea to see if they can help. Sydney Lupkin, NPR News. of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Newman, NPR News. And organizers have postponed the Rose Bowl Parade on New Year's Day in Pasadena, California due to severe weather. The first time since its founding in 1890, no new date has been set. It's NPR. Mining company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country in recent history. The funds aim to provide immediate support to farmers, businesses, and individuals impacted by the spills. The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans' debut novel, The Correspondent, was consistently either in the top spot or somewhere near it. It's an epistolarian novel about a woman in her 70s writing letters to her friends, family, and strangers, and it was a word of mouth hit when it was published in 2025. Besides word of mouth, major screen adaptations fueled a rise in checkouts for books such as heated rivalry, Rachel Reed's hockey romance novel, and Project Hail Mary, sci-fi novel by Andy Weir. Libraries also reported a rise in digital checkouts, you know, audiobooks and ebooks. Those are now an integral part of their offerings. Andrew Limbong, NPR News. Some European airports are opening their doors and parking lots to pets and their owners on New Year's Eve, offering a quiet refuge from fireworks that often spook animals. Fireworks are banned around airports for safety reasons, making them a safe haven for the animals. I'm Rylan Barton. In Washington, this is NPR News.",
     "start": 0.0,
-    "end": 302.8,
+    "end": 285.94,
     "kind": "full_broadcast"
   }
 }
