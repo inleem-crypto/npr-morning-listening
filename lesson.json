@@ -1,5 +1,5 @@
 {
-  "title": "7pm ET, December 30 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, December 31 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,150 +10,157 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2026-12-31T01:01:44.030157+00:00",
+  "generated_at": "2027-01-01T01:25:07.545756+00:00",
   "episode": {
-    "id": "723aa8d3-caa5-485f-9ce5-4403f96524a8",
-    "title": "7pm ET, December 30 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/9d1ef5e88b83ace4de61d8a548cb5a258887ef4088b0e0866a0d01a5e50c383a.mp3",
-    "date": "2026-12-31T00:13:18+00:00",
+    "id": "e61873c8-e26f-443a-ba97-5191a7c5f1df",
+    "title": "8pm ET, December 31 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/a391bb9eadbc05da37e2beb168bc79be4910db285538269237fe10ad1686b0ad.mp3",
+    "date": "2027-01-01T01:09:53+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/ffa59c98-921a-4278-b1a4-a2404a48ebca/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=ffa59c98-921a-4278-b1a4-a2404a48ebca&feed=O9WlY7a5&t=podcast&e=nx-s1-20261230-1900-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "9d1ef5e88b83ace4de61d8a548cb5a258887ef4088b0e0866a0d01a5e50c383a"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/001032cb-3599-408f-8d1c-81207290e3ed/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=001032cb-3599-408f-8d1c-81207290e3ed&feed=O9WlY7a5&t=podcast&e=nx-s1-20261231-2000-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "a391bb9eadbc05da37e2beb168bc79be4910db285538269237fe10ad1686b0ad"
   },
   "items": [
     {
-      "sentence": "low, but it's important to say that ____ aren't that many outspoken",
+      "sentence": "have closely interwoven supply chains. They have ____",
       "meaning_context": {
-        "start": 13.34,
-        "end": 54.3,
-        "text": "speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument.",
+        "start": 19.88,
+        "end": 60.68,
+        "text": "from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. Parts cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, additional tariffs could lead to",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 31.1,
-      "context_end": 35.24,
-      "answer": "there just",
-      "hint": "해당 음성 구간의 표현 · T… J… (2단어)",
+      "context_start": 37.42,
+      "context_end": 40.66,
+      "answer": "for decades",
+      "hint": "해당 음성 구간의 표현 · F… D… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 33.4,
-      "end": 33.8
+      "start": 40.18,
+      "end": 40.66
     },
     {
-      "sentence": "under National Park Service protection. The Tulsa ____ it took place had",
+      "sentence": "vehicles getting made in Canada, and it ____ limit the supply of",
       "meaning_context": {
-        "start": 41.32,
-        "end": 82.26,
-        "text": "of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61",
+        "start": 43.16,
+        "end": 83.68,
+        "text": "as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, additional tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News. President Trump says the EPA administrator will also now be the acting U.S. ambassador to the United Nations. The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 58.64,
-      "context_end": 62.78,
-      "answer": "neighborhood where",
-      "hint": "해당 음성 구간의 표현 · N… W… (2단어)",
+      "context_start": 61.18,
+      "context_end": 64.7,
+      "answer": "could also",
+      "hint": "해당 음성 구간의 표현 · C… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 61.38,
-      "end": 62.08
+      "start": 63.2,
+      "end": 63.62
     },
     {
-      "sentence": "insurance companies think twice about covering them, ____ patients in a tough",
+      "sentence": "U.S. and its outgoing Ambassador Waltz ____ at odds with other",
       "meaning_context": {
-        "start": 96.22,
-        "end": 137.44,
-        "text": "says that's good news for a lot of patients. It is exciting to see a high number like 61, but we also have to remember that the median price of new drugs is over $200,000 per year or at list prices. High drug prices can make insurance companies think twice about covering them, which puts patients in a tough position. Pharmaceutical companies sometimes offer patient assistance, so it's always a good idea to see if they can help. Sydney Lupkin, NPR News. Instead of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and",
+        "start": 99.52,
+        "end": 140.38,
+        "text": "Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 113.8,
-      "context_end": 118.12,
-      "answer": "which puts",
-      "hint": "해당 음성 구간의 표현 · W… P… (2단어)",
+      "context_start": 117.28,
+      "context_end": 121.14,
+      "answer": "were often",
+      "hint": "해당 음성 구간의 표현 · W… O… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 116.36,
-      "end": 117.08
+      "start": 119.1,
+      "end": 119.8
     },
     {
-      "sentence": "weather system is partly driven by the ____ that El Nino",
+      "sentence": "can be. Futterman says the Sierra Nevadas ____ had major snowfall so",
       "meaning_context": {
-        "start": 132.76,
-        "end": 173.38,
-        "text": "A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow.",
+        "start": 145.58,
+        "end": 184.4,
+        "text": "the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is as ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. Ohio and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio. The train was carrying hazardous materials, including vinyl chloride. You're listening to NPR News.",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 150.22,
-      "context_end": 154.22,
-      "answer": "higher temperatures",
-      "hint": "해당 음성 구간의 표현 · H… T… (2단어)",
+      "context_start": 162.74,
+      "context_end": 167.48,
+      "answer": "have already",
+      "hint": "해당 음성 구간의 표현 · H… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 152.6,
-      "end": 153.48
+      "start": 165.72,
+      "end": 166.12
     },
     {
-      "sentence": "time since its founding in 1890, no ____ has",
+      "sentence": "says the preservation of the Greenwood neighborhood, ____ as Black Wall Street,",
       "meaning_context": {
-        "start": 163.98,
-        "end": 204.52,
-        "text": "Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Scott Newman, NPR News. And organizers have postponed the Rose Bowl Parade on New Year's Day in Pasadena, California due to severe weather. The first time since its founding in 1890, no new date has been set. It's NPR. Mining company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country",
+        "start": 182.2,
+        "end": 222.36,
+        "text": "You're listening to NPR News. President Trump has signed legislation establishing the site of the 1921 Tulsa Race Massacre as a national monument. Dan Potter with members stationed KWGS in Tulsa says the preservation of the Greenwood neighborhood, also known as Black Wall Street, is the culmination of a multi-year bipartisan effort. Oklahoma Republican Senator James Langford and New Jersey Democratic Senator Cory Booker worked together for three years on a bill to get the special designation. When the Senate passed it in early December, Langford was overjoyed. Greenwood finally, finally has",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 181.3,
-      "context_end": 184.68,
-      "answer": "new date",
-      "hint": "해당 음성 구간의 표현 · N… D… (2단어)",
+      "context_start": 198.36,
+      "context_end": 203.24,
+      "answer": "also known",
+      "hint": "해당 음성 구간의 표현 · A… K… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 183.82,
-      "end": 184.44
+      "start": 201.68,
+      "end": 202.18
     },
     {
-      "sentence": "funds aim to provide immediate support to ____ and individuals impacted",
+      "sentence": "historic Route 66 has finally crossed the ____",
       "meaning_context": {
-        "start": 187.72,
-        "end": 229.5,
-        "text": "company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country in recent history. The funds aim to provide immediate support to farmers, businesses, and individuals impacted by the spills. The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans'",
+        "start": 230.82,
+        "end": 271.5,
+        "text": "-member commission, including at least seven descendants of people who lived or worked in Greenwood when the massacre happened, will guide the development and management of the National Monument. For NPR News, I'm Dan Potter, Tulsa. Danielle Pletka Federal legislation aimed at recognizing and preserving historic Route 66 has finally crossed the finish line. President Trump has signed a bill designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 206.2,
-      "context_end": 210.28,
-      "answer": "farmers businesses",
-      "hint": "해당 음성 구간의 표현 · F… B… (2단어)",
+      "context_start": 247.62,
+      "context_end": 251.36,
+      "answer": "finish line",
+      "hint": "해당 음성 구간의 표현 · F… L… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 208.14,
-      "end": 209.0
+      "start": 250.86,
+      "end": 251.36
     },
     {
-      "sentence": "that Virginia Evans' debut novel, The Correspondent, ____ either in the top",
+      "sentence": "During World War II, it was a ____ route, and later it",
       "meaning_context": {
-        "start": 211.84,
-        "end": 252.02,
-        "text": "The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans' debut novel, The Correspondent, was consistently either in the top spot or somewhere near it. It's an epistolarian novel about a woman in her 70s writing letters to her friends, family, and strangers, and it was a word of mouth hit when it was published in 2025. Besides word of mouth, major screen adaptations fueled a rise in checkouts for books such as heated rivalry,",
+        "start": 253.56,
+        "end": 294.82,
+        "text": "designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great Depression. During World War II, it was a vital supply route, and later it became a symbol of the American road trip. I'm Linda Kenyon, NPR News, in Washington. This message comes from Prolon. Want to look and feel your best this winter? Prolon's five-day fasting mimicking diet is a clinically developed",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 228.36,
-      "context_end": 233.48,
-      "answer": "was consistently",
-      "hint": "해당 음성 구간의 표현 · W… C… (2단어)",
+      "context_start": 272.72,
+      "context_end": 276.54,
+      "answer": "vital supply",
+      "hint": "해당 음성 구간의 표현 · V… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 231.48,
-      "end": 232.22
+      "start": 274.14,
+      "end": 274.8
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 10.3,
-    "end": 98.06,
-    "transcript": "Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients.",
+    "start": 12.1,
+    "end": 70.44,
+    "transcript": "In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
+        ]
+      },
+      {
+        "label": "trade · 무역",
+        "terms": [
+          "trade",
+          "무역"
         ]
       },
       {
@@ -164,22 +171,20 @@
         ]
       },
       {
-        "label": "government · 정부",
+        "label": "prices · 물가",
         "terms": [
-          "government",
-          "정부"
+          "prices",
+          "price",
+          "물가",
+          "가격"
         ]
       },
       {
-        "label": "killed · 사망",
+        "label": "tariffs · 관세",
         "terms": [
-          "killed",
-          "dead",
-          "death",
-          "deaths",
-          "사망",
-          "숨졌",
-          "사살"
+          "tariffs",
+          "tariff",
+          "관세"
         ]
       }
     ],
@@ -189,15 +194,22 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 10.3,
-      "end": 98.06,
-      "transcript": "Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients.",
+      "start": 12.1,
+      "end": 70.44,
+      "transcript": "In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
+          ]
+        },
+        {
+          "label": "trade · 무역",
+          "terms": [
+            "trade",
+            "무역"
           ]
         },
         {
@@ -208,22 +220,20 @@
           ]
         },
         {
-          "label": "government · 정부",
+          "label": "prices · 물가",
           "terms": [
-            "government",
-            "정부"
+            "prices",
+            "price",
+            "물가",
+            "가격"
           ]
         },
         {
-          "label": "killed · 사망",
+          "label": "tariffs · 관세",
           "terms": [
-            "killed",
-            "dead",
-            "death",
-            "deaths",
-            "사망",
-            "숨졌",
-            "사살"
+            "tariffs",
+            "tariff",
+            "관세"
           ]
         }
       ],
@@ -232,15 +242,39 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 126.06,
-      "end": 175.3,
-      "transcript": "of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Newman, NPR News.",
+      "start": 77.34,
+      "end": 176.04,
+      "transcript": "The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media True Social, said that Lee Zeldin, who also currently heads the Environmental Protection Agency, will fill in at the United Nations. Zeldin steps in as acting ambassador, as outgoing ambassador Mike Walt starts his new job as White House press secretary this week. Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California. Some intersections today have been flooded. Some drivers who unwisely tried to go through the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio.",
       "keywords": [
         {
-          "label": "climate · 기후",
+          "label": "trump · 트럼프",
           "terms": [
-            "climate",
-            "기후"
+            "trump",
+            "트럼프"
+          ]
+        },
+        {
+          "label": "ukraine · 우크라이나",
+          "terms": [
+            "ukraine",
+            "우크라이나"
+          ]
+        },
+        {
+          "label": "security · 안보",
+          "terms": [
+            "security",
+            "안보",
+            "보안"
+          ]
+        },
+        {
+          "label": "prices · 물가",
+          "terms": [
+            "prices",
+            "price",
+            "물가",
+            "가격"
           ]
         }
       ],
@@ -248,9 +282,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. from NPR News in Washington, I'm Rylan Barton. Human rights groups say the Cuban government is cracking down on those speaking out against it. NPR's Kerry Kahn reports this comes after the U.S. struck a naval shipyard in Havana. Rights groups say they believe as many as eight dissidents and religious activists have been arrested so far. And that's according to a group known as Kuberlex and another Houstisia 11J. That number may seem low, but it's important to say that there just aren't that many outspoken dissidents left on the island. Many fled or were forced into exile after protests erupted in July of 2021 and the subsequent harsh government crackdown for those protests. NPR's Kerry Kahn reporting, President Trump has designated the site of the 1921 Tulsa a race massacre in Oklahoma as a national monument. It puts the location of one of the most horrific outbreaks of racial violence in the U.S. under National Park Service protection. The Tulsa neighborhood where it took place had become known as Black Wall Street because of the thriving black-owned businesses located there. White mobs looted and burned buildings over two days. Dozens of people were killed. This year, the FDA approved a record number of novel drugs whose active ingredient hadn't before been approved. NPR's Sydney Lupkin has more. The FDA approved 61 novel drugs this year, including treatments for various cancers, Parkinson's, and rare diseases. Two of the novel drugs, foundeo and glemwe, treat obesity. Dr. Feldman, who directs the Pharmaceutical Policy and Outcomes Lab at UCLA, says that's good news for a lot of patients. It is exciting to see a high number like 61, but we also have to remember that the median price of new drugs is over $200,000 per year or at list prices. High drug prices can make insurance companies think twice about covering them, which puts patients in a tough position. companies sometimes offer patient assistance, so it's always a good idea to see if they can help. Sydney Lupkin, NPR News. of New Year's merriment, some Californians will be cleaning up from flooding or digging out of snow. NPR's Scott Newman reports. A massive winter storm is bringing high winds and powerful coastal surf to California, and that's likely to get worse over the New Year's holiday. It's already caused heavy flooding in the San Francisco Bay area. John Fasulo, a climate scientist with the National Center for Atmospheric Research in Boulder, Colorado, says the weather system is partly driven by the higher temperatures that El Nino brings. They change atmospheric circulation. So this steers some of the storms towards the southern half of the U.S. that would normally go more toward the north. Forecasters are warning that the heavy rainfall will continue, extending as far south as Los Angeles, and that the Sierra Nevada region could see as much as a foot of snow. Newman, NPR News. And organizers have postponed the Rose Bowl Parade on New Year's Day in Pasadena, California due to severe weather. The first time since its founding in 1890, no new date has been set. It's NPR. Mining company Anglo-American has announced a $100 million fund to support those affected by toxic discharges from Chile's Alos Bronces copper mine. The recent contamination of the Mapocho River in the capital Santiago has been called the worst environmental disaster in the South American country in recent history. The funds aim to provide immediate support to farmers, businesses, and individuals impacted by the spills. The novel The Correspondent by Virginia Evans is one of the most checked out books from libraries in 2026. NPR's Andrew Limbong has more on this year's most popular library books. NPR reached out to several of the biggest library systems around the country, in New York, Arizona, California, and more, and found that Virginia Evans' debut novel, The Correspondent, was consistently either in the top spot or somewhere near it. It's an epistolarian novel about a woman in her 70s writing letters to her friends, family, and strangers, and it was a word of mouth hit when it was published in 2025. Besides word of mouth, major screen adaptations fueled a rise in checkouts for books such as heated rivalry, Rachel Reed's hockey romance novel, and Project Hail Mary, sci-fi novel by Andy Weir. Libraries also reported a rise in digital checkouts, you know, audiobooks and ebooks. Those are now an integral part of their offerings. Andrew Limbong, NPR News. Some European airports are opening their doors and parking lots to pets and their owners on New Year's Eve, offering a quiet refuge from fireworks that often spook animals. Fireworks are banned around airports for safety reasons, making them a safe haven for the animals. I'm Rylan Barton. In Washington, this is NPR News.",
+    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lyndi Kenyon. In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News. President Trump says the EPA administrator will also now be the acting U.S. ambassador to the United Nations. The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media True Social, said that Lee Zeldin, who also currently heads the Environmental Protection Agency, will fill in at the United Nations. Zeldin steps in as acting ambassador, as outgoing ambassador Mike Walt starts his new job as White House press secretary this week. Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California. Some intersections today have been flooded. Some drivers who unwisely tried to go through the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio. The train was carrying hazardous materials, including vinyl chloride. You're listening to NPR News. President Trump has signed legislation establishing the site of the 1921 Tulsa Race Massacre as a national monument. Potter with members stationed KWGS in Tulsa says the preservation of the Greenwood neighborhood, also known as Black Wall Street, is the culmination of a multi-year bipartisan effort. Oklahoma Republican Senator James Langford and New Jersey Democratic Senator Cory Booker worked together for three years on a bill to get the special designation. When the Senate passed it in early December, Langford was overjoyed. Greenwood finally, finally has that designation. armed white mob attacked the black community that lived in Greenwood more than 100 years ago, killing as many as 300 people. An 11-member commission, including at least seven descendants of people who lived or worked in Greenwood when the massacre happened, will guide the development and management of the National Monument. For NPR News, I'm Dan Potter, Tulsa. Danielle Federal legislation aimed at recognizing and preserving historic Route 66 has finally crossed the finish line. President Trump has signed a bill designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great Depression. During World War II, it was a vital supply route, and later it became a symbol of the American road trip. I'm Linda Kenyon, NPR News, in Washington. This message comes from Prolon. Want to look and feel your best this winter? Prolon's five-day fasting mimicking diet is a clinically developed nutrition program with the goal of promoting fat loss while protecting lean body mass. Developed at USC's Longevity Institute, it aims to assist the body in entering a fasting-like state that helps reset metabolism, target visceral fat, and support healthy metabolic markers. Get 15% off, plus a bonus gift, when you subscribe at prolonlife.com slash NPR.",
     "start": 0.0,
-    "end": 285.94,
+    "end": 315.42,
     "kind": "full_broadcast"
   }
 }
