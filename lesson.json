@@ -1,5 +1,5 @@
 {
-  "title": "8pm ET, December 31 | The latest headlines from NPR · 자동 딕테이션",
+  "title": "8pm ET, January 01 | The latest headlines from NPR · 자동 딕테이션",
   "kind": "auto_transcribed",
   "generator_version": 15,
   "verified": false,
@@ -10,157 +10,150 @@
     "human_verified": false
   },
   "sourceNote": "문제를 만들 때 사용한 고정 음원을 재생합니다. 빈칸 앞뒤 영어 지문과 2단어 정답을 두 음성인식 모델이 비교했습니다. 자동 전사이므로 오류가 있을 수 있습니다.",
-  "generated_at": "2027-01-01T01:25:07.545756+00:00",
+  "generated_at": "2027-01-02T01:13:24.693096+00:00",
   "episode": {
-    "id": "e61873c8-e26f-443a-ba97-5191a7c5f1df",
-    "title": "8pm ET, December 31 | The latest headlines from NPR",
-    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/a391bb9eadbc05da37e2beb168bc79be4910db285538269237fe10ad1686b0ad.mp3",
-    "date": "2027-01-01T01:09:53+00:00",
+    "id": "53c766fa-3707-48e8-a87b-2f2d3a9dfe24",
+    "title": "8pm ET, January 01 | The latest headlines from NPR",
+    "audioURL": "https://inleem-crypto.github.io/npr-morning-listening/media/adadab7418ef5e245053c04808e2fa23b5837d437998af856d4b8939a9007f04.mp3",
+    "date": "2027-01-02T01:09:59+00:00",
     "link": "https://www.npr.org/podcasts/500005/npr-news-now",
     "via": "문제 생성에 사용한 고정 음원",
-    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/001032cb-3599-408f-8d1c-81207290e3ed/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=001032cb-3599-408f-8d1c-81207290e3ed&feed=O9WlY7a5&t=podcast&e=nx-s1-20261231-2000-long&p=500005&d=280&size=4586729",
-    "audio_sha256": "a391bb9eadbc05da37e2beb168bc79be4910db285538269237fe10ad1686b0ad"
+    "sourceAudioURL": "https://prfx.byspotify.com/e/play.podtrac.com/npr-500005/npr.simplecastaudio.com/368f8510-314e-46f1-8d26-5b87ed6ab6eb/episodes/237e984b-643c-4ba2-b85f-20be5e98ac5b/audio/128/default.mp3?awCollectionId=368f8510-314e-46f1-8d26-5b87ed6ab6eb&awEpisodeId=237e984b-643c-4ba2-b85f-20be5e98ac5b&feed=O9WlY7a5&t=podcast&e=nx-s1-20270101-2000-long&p=500005&d=280&size=4586729",
+    "audio_sha256": "adadab7418ef5e245053c04808e2fa23b5837d437998af856d4b8939a9007f04"
   },
   "items": [
     {
-      "sentence": "have closely interwoven supply chains. They have ____",
+      "sentence": "rarely been seen in the modern-day ____ Trump",
       "meaning_context": {
-        "start": 19.88,
-        "end": 60.68,
-        "text": "from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. Parts cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, additional tariffs could lead to",
+        "start": 12.6,
+        "end": 54.1,
+        "text": "Israeli military say they've resumed strikes on Iran tonight. It's the most extensive assault on Iran since July last year. NPR's Hadil El-Shalji reports explosions were heard across Iran. In a social media post, President Trump said he had ordered the strikes quote the likes of which has rarely been seen in the modern-day military era. Trump said the strikes were in reaction to quote Iran's brazen conduct. A U.S. official not authorized to speak publicly told NPR that the military strikes underway were Israeli-led and U.S. assisted and were targeting what they called dual-use facilities. Iranian state media said that explosions were heard in Tehran and air defense",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 37.42,
-      "context_end": 40.66,
-      "answer": "for decades",
-      "hint": "해당 음성 구간의 표현 · F… D… (2단어)",
+      "context_start": 30.7,
+      "context_end": 34.6,
+      "answer": "military era",
+      "hint": "군의 관련 표현 · M… E… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 40.18,
-      "end": 40.66
+      "start": 32.74,
+      "end": 33.88
     },
     {
-      "sentence": "vehicles getting made in Canada, and it ____ limit the supply of",
+      "sentence": "of missiles at Israel where air-raid ____ sounded.",
       "meaning_context": {
-        "start": 43.16,
-        "end": 83.68,
-        "text": "as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, additional tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News. President Trump says the EPA administrator will also now be the acting U.S. ambassador to the United Nations. The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media",
+        "start": 39.74,
+        "end": 80.76,
+        "text": "authorized to speak publicly told NPR that the military strikes underway were Israeli-led and U.S. assisted and were targeting what they called dual-use facilities. Iranian state media said that explosions were heard in Tehran and air defense systems were activated there. It said that Iran had launched a wave of missiles at Israel where air-raid sirens were sounded. Hadil Al-Shalji, NPR News, Istanbul. Meanwhile, incoming House Speaker Hakeem Jeffries says on social media, House Democrats will advance binding legislation to end the war in Iran early next week. Cuban officials continue to insist a warehouse bombed by U.S. airstrikes contained only defensive drones. They gave journalists a",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 61.18,
-      "context_end": 64.7,
-      "answer": "could also",
-      "hint": "해당 음성 구간의 표현 · C… A… (2단어)",
+      "context_start": 57.84,
+      "context_end": 61.2,
+      "answer": "sirens were",
+      "hint": "해당 음성 구간의 표현 · S… W… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 63.2,
-      "end": 63.62
+      "start": 60.08,
+      "end": 60.76
     },
     {
-      "sentence": "U.S. and its outgoing Ambassador Waltz ____ at odds with other",
+      "sentence": "defensive uses only. President Trump insists Cuba's ____ was an imminent threat",
       "meaning_context": {
-        "start": 99.52,
-        "end": 140.38,
-        "text": "Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California.",
+        "start": 89.72,
+        "end": 131.12,
+        "text": "walls of several warehouses pocketed with holes from the more than 30 precision strikes carried out by US F-35 fighter jets. Two of the drone types housed in the naval facility and heavily damaged were put on display for the journalists. Officials say they were for defensive uses only. President Trump insists Cuba's drone program was an imminent threat to the U.S. A letter signed by U.S. intelligence agencies has been made public. It states that Cuba's drone program took on more urgency this past year, apparently to protect against potential U.S. military action. No evidence was given that an offensive attack was imminent. Carrie Khan, NPR News,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 117.28,
-      "context_end": 121.14,
-      "answer": "were often",
-      "hint": "해당 음성 구간의 표현 · W… O… (2단어)",
+      "context_start": 105.98,
+      "context_end": 111.84,
+      "answer": "drone program",
+      "hint": "해당 음성 구간의 표현 · D… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 119.1,
-      "end": 119.8
+      "start": 110.1,
+      "end": 110.78
     },
     {
-      "sentence": "can be. Futterman says the Sierra Nevadas ____ had major snowfall so",
+      "sentence": "for the college football playoff quarterfinal but ____ band is expected to",
       "meaning_context": {
-        "start": 145.58,
-        "end": 184.4,
-        "text": "the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is as ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. Ohio and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio. The train was carrying hazardous materials, including vinyl chloride. You're listening to NPR News.",
+        "start": 128.82,
+        "end": 169.94,
+        "text": "imminent. Carrie Khan, NPR News, Panama City, Panama. For the first time, the Rose Bowl football game has been postponed due to safety concerns from the severe weather in Southern California and Piers Ava Poolcatch reports it's been rescheduled for tomorrow morning. The Rose Bowl is set to host Wake Forest in Texas for the college football playoff quarterfinal but another storm band is expected to move through the area just a few hours before the game was scheduled to kick off. Organizers said quote this developing forecast combined with the significant rainfall and flooding overnight and this morning makes postponement the responsible decision. The The annual Rose Parade was also postponed by weather for the first time in",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 162.74,
-      "context_end": 167.48,
-      "answer": "have already",
-      "hint": "해당 음성 구간의 표현 · H… A… (2단어)",
+      "context_start": 146.16,
+      "context_end": 151.14,
+      "answer": "another storm",
+      "hint": "해당 음성 구간의 표현 · A… S… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 165.72,
-      "end": 166.12
+      "start": 149.18,
+      "end": 149.88
     },
     {
-      "sentence": "says the preservation of the Greenwood neighborhood, ____ as Black Wall Street,",
+      "sentence": "Wall Street ____ today in observance of",
       "meaning_context": {
-        "start": 182.2,
-        "end": 222.36,
-        "text": "You're listening to NPR News. President Trump has signed legislation establishing the site of the 1921 Tulsa Race Massacre as a national monument. Dan Potter with members stationed KWGS in Tulsa says the preservation of the Greenwood neighborhood, also known as Black Wall Street, is the culmination of a multi-year bipartisan effort. Oklahoma Republican Senator James Langford and New Jersey Democratic Senator Cory Booker worked together for three years on a bill to get the special designation. When the Senate passed it in early December, Langford was overjoyed. Greenwood finally, finally has",
+        "start": 157.76,
+        "end": 199.04,
+        "text": "developing forecast combined with the significant rainfall and flooding overnight and this morning makes postponement the responsible decision. The The annual Rose Parade was also postponed by weather for the first time in its history. The Rose Bowl game will now kick off Saturday afternoon. Eva Pukach, NPR News. Wall Street was closed today in observance of the New Year's Day holiday. You're listening to NPR News from Washington. Former U.S. Ambassador to the U.N. Mike Walz is now officially the White House Press Secretary. The 52-year-old assumes one of the most highest-profile jobs in the administration,",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 198.36,
-      "context_end": 203.24,
-      "answer": "also known",
-      "hint": "해당 음성 구간의 표현 · A… K… (2단어)",
+      "context_start": 177.82,
+      "context_end": 180.2,
+      "answer": "was closed",
+      "hint": "해당 음성 구간의 표현 · W… C… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 201.68,
-      "end": 202.18
+      "start": 178.34,
+      "end": 178.88
     },
     {
-      "sentence": "historic Route 66 has finally crossed the ____",
+      "sentence": "with President Trump's tendency to communicate to ____ citizens himself.",
       "meaning_context": {
-        "start": 230.82,
-        "end": 271.5,
-        "text": "-member commission, including at least seven descendants of people who lived or worked in Greenwood when the massacre happened, will guide the development and management of the National Monument. For NPR News, I'm Dan Potter, Tulsa. Danielle Pletka Federal legislation aimed at recognizing and preserving historic Route 66 has finally crossed the finish line. President Trump has signed a bill designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great",
+        "start": 182.8,
+        "end": 223.68,
+        "text": "to NPR News from Washington. Former U.S. Ambassador to the U.N. Mike Walz is now officially the White House Press Secretary. The 52-year-old assumes one of the most highest-profile jobs in the administration, but it is a tough one with President Trump's tendency to communicate to press and citizens himself. He takes the job amid Trump's attacks on Cuban warehouses this week and the ongoing U.S.-led war in Iran. Meanwhile, Trump has named EPA chief Lee Zeldin as acting U.S. ambassador to the UN. Today begins the start of a lifetime smoking ban in the United Kingdom for anyone",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 247.62,
-      "context_end": 251.36,
-      "answer": "finish line",
-      "hint": "해당 음성 구간의 표현 · F… L… (2단어)",
+      "context_start": 200.48,
+      "context_end": 204.72,
+      "answer": "press and",
+      "hint": "해당 음성 구간의 표현 · P… A… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 250.86,
-      "end": 251.36
+      "start": 202.84,
+      "end": 203.32
     },
     {
-      "sentence": "During World War II, it was a ____ route, and later it",
+      "sentence": "July 1, 2009. The goal is to ____ out tobacco altogether by",
       "meaning_context": {
-        "start": 253.56,
-        "end": 294.82,
-        "text": "designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great Depression. During World War II, it was a vital supply route, and later it became a symbol of the American road trip. I'm Linda Kenyon, NPR News, in Washington. This message comes from Prolon. Want to look and feel your best this winter? Prolon's five-day fasting mimicking diet is a clinically developed",
+        "start": 208.1,
+        "end": 249.22,
+        "text": "this week and the ongoing U.S.-led war in Iran. Meanwhile, Trump has named EPA chief Lee Zeldin as acting U.S. ambassador to the UN. Today begins the start of a lifetime smoking ban in the United Kingdom for anyone born on or after July 1, 2009. The goal is to eventually phase out tobacco altogether by creating what the British government calls a smoke-free generation. Emperors Lauren Frayer has more from London. The legal age to buy tobacco here will go up one year every year, so anyone turning 18 this year will never be allowed to buy cigarettes or other tobacco products. Vendors are required to post signs about the new law",
         "requested_padding_seconds": 20,
         "source": "automatic_transcription"
       },
-      "context_start": 272.72,
-      "context_end": 276.54,
-      "answer": "vital supply",
-      "hint": "해당 음성 구간의 표현 · V… S… (2단어)",
+      "context_start": 225.3,
+      "context_end": 230.64,
+      "answer": "eventually phase",
+      "hint": "해당 음성 구간의 표현 · E… P… (2단어)",
       "explanation": "두 음성인식 모델이 해당 짧은 표현에 일치한 자동 전사 결과입니다. 원음을 다시 들어 확인하세요.",
-      "start": 274.14,
-      "end": 274.8
+      "start": 228.28,
+      "end": 229.14
     }
   ],
   "summaryReview": {
     "kind": "keyword_rubric",
     "article": 1,
-    "start": 12.1,
-    "end": 70.44,
-    "transcript": "In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News.",
+    "start": 11.82,
+    "end": 107.86,
+    "transcript": "Trump and the Israeli military say they've resumed strikes on Iran tonight. It's the most extensive assault on Iran since July last year. NPR's Hadil El-Shalji reports explosions were heard across Iran. In a social media post, President Trump said he had ordered the strikes quote the likes of which has rarely been seen in the modern-day military era. Trump said the strikes were in reaction to quote Iran's brazen conduct. A U.S. official not authorized to speak publicly told NPR that the military strikes underway were Israeli-led and U.S. assisted and were targeting what they called dual-use facilities. Iranian state media said that explosions were heard in Tehran and air defense systems were activated there. It said that Iran had launched a wave of missiles at Israel where air-raid sirens were sounded. Hadil Al-Shalji, NPR News, Istanbul. Meanwhile, House Speaker Hakeem Jeffries says on social media, House Democrats will advance binding legislation to end the war in Iran early next week. Cuban officials continue to insist a warehouse bombed by U.S. airstrikes contained only defensive drones. They gave journalists a rare view of the damaged buildings on the Navy base struck by U.S. bombs on Monday. And here's Carrie Khan reports. Video from the tour showed windows blown out and walls of several warehouses pocketed with holes from the more than 30 precision strikes carried out by US F-35 fighter jets. Two of the drone types housed in the naval facility and heavily damaged were put on display for the journalists. say they were for defensive uses only.",
     "keywords": [
       {
         "label": "trump · 트럼프",
         "terms": [
           "trump",
           "트럼프"
-        ]
-      },
-      {
-        "label": "trade · 무역",
-        "terms": [
-          "trade",
-          "무역"
         ]
       },
       {
@@ -171,20 +164,13 @@
         ]
       },
       {
-        "label": "prices · 물가",
+        "label": "military · 군사",
         "terms": [
-          "prices",
-          "price",
-          "물가",
-          "가격"
-        ]
-      },
-      {
-        "label": "tariffs · 관세",
-        "terms": [
-          "tariffs",
-          "tariff",
-          "관세"
+          "military",
+          "troops",
+          "군사",
+          "군대",
+          "군인"
         ]
       }
     ],
@@ -194,22 +180,15 @@
     {
       "kind": "keyword_rubric",
       "article": 1,
-      "start": 12.1,
-      "end": 70.44,
-      "transcript": "In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News.",
+      "start": 11.82,
+      "end": 107.86,
+      "transcript": "Trump and the Israeli military say they've resumed strikes on Iran tonight. It's the most extensive assault on Iran since July last year. NPR's Hadil El-Shalji reports explosions were heard across Iran. In a social media post, President Trump said he had ordered the strikes quote the likes of which has rarely been seen in the modern-day military era. Trump said the strikes were in reaction to quote Iran's brazen conduct. A U.S. official not authorized to speak publicly told NPR that the military strikes underway were Israeli-led and U.S. assisted and were targeting what they called dual-use facilities. Iranian state media said that explosions were heard in Tehran and air defense systems were activated there. It said that Iran had launched a wave of missiles at Israel where air-raid sirens were sounded. Hadil Al-Shalji, NPR News, Istanbul. Meanwhile, House Speaker Hakeem Jeffries says on social media, House Democrats will advance binding legislation to end the war in Iran early next week. Cuban officials continue to insist a warehouse bombed by U.S. airstrikes contained only defensive drones. They gave journalists a rare view of the damaged buildings on the Navy base struck by U.S. bombs on Monday. And here's Carrie Khan reports. Video from the tour showed windows blown out and walls of several warehouses pocketed with holes from the more than 30 precision strikes carried out by US F-35 fighter jets. Two of the drone types housed in the naval facility and heavily damaged were put on display for the journalists. say they were for defensive uses only.",
       "keywords": [
         {
           "label": "trump · 트럼프",
           "terms": [
             "trump",
             "트럼프"
-          ]
-        },
-        {
-          "label": "trade · 무역",
-          "terms": [
-            "trade",
-            "무역"
           ]
         },
         {
@@ -220,20 +199,13 @@
           ]
         },
         {
-          "label": "prices · 물가",
+          "label": "military · 군사",
           "terms": [
-            "prices",
-            "price",
-            "물가",
-            "가격"
-          ]
-        },
-        {
-          "label": "tariffs · 관세",
-          "terms": [
-            "tariffs",
-            "tariff",
-            "관세"
+            "military",
+            "troops",
+            "군사",
+            "군대",
+            "군인"
           ]
         }
       ],
@@ -242,9 +214,9 @@
     {
       "kind": "keyword_rubric",
       "article": 2,
-      "start": 77.34,
-      "end": 176.04,
-      "transcript": "The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media True Social, said that Lee Zeldin, who also currently heads the Environmental Protection Agency, will fill in at the United Nations. Zeldin steps in as acting ambassador, as outgoing ambassador Mike Walt starts his new job as White House press secretary this week. Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California. Some intersections today have been flooded. Some drivers who unwisely tried to go through the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio.",
+      "start": 177.82,
+      "end": 274.88,
+      "transcript": "Wall Street was closed today in observance of the New Year's Day holiday. You're listening to NPR News from Washington. Former U.S. to the U.N. Mike Walz is now officially the White House Press Secretary. The 52-year-old assumes one of the most highest-profile jobs in the administration, but it is a tough one with President Trump's tendency to communicate to press and citizens himself. He takes the job amid Trump's attacks on Cuban warehouses this week and the ongoing U.S.-led war in Iran. Meanwhile, Trump has named EPA chief Lee Zeldin as acting U.S. ambassador to the UN. Today begins the start of a lifetime smoking ban in the United Kingdom for anyone born on or after July 1, 2009. The goal is to eventually phase out tobacco altogether by creating what the British government calls a smoke-free generation. Emperors Lauren Frayer has more from London. The legal age to buy tobacco here will go up one year every year, so anyone turning 18 this year will never be allowed to buy cigarettes or other tobacco products. Vendors are required to post signs about the new law and check ID and will face fines if they don't comply. Cancer charities say this will prevent hundreds of thousands of strokes, lung cancers and smoking-related deaths by the end of this century. The British government says it will also reduce pressure on the National Health Service. The ban does not cover vapes, though, and critics say it could create a black market for tobacco. The U.K. is only the second country in the world to impose such a ban after the Maldives.",
       "keywords": [
         {
           "label": "trump · 트럼프",
@@ -254,27 +226,46 @@
           ]
         },
         {
-          "label": "ukraine · 우크라이나",
+          "label": "president · 대통령",
           "terms": [
-            "ukraine",
-            "우크라이나"
+            "president",
+            "대통령"
           ]
         },
         {
-          "label": "security · 안보",
+          "label": "government · 정부",
           "terms": [
-            "security",
-            "안보",
-            "보안"
+            "government",
+            "정부"
           ]
         },
         {
-          "label": "prices · 물가",
+          "label": "killed · 사망",
           "terms": [
-            "prices",
-            "price",
-            "물가",
-            "가격"
+            "killed",
+            "dead",
+            "death",
+            "deaths",
+            "사망",
+            "숨졌",
+            "사살"
+          ]
+        },
+        {
+          "label": "health · 건강",
+          "terms": [
+            "health",
+            "건강",
+            "보건"
+          ]
+        },
+        {
+          "label": "attack · 공격",
+          "terms": [
+            "attack",
+            "attacks",
+            "공격",
+            "공습"
           ]
         }
       ],
@@ -282,9 +273,9 @@
     }
   ],
   "fullTranscript": {
-    "transcript": "This is NPR News Now. The latest headlines every hour. Live from NPR News in Washington, I'm Lyndi Kenyon. In a proclamation issued on this New Year's Eve, President Trump said the U.S. would raise the tariff on vehicles and auto parts imported from Canada from 25 percent to 35 percent. Trump first threatened a higher tariff rate and a truth social post in August after months of trade negotiations between the U.S. and Canada fell apart. NPR's Willa Rubin has more about what this means for the auto supply chain. The U.S. and Canada have closely interwoven supply chains. They have for decades. cross the border all the time as they get assembled into cars. Over the past few years, the U.S. and Canada have repeatedly tariffed goods from each other, including raw steel and aluminum. Tariffs can be applied each time auto parts cross the border, which adds to the expense of making cars. Analysts told NPR, tariffs could lead to fewer vehicles getting made in Canada, and it could also limit the supply of new cars in the U.S. and lead to higher car prices. Willa Rubin, NPR News. President Trump says the EPA administrator will also now be the acting U.S. ambassador to the United Nations. The appointment comes during a turbulent time for the U.N., NPR's Emily Fang reports. Trump, writing on social media True Social, said that Lee Zeldin, who also currently heads the Environmental Protection Agency, will fill in at the United Nations. Zeldin steps in as acting ambassador, as outgoing ambassador Mike Walt starts his new job as White House press secretary this week. Zeldin comes in as the UN enters the new year with only a caretaker secretary general heading the multilateral institution for the first time in 65 years. The U.N. has been deeply divided over elections for the next Secretary General and over ongoing wars in Gaza, Ukraine, and Iran. The U.S. and its outgoing Ambassador Waltz were often at odds with other U.N. Security Council powers and the U.N.'s last Secretary General, Antonio Guterres. Emily Fang in Pure News, Washington. An intense storm has California in its grip as it dumps heavy rain along the coast and major snow in the mountains. Steve Futterman and Alta Dino describes the impact so far in LA and Southern California. Some intersections today have been flooded. Some drivers who unwisely tried to go through the intersection have paid the price their vehicles had to be towed. The worst part of the storm hasn't even hit yet. That's expected to come late tonight and early tomorrow. Los Angeles' new mayor, Nithya Raman, is facing now her first weather crisis. She says the city is ready as it can be. Futterman says the Sierra Nevadas have already had major snowfall so far. and Pennsylvania have reached a settlement with Norfolk Southern Railroad for the 2023 train derailment in East Palestine, Ohio. The train was carrying hazardous materials, including vinyl chloride. You're listening to NPR News. President Trump has signed legislation establishing the site of the 1921 Tulsa Race Massacre as a national monument. Potter with members stationed KWGS in Tulsa says the preservation of the Greenwood neighborhood, also known as Black Wall Street, is the culmination of a multi-year bipartisan effort. Oklahoma Republican Senator James Langford and New Jersey Democratic Senator Cory Booker worked together for three years on a bill to get the special designation. When the Senate passed it in early December, Langford was overjoyed. Greenwood finally, finally has that designation. armed white mob attacked the black community that lived in Greenwood more than 100 years ago, killing as many as 300 people. An 11-member commission, including at least seven descendants of people who lived or worked in Greenwood when the massacre happened, will guide the development and management of the National Monument. For NPR News, I'm Dan Potter, Tulsa. Danielle Federal legislation aimed at recognizing and preserving historic Route 66 has finally crossed the finish line. President Trump has signed a bill designating the famed roadway as a national historic trail. The move comes just as Route 66 marks its centennial. Congress passed the measure in November and December. Route 66 is paved with history. In its early days, it was an escape from the Dust Bowl and the Great Depression. During World War II, it was a vital supply route, and later it became a symbol of the American road trip. I'm Linda Kenyon, NPR News, in Washington. This message comes from Prolon. Want to look and feel your best this winter? Prolon's five-day fasting mimicking diet is a clinically developed nutrition program with the goal of promoting fat loss while protecting lean body mass. Developed at USC's Longevity Institute, it aims to assist the body in entering a fasting-like state that helps reset metabolism, target visceral fat, and support healthy metabolic markers. Get 15% off, plus a bonus gift, when you subscribe at prolonlife.com slash NPR.",
+    "transcript": "This is NPR News Now, the latest headlines every hour. Live from NPR News in Washington, I'm Janine Herbst. Trump and the Israeli military say they've resumed strikes on Iran tonight. It's the most extensive assault on Iran since July last year. NPR's Hadil El-Shalji reports explosions were heard across Iran. In a social media post, President Trump said he had ordered the strikes quote the likes of which has rarely been seen in the modern-day military era. Trump said the strikes were in reaction to quote Iran's brazen conduct. A U.S. official not authorized to speak publicly told NPR that the military strikes underway were Israeli-led and U.S. assisted and were targeting what they called dual-use facilities. Iranian state media said that explosions were heard in Tehran and air defense systems were activated there. It said that Iran had launched a wave of missiles at Israel where air-raid sirens were sounded. Hadil Al-Shalji, NPR News, Istanbul. Meanwhile, House Speaker Hakeem Jeffries says on social media, House Democrats will advance binding legislation to end the war in Iran early next week. Cuban officials continue to insist a warehouse bombed by U.S. airstrikes contained only defensive drones. They gave journalists a rare view of the damaged buildings on the Navy base struck by U.S. bombs on Monday. And here's Carrie Khan reports. Video from the tour showed windows blown out and walls of several warehouses pocketed with holes from the more than 30 precision strikes carried out by US F-35 fighter jets. Two of the drone types housed in the naval facility and heavily damaged were put on display for the journalists. say they were for defensive uses only. President Trump insists Cuba's drone program was an imminent threat to the U.S. A letter signed by U.S. agencies has been made public. It states that Cuba's drone program took on more urgency this past year, apparently to protect against potential U.S. military action. No evidence was given that an offensive attack was imminent. Khan, NPR News, Panama City, Panama. For the first time, the Rose Bowl football game has been postponed due to safety concerns from the severe weather in Southern California and Piers Ava Poolcatch reports it's been rescheduled for tomorrow morning. Rose Bowl is set to host Wake Forest in Texas for the college football playoff quarterfinal but another storm band is expected to move through the area just a few hours before the game was scheduled to kick off. Organizers said quote this developing forecast combined with the significant rainfall and flooding overnight and this morning makes postponement the responsible decision. The annual Rose Parade was also postponed by weather for the first time in its history. The Rose Bowl game will now kick off Saturday afternoon. Eva Pukach, NPR News. Wall Street was closed today in observance of the New Year's Day holiday. You're listening to NPR News from Washington. Former U.S. to the U.N. Mike Walz is now officially the White House Press Secretary. The 52-year-old assumes one of the most highest-profile jobs in the administration, but it is a tough one with President Trump's tendency to communicate to press and citizens himself. He takes the job amid Trump's attacks on Cuban warehouses this week and the ongoing U.S.-led war in Iran. Meanwhile, Trump has named EPA chief Lee Zeldin as acting U.S. ambassador to the UN. Today begins the start of a lifetime smoking ban in the United Kingdom for anyone born on or after July 1, 2009. The goal is to eventually phase out tobacco altogether by creating what the British government calls a smoke-free generation. Emperors Lauren Frayer has more from London. The legal age to buy tobacco here will go up one year every year, so anyone turning 18 this year will never be allowed to buy cigarettes or other tobacco products. Vendors are required to post signs about the new law and check ID and will face fines if they don't comply. Cancer charities say this will prevent hundreds of thousands of strokes, lung cancers and smoking-related deaths by the end of this century. The British government says it will also reduce pressure on the National Health Service. The ban does not cover vapes, though, and critics say it could create a black market for tobacco. The U.K. is only the second country in the world to impose such a ban after the Maldives. New Zealand tried something similar but repealed it before it took effect. Lauren Freier, NPR News, London. And I'm Janine Herbst, NPR News, in Washington. This message comes from Kachava. Complicated routines and overwhelming resolutions make achieving your wellness goals harder than it should be. Embrace simplicity this year with Kachava. Just two scoops provide nutrition with protein, fiber, greens, and more. No fillers, no nonsense, just the highest quality ingredients. Go to Kachava.com and use code NPR for 15% off your first order. That's Kachava. K-A-C-H-A-V-A dot com. Code NPR.",
     "start": 0.0,
-    "end": 315.42,
+    "end": 315.48,
     "kind": "full_broadcast"
   }
 }
